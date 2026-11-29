@@ -96260,27 +96260,28 @@
     },
     {
       "date": "2026-11-29",
-      "stars": 482250,
-      "stars_delta": 950,
+      "stars": 482397,
+      "stars_delta": 1097,
       "new": [
         "d-4185c5c763",
         "d-25e7326548",
         "d-56b0320dcd",
         "d-dc51d952d0",
         "d-e3c933ca7c",
+        "d-9cdb974662",
         "d-83046c5ed5",
         "d-bf8b62dabb"
       ],
       "stats": {
-        "count": 7,
+        "count": 8,
         "wow": {
-          "none": 7
+          "none": 8
         },
         "type": {
-          "case": 7
+          "case": 8
         },
         "status": {
-          "none": 7
+          "none": 8
         }
       },
       "rank": [
@@ -99080,6 +99081,7 @@
         "d-dc51d952d0",
         "d-c76c439ed7",
         "d-e3c933ca7c",
+        "d-9cdb974662",
         "d-83046c5ed5",
         "d-bf8b62dabb",
         "d-352c998b6e",

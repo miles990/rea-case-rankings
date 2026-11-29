@@ -150,6 +150,16 @@
       "found": "2026-11-29"
     },
     {
+      "url": "https://docs.xaiwind.com/article/rea-start",
+      "title": "万字长文｜超简单 REA：逆向平权，从入门到精通 | 想风技术文档",
+      "author": "XaiWind",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-11-29"
+    },
+    {
       "url": "https://github.com/rajatinfo/Anti-Master-REA",
       "title": "rajatinfo/Anti-Master-REA: Master Reverse Engineering Anything (REA) - Unified hub connecting morluto/rea, awesome-reverse-engineer-anything, REA_Skill, REA-Windows-Github, and DecompileAnything.",
       "author": "rajatinfo",
@@ -61014,6 +61024,37 @@
   "runs": [
     {
       "date": "2026-11-29",
+      "added": 1,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 250,
+        "githubCode": 46,
+        "hackerNews": 30,
+        "qiita": 51,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 14
+        },
+        "failed": 14,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-11-29",
       "added": 11,
       "stats": {
         "githubShowAndTell": 19,
@@ -61862,36 +61903,7 @@
           "toClaude": 25
         }
       }
-    },
-    {
-      "date": "2026-11-14",
-      "added": 9,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 243,
-        "githubCode": 46,
-        "hackerNews": 28,
-        "qiita": 51,
-        "devto": "error: 429 https://dev.to/api/articles?tag=claudecode&per_page=50",
-        "juejin": 4,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": "error: 500 https://api.bsky.app/xrpc/app.bsky.feed.searchPosts?q=%22Reverse%20Engineer%",
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 11
-      },
-      "scoring": {
-        "scored": 5,
-        "jev": {
-          "low": 2,
-          "irrelevant": 2,
-          "errors": 0,
-          "toClaude": 5
-        }
-      }
     }
   ],
-  "updatedAt": "2026-11-29T00:21:56.464Z"
+  "updatedAt": "2026-11-29T04:33:48.295Z"
 }

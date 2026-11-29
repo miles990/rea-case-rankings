@@ -1,6 +1,154 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "items": [
+    {
+      "url": "https://github.com/CNCTrix/opencode-installation-guide",
+      "title": "CNCTrix/opencode-installation-guide: Beginner-friendly OpenCode installation guide for Windows with REA, Ghidra, and free API key setup.",
+      "author": "CNCTrix",
+      "date": "2026-11-28",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/LightbringerLucas-ultra/rea-kingdom-classic",
+      "title": "LightbringerLucas-ultra/rea-kingdom-classic: 用 REA 6.10.1 逆向《王国：经典版》(Kingdom: Classic)，再用原生 JS + Canvas 复刻的浏览器研习版 | Reverse-engineering Kingdom: Classic with REA, rebuilt in vanilla JS",
+      "author": "LightbringerLucas-ultra",
+      "date": "2026-11-28",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "zh",
+      "found": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/frf373/dsh-rea-switch",
+      "title": "frf373/dsh-rea-switch: DSH plugin: toggle REA MCP on and off from the settings page by editing the disabled line of the rea-mcp entry in the home-level cordis.patch.yml.",
+      "author": "frf373",
+      "date": "2026-11-28",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-11-29"
+    },
+    {
+      "url": "https://dev.to/remigiuszzalewski/reverse-engineer-any-app-with-rea-and-claude-code-502p",
+      "title": "Reverse Engineer Any App with REA and Claude Code",
+      "author": "remigiuszzalewski",
+      "date": "2026-11-28",
+      "source": "DEV",
+      "kind": "文章",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-29"
+    },
+    {
+      "url": "https://juejin.cn/post/7712880724412956713",
+      "title": "morluto/rea 工程评测：分析工具的安装、注册和证据链需要分开验收",
+      "author": "TunerT_TQ",
+      "date": "2026-11-28",
+      "source": "掘金",
+      "kind": "文章",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 7
+      },
+      "lang": "zh",
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-29",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/stevenrogge.bsky.social/post/3n3fbsepu522o",
+      "title": "Behoorlijk mindblowing. Dat Anthropic en OpenAI tools zoals REA (Reverse Engineer Anything) blokkeren, wisten we al, maar de mogelijke aanle",
+      "author": "stevenrogge.bsky.social",
+      "date": "2026-11-28",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 5,
+      "lang": "en",
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-29",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/kitploit.com/post/3n3eydioepg23",
+      "title": "leanrea — One 8 KB skill that replaces REA (Reverse Engineer Anything): plain CLI tools, no MCP. Benchmarked: 38% faster, 35% cheaper. https",
+      "author": "kitploit.com",
+      "date": "2026-11-28",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "reported",
+      "scored": "2026-11-29",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/undercode.bsky.social/post/3n3ees6traz2k",
+      "title": "BLA (Blind LLM Agents) vs AI Reverse Engineering: Defending Web Bundles and Release Artifacts Against Automated Cloning + Video",
+      "author": "undercode.bsky.social",
+      "date": "2026-11-28",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-29",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/cherrypickedhq.bsky.social/post/3n3ewlyqm3h2b",
+      "title": "Reverse engineer any app or binary",
+      "author": "cherrypickedhq.bsky.social",
+      "date": "2026-11-28",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 2,
+      "lang": "en",
+      "found": "2026-11-29"
+    },
+    {
+      "url": "https://github.com/diamondrubinny/Norea",
+      "title": "diamondrubinny/Norea: Drop-in anti reverse-engineering toolkit: detect, deceive (honeypot) and disrupt analysis tools (incl. CDP/REA), a multi-language control panel with an AI advisor, and server-side execution that keeps proprietary logic off the client.",
+      "author": "diamondrubinny",
+      "date": "2026-11-02",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 83,
+      "lang": "en",
+      "found": "2026-11-29"
+    },
+    {
+      "url": "https://korben.info/de/rea-reverse-engineering-per-ki-agent-getestet.html",
+      "title": "REA: Ich habe Reverse Engineering per KI-Agent getestet",
+      "author": "korben.info",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "de",
+      "found": "2026-11-29"
+    },
     {
       "url": "https://github.com/rajatinfo/Anti-Master-REA",
       "title": "rajatinfo/Anti-Master-REA: Master Reverse Engineering Anything (REA) - Unified hub connecting morluto/rea, awesome-reverse-engineer-anything, REA_Skill, REA-Windows-Github, and DecompileAnything.",
@@ -60865,6 +61013,37 @@
   ],
   "runs": [
     {
+      "date": "2026-11-29",
+      "added": 11,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 246,
+        "githubCode": 46,
+        "hackerNews": 31,
+        "qiita": 51,
+        "devto": 150,
+        "juejin": 3,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 4,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 13
+        },
+        "failed": 13,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-11-28",
       "added": 1,
       "stats": {
@@ -61712,36 +61891,7 @@
           "toClaude": 5
         }
       }
-    },
-    {
-      "date": "2026-11-14",
-      "added": 38,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 240,
-        "githubCode": 46,
-        "hackerNews": 32,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 4,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 19
-      },
-      "scoring": {
-        "scored": 34,
-        "jev": {
-          "low": 4,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 34
-        }
-      }
     }
   ],
-  "updatedAt": "2026-11-28T04:33:53.010Z"
+  "updatedAt": "2026-11-29T00:21:56.464Z"
 }

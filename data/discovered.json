@@ -2,6 +2,37 @@
   "updated": "2026-11-30",
   "items": [
     {
+      "url": "https://github.com/pimlphm/3d-make-small-model",
+      "title": "pimlphm/3d-make-small-model: Local 9B model tools for validated 3D scenes, REA environments, and SFT/GRPO distillation",
+      "source": "GitHub",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/ihsbramn/anti-rea",
+      "title": "ihsbramn/anti-rea: Benchmark-driven anti-reverse-engineering lab: apply composable protections to sample binaries, run REA over MCP, and score what it recovered, missed, or got wrong — resistance vs. confidently-wrong risk.",
+      "author": "ihsbramn",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/neomaster/BugToo-Sega-Saturn",
+      "title": "neomaster/BugToo-Sega-Saturn: Native Windows x64 C11 port of Bug Too! (Sega Saturn, MK-81040 V1.000) via evidence-driven REA + Ghidra SH-2 methodology",
+      "author": "neomaster",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
       "url": "https://github.com/BlowMyKindAway/red-gravity",
       "title": "BlowMyKindAway/red-gravity: Universal Antigravity 2.0 orchestration suite — 39 autonomous subagents, 70 protocol skills, REA reverse-engineering, and anti-slop architecture.",
       "author": "BlowMyKindAway",
@@ -11,15 +42,6 @@
       "score": 0,
       "lang": "en",
       "found": "2026-11-30"
-    },
-    {
-      "url": "https://github.com/itskara4u/Ghidra-myversion",
-      "title": "itskara4u/Ghidra-myversion: My version of Ghidra REA",
-      "source": "GitHub",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-11-30",
-      "scored_by": "jev"
     },
     {
       "url": "https://github.com/monperrus/sawfish-shd",
@@ -228,15 +250,6 @@
       "found": "2026-11-30"
     },
     {
-      "url": "https://github.com/Zazel-pixel/skeptical-investigator",
-      "title": "Zazel-pixel/skeptical-investigator: Skills Claude Code (FR) : enquêter avec méthode, chiffres stables sous la pression, ",
-      "source": "GitHub",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-11-30",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://newsletter.remigiuszzalewski.com/p/reverse-engineer-any-app-with-rea",
       "title": "Reverse Engineer Any App with REA and Claude Code",
       "author": "newsletter.remigiuszzalewski.com",
@@ -361,6 +374,66 @@
         "views": 42
       },
       "lang": "pt",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126816110703980572",
+      "title": "Yeah me neither, its actually sick! or is the emulator too keen! will watch some vids! Ive built 9 bang on emulators now bro... Reaboy for a",
+      "author": "@ScientificBrad",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 15
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126809590377443571",
+      "title": "#Sega #SG1000 done. 🕹️ Built in C#, 27 tests passed, every rom is playable. Double-click, drop in a cartridge, and off you go. 1983 called.",
+      "author": "@ScientificBrad",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 561
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126785612866883777",
+      "title": "How's that looking? Byte for byte port of the Gameboy ROM ported to android. Actually feels like I'm holding a #gamrboy ",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126668277258600505",
+      "title": "Reaboy running tetris! https://www.reaboy.org",
+      "author": "@ScientificBrad",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 3
+      },
+      "lang": "en",
       "found": "2026-11-30",
       "relevant": true,
       "wow": 1,
@@ -505,6 +578,42 @@
       "found": "2026-11-30"
     },
     {
+      "url": "https://x.com/ScientificBrad/status/2126458278628729248",
+      "title": "Using the power of #REA to hack Russia, I accidentally opened their nuclear defence portal from the ’80s, turns out they are still using the",
+      "author": "@ScientificBrad",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 128
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126453941525524819",
+      "title": "Bruce Tomlin had the right key all along. I pulled apart the #Atari7800 NTSC #BIOS and checked his maths: p × q = N. All 956 bits matched. T",
+      "author": "@ScientificBrad",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 68
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
       "url": "https://x.com/ORANGUTANo_o/status/2125955600375054445",
       "title": "Anyone wondering how she did this?  She used REA (Reverse Engineer Anything) to explore everything.  Here's the GitHub repo if you want to t",
       "author": "@ORANGUTANo_o",
@@ -583,6 +692,15 @@
       "found": "2026-11-30"
     },
     {
+      "url": "https://x.com/ScientificBrad/status/2125402513918628351",
+      "title": "Messed up again 😂 Whilst developing a Game Gear emulator, I accidentally dropped a Master System ROM into it. Turns out",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
       "url": "https://x.com/shshajs85/status/2124846741681766724",
       "title": "看到别人 App 里一个顺手的功能，心里痒痒想知道它到底咋实现的？以前只能干瞪眼，现在能让 Agent 直接帮你扒开看。  morluto/rea，一个给 Agent 用的逆向工程 MCP，47 万星，MIT 协议。  有真实例：DX-Ball 的音效定位算法从 x86 指令里还",
       "author": "@shshajs85",
@@ -594,6 +712,35 @@
         "likes": 13,
         "views": 421
       },
+      "lang": "zh",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/itskara4u/Ghidra-myversion",
+      "title": "itskara4u/Ghidra-myversion: My version of Ghidra REA",
+      "source": "GitHub",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/Zazel-pixel/skeptical-investigator",
+      "title": "Zazel-pixel/skeptical-investigator: Skills Claude Code (FR) : enquêter avec méthode, chiffres stables sous la pression, ",
+      "source": "GitHub",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/7__aIBUqW7Q",
+      "title": "現在用 AI 就可以改老遊戲 我用Claude + REA 來魔改 CS 1.6、大富翁4 REA 必須要注意到的事",
+      "author": "熱血吧 衝浪阿北",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 1205,
       "lang": "zh",
       "found": "2026-11-30"
     },
@@ -61626,6 +61773,37 @@
   "runs": [
     {
       "date": "2026-11-30",
+      "added": 11,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 240,
+        "githubCode": 46,
+        "hackerNews": 31,
+        "qiita": 51,
+        "devto": 150,
+        "juejin": 2,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 12
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 2,
+          "irrelevant": 3,
+          "errors": 0,
+          "toClaude": 34
+        },
+        "failed": 34,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-11-30",
       "added": 35,
       "stats": {
         "githubShowAndTell": 19,
@@ -62478,36 +62656,7 @@
           "toClaude": 20
         }
       }
-    },
-    {
-      "date": "2026-11-15",
-      "added": 5,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 245,
-        "githubCode": 45,
-        "hackerNews": 31,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 5,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 10
-      },
-      "scoring": {
-        "scored": 5,
-        "jev": {
-          "low": 0,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 5
-        }
-      }
     }
   ],
-  "updatedAt": "2026-11-30T00:24:20.871Z"
+  "updatedAt": "2026-11-30T04:36:50.881Z"
 }

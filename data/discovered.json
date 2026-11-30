@@ -1,6 +1,602 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "items": [
+    {
+      "url": "https://github.com/BlowMyKindAway/red-gravity",
+      "title": "BlowMyKindAway/red-gravity: Universal Antigravity 2.0 orchestration suite — 39 autonomous subagents, 70 protocol skills, REA reverse-engineering, and anti-slop architecture.",
+      "author": "BlowMyKindAway",
+      "date": "2026-11-29",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/itskara4u/Ghidra-myversion",
+      "title": "itskara4u/Ghidra-myversion: My version of Ghidra REA",
+      "source": "GitHub",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/monperrus/sawfish-shd",
+      "title": "monperrus/sawfish-shd: Notes on shd, the Huawei Watch 2 sensor-hub daemon: method (REA + Ghidra) and findings, for interoperability",
+      "author": "monperrus",
+      "date": "2026-11-29",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/rea-reverse/reverse-engineer-anything",
+      "title": "rea-reverse/reverse-engineer-anything: reverse-engineer-anything bridges Ghidra, Hopper, and IDA over REA MCP for offline UEFI firmware inspection, ELF/DWARF analysis, CycloneDX exports, and CPython bytecode decoding.",
+      "author": "rea-reverse",
+      "date": "2026-11-29",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://bsky.app/profile/aitoolstack.bsky.social/post/3n3hbwsdz322g",
+      "title": "Vibe-coding tools like Reverse Engineer Anything are cracking synth firmware, per The Verge's Terrence O'Brien. Roland is silent; others cou",
+      "author": "aitoolstack.bsky.social",
+      "date": "2026-11-29",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/radiosuperb.wsocial.eu/post/3n3gzzoe66k2f",
+      "title": "#rea",
+      "author": "radiosuperb.wsocial.eu",
+      "date": "2026-11-29",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/1nhkjltx/status/2127085907740389559",
+      "title": "唉，第一次用 REA 做逆向，居然帮公司省下了60万的加密狗采购费。  本想找领导申请点奖金，结果领导来了一句：“这不是你应该做的吗？”  我突然觉得自己挺傻的，公司都没安排这项工作，我还搭进去那么多休息时间。  60万是公司的，只有下班后的时间是自己的。  REA 开源逆向工具",
+      "author": "@1nhkjltx",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 12,
+      "pop": {
+        "likes": 12,
+        "views": 1396
+      },
+      "lang": "zh",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/longyudev/status/2126920248368812167",
+      "title": "需要逆向一个安卓APP，让反重力通过REA逆向分析下，但凡只要提到逆向就直接拒绝，后续所有对话都是拒绝。道德感这么强吗？让Codex分析就让我升级更高级的Pro，意思plus能力不够。",
+      "author": "@longyudev",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 67
+      },
+      "lang": "zh",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/0rdlibrary/status/2127169927828369621",
+      "title": "I spent 200$ a month, and used a fleet of @grok @bot to solve round 1.  I guess you truly can reverse engineer anything @morluto 💚🦞🤝  htt",
+      "author": "@0rdlibrary",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 199
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/PeterJev/status/2127153567848894613",
+      "title": "Use this stack: (Deepseek Harness + OpenCode + REA)  Use REA in Opencode to reverse-engineer your preferred tool/platform.  Then use DeepSee",
+      "author": "@PeterJev",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 43
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/PeterJev/status/2127155181695701128",
+      "title": "You can also try ComfyUI and Deepseek Harness, it's an easier method. But I just like playing with REA and opencode more.",
+      "author": "@PeterJev",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 43
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/asministratur/status/2127016078861893849",
+      "title": "kalian pengen reverse engineer apapun itu??  coba pake repo ini, namanya `morluto/rea`, stars-nya udah mau setengah juta (482 ribu)  di show",
+      "author": "@asministratur",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 4,
+      "pop": {
+        "likes": 4,
+        "views": 219
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/yyw2026/status/2127019075192619418",
+      "title": "48.3万 star，今天最狠的一个：把逆向工程塞进 agent。  morluto/rea 能从 App 行为一路扒到原生二进制，分析跑在本地，结论带证据和局限说明。 能挂现成的 Hopper / Ghidra / IDA，只做 JS 静态分析不用装这些。 一行 npx rea",
+      "author": "@yyw2026",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 119
+      },
+      "lang": "zh",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/LaGoodfaith/status/2127000820491354361",
+      "title": "REA自体がすべてのアプリを自動で一網打尽に逆コンパイルするわけではありません。背後にある解析エンジン（ネイティブ向けのGhidraやHopper、あるいはJavaScript/Web向けの静的・動的解析ツール）とAIエージェントを接続し、エージェントからの指示に応じて必要なコー",
+      "author": "@LaGoodfaith",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 20
+      },
+      "lang": "ja",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/Zazel-pixel/skeptical-investigator",
+      "title": "Zazel-pixel/skeptical-investigator: Skills Claude Code (FR) : enquêter avec méthode, chiffres stables sous la pression, ",
+      "source": "GitHub",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://newsletter.remigiuszzalewski.com/p/reverse-engineer-any-app-with-rea",
+      "title": "Reverse Engineer Any App with REA and Claude Code",
+      "author": "newsletter.remigiuszzalewski.com",
+      "date": "2026-11-28",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/tonnylegacy18/status/2126750175163257135",
+      "title": "REA can’t reverse engineer a virtual sim. Virtuals are randomized codes; they try their best to eliminate recognizable partners. REA can onl",
+      "author": "@tonnylegacy18",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 400
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/iamayushrawat/status/2126557152575967303",
+      "title": "@grok how to build my own @tradingview ??? i am using this repo https://github.com/morluto/rea",
+      "author": "@iamayushrawat",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 42
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ghvstprogrammer/status/2126661670999056672",
+      "title": "yes, i don’t play bet but i learnt something about this  note: virtual games only  download claude, open your cli and install rea with this ",
+      "author": "@ghvstprogrammer",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2954,
+      "pop": {
+        "likes": 2954,
+        "views": 296084
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/ProtienHead/status/2126787843423105068",
+      "title": "OH YA 2 YEARS AGO  WE MADE IT A MISSION TO BLOCK EVERYTHING AI FROM THE NET INTO OUR HOME  I SPENT A MONTH GOING OVER EVERYTHING  AND USE RE",
+      "author": "@ProtienHead",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 35
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/wquguru/status/2126548712742863177",
+      "title": "准备做一个上传任意可执行文件即可获取REA逆向结果的小站点，出门前用Claude Code开了个/loop，搭配Fable5.2模型，基于土豆姐的无注释+lint最后防线+精简AGENTS.md方法论，期待回家后能直接收菜🤗",
+      "author": "@wquguru",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 84,
+      "pop": {
+        "likes": 84,
+        "views": 13346
+      },
+      "lang": "zh",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/FURUYAN123456/status/2126813636782096491",
+      "title": "https://github.com/morluto/rea 最近はこんなのもありますしね…改造するのにソースコードすら不要だという…",
+      "author": "@FURUYAN123456",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 431
+      },
+      "lang": "ja",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/PAdveronix32959/status/2126698851902132397",
+      "title": "não sou dev, mas tenho um cliente (contadores) que gostaria de ter um sistema próprio. eles usam a domínio, mas até hoje tem problemas. a in",
+      "author": "@PAdveronix32959",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 42
+      },
+      "lang": "pt",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/PackingProtons/status/2126353445833621763",
+      "title": "@MatthewBerman I'm trying to reverse engineer Softimage, but every tool I hook up REA up to, like Claude, won't do it.  softimage is dead so",
+      "author": "@PackingProtons",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 29
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/monoumaru/status/2126145818386379124",
+      "title": "那傻逼设备这里，我现在就不得不先使用rea开盒了（）",
+      "author": "@monoumaru",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 41
+      },
+      "lang": "zh",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/L574222968147/status/2126312750083412183",
+      "title": "Rea 逆向mcp真猛啊  电视，空调。，马桶都能破解  还有啥不能破解的吗  万物互联看来真要来了",
+      "author": "@L574222968147",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 4,
+      "pop": {
+        "likes": 4,
+        "views": 353
+      },
+      "lang": "zh",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/Viho_Huangg/status/2126350223660216341",
+      "title": "The case I keep coming back to is DX-Ball's sound-panning rebuild, verified byte-for-byte against 3,205 original x86 cases and all 63 compil",
+      "author": "@Viho_Huangg",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 89
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/osnoser1/status/2126399173612159170",
+      "title": "Indaga sobre una url que sirva para actualizar el firmware, por ahí podrías indagar. Si logras conseguir un firmware ya con REA puedes conse",
+      "author": "@osnoser1",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 333
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/JoacoRodriguez5/status/2126148002658296196",
+      "title": "Recuerdan Multi Theft Auto? A nadie se le ha ocurrido hacer ingeniería inversa con REA o algo e implementar la lógica de MTA a la build de G",
+      "author": "@JoacoRodriguez5",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 91
+      },
+      "lang": "fr",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/CuriousOnTech/status/2126182541568913475",
+      "title": "How to reverse-engineer apps using AI and build your own version.  There's a project called REA (Reverse Engineer Anything) that aims to mak",
+      "author": "@CuriousOnTech",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 7,
+      "pop": {
+        "likes": 7,
+        "views": 848
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/ORANGUTANo_o/status/2125955600375054445",
+      "title": "Anyone wondering how she did this?  She used REA (Reverse Engineer Anything) to explore everything.  Here's the GitHub repo if you want to t",
+      "author": "@ORANGUTANo_o",
+      "date": "2026-11-26",
+      "source": "X",
+      "kind": "貼文",
+      "score": 37,
+      "pop": {
+        "likes": 37,
+        "views": 8270
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/muyang9459486/status/2125954015779520816",
+      "title": "最近 REA（morluto/rea）和 IDA/Ghidra/JADX MCP 彻底火了，很多人问：逆向是不是被 AI 终结了？  说句实在话： AI 干掉的是“人工翻反编译”的体力活。一旦撞上强加固、OLLVM 混淆、Frida 过检测和内核风控，纯靠 Agent 照样卡死。",
+      "author": "@muyang9459486",
+      "date": "2026-11-26",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 51
+      },
+      "lang": "zh",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ArchiveExplorer/status/2125974635925610836",
+      "title": "It is becoming f*cking dangerous: you can now copy any feature from an app you pay for - what's inside the binary, which libraries do the re",
+      "author": "@ArchiveExplorer",
+      "date": "2026-11-26",
+      "source": "X",
+      "kind": "貼文",
+      "score": 183,
+      "pop": {
+        "likes": 183,
+        "views": 10532
+      },
+      "lang": "en",
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AnalyticsVidhya/status/2125437067492471234",
+      "title": "AI can now explain how any app works, even without the source code.  REA (Reverse Engineer Anything) is an open-source MCP server that lets ",
+      "author": "@AnalyticsVidhya",
+      "date": "2026-11-25",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 441
+      },
+      "lang": "en",
+      "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/shshajs85/status/2124846741681766724",
+      "title": "看到别人 App 里一个顺手的功能，心里痒痒想知道它到底咋实现的？以前只能干瞪眼，现在能让 Agent 直接帮你扒开看。  morluto/rea，一个给 Agent 用的逆向工程 MCP，47 万星，MIT 协议。  有真实例：DX-Ball 的音效定位算法从 x86 指令里还",
+      "author": "@shshajs85",
+      "date": "2026-11-23",
+      "source": "X",
+      "kind": "貼文",
+      "score": 13,
+      "pop": {
+        "likes": 13,
+        "views": 421
+      },
+      "lang": "zh",
+      "found": "2026-11-30"
+    },
     {
       "url": "https://github.com/CNCTrix/opencode-installation-guide",
       "title": "CNCTrix/opencode-installation-guide: Beginner-friendly OpenCode installation guide for Windows with REA, Ghidra, and free API key setup.",
@@ -157,7 +753,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-11-29"
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-11-30",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/rajatinfo/Anti-Master-REA",
@@ -61023,6 +61625,37 @@
   ],
   "runs": [
     {
+      "date": "2026-11-30",
+      "added": 35,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 240,
+        "githubCode": 46,
+        "hackerNews": 26,
+        "qiita": 51,
+        "devto": 150,
+        "juejin": 2,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 30
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 19,
+          "irrelevant": 2,
+          "errors": 0,
+          "toClaude": 28
+        },
+        "failed": 28,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-11-29",
       "added": 1,
       "stats": {
@@ -61874,36 +62507,7 @@
           "toClaude": 5
         }
       }
-    },
-    {
-      "date": "2026-11-15",
-      "added": 40,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 249,
-        "githubCode": 45,
-        "hackerNews": 25,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 5,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 30
-      },
-      "scoring": {
-        "scored": 25,
-        "jev": {
-          "low": 11,
-          "irrelevant": 4,
-          "errors": 0,
-          "toClaude": 25
-        }
-      }
     }
   ],
-  "updatedAt": "2026-11-29T04:33:48.295Z"
+  "updatedAt": "2026-11-30T00:24:20.871Z"
 }

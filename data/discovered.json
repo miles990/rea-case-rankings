@@ -1,13 +1,312 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "items": [
     {
-      "url": "https://github.com/pimlphm/3d-make-small-model",
-      "title": "pimlphm/3d-make-small-model: Local 9B model tools for validated 3D scenes, REA environments, and SFT/GRPO distillation",
+      "url": "https://github.com/MuhafizKhairi/rea-gemini-cli",
+      "title": "MuhafizKhairi/rea-gemini-cli: REA (Reverse Engineer Anything) skill untuk Gemini CLI + panduan install lokal",
+      "author": "MuhafizKhairi",
+      "date": "2026-11-30",
       "source": "GitHub",
-      "found": "2026-11-30",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/johnathanwbranson-commits/ReverseForge",
+      "title": "johnathanwbranson-commits/ReverseForge: Open-source Windows desktop frontend for REA and supporting reverse-engineering tools. Analyze authorized software and create development handoffs for coding agents.",
+      "author": "johnathanwbranson-commits",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/reverseanything/REAnything",
+      "title": "reverseanything/REAnything: Reverse engineer anything: a mine-then-build method + tools for Android APK, iOS IPA, Windows PE, macOS Mach-O, JavaScript, .NET, firmware. Pairs with REA — 219-command parity, one-command triage, AI-agent ready. Free, MIT.",
+      "author": "reverseanything",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/grayemon/letta-mods",
+      "title": "grayemon/letta-mods: Letta agent mods: graphify + REA with install script",
+      "author": "grayemon",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://github.com/9Bigbear/pixel-replica-harness-skill",
+      "title": "9Bigbear/pixel-replica-harness-skill: Antigravity Agent Skill for 1:1 Web UI replication with Chrome CDP REA, 4-gate Harness, and Service Adapter architecture",
+      "author": "9Bigbear",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/midnight_comms/status/2127541742367072612",
+      "title": "my next project is going to be trying to improve the Android APK support in REA, wish me luck. https://github.com/morluto/rea/blob/main/docs",
+      "author": "@midnight_comms",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 25
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/0xKarmi/status/2127516869833945109",
+      "title": "Unfairly f*cking free. Claude Code plus one GitHub repo just got a free 18-minute course on cloning any app from pure logic: • 0:26 - what r",
+      "author": "@0xKarmi",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 20,
+      "pop": {
+        "likes": 20,
+        "views": 3456
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/morluto/status/2127516582582919599",
+      "title": "repoprompt? say no more I wrote the first version of REA to try and figure out why repoprompt was so good 😂",
+      "author": "@morluto",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 64
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/clunk_games/status/2127502573653680468",
+      "title": "One of my hobbies lately is browsing the Google Play Store, finding promising apps, and using REA skills to reverse engineer them and build ",
+      "author": "@clunk_games",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 22
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/0rdlibrary/status/2127465632065290266",
+      "title": "My REA @bot ft. @morluto tech won the percolator bounty round 1 Then made this video after he did it. What a time to be alive. https://Bots.",
+      "author": "@0rdlibrary",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 259
+      },
+      "lang": "en",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/myOrdinaryBoy/status/2127427092673695833",
+      "title": "K-on Houkago Live!! matching decompilation project, if you're interested in helping or just being curious. it was done using REA tools on op",
+      "author": "@myOrdinaryBoy",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 37
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/wquguru/status/2127388189203874255",
+      "title": "小白也能用的在线REA，应用软件的X光机，基本上做的大差不差了： 1. 基于REA + DeepSeek Harness + DS V4.1 Flash 1017 2. 免费token（可能需要排队），也可以自带密钥 3. 支持20+应用格式，Windows/Android/Ma",
+      "author": "@wquguru",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 23,
+      "pop": {
+        "likes": 23,
+        "views": 2272
+      },
+      "lang": "zh",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/Xyphrion/status/2127304777856156027",
+      "title": "Using REA to trace SHA256 hashes gives a reproducible audit trail not just speculation",
+      "author": "@Xyphrion",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 12
+      },
+      "lang": "en",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://remigiuszzalewski.com/blog/reverse-engineer-any-app-with-rea-and-claude-code",
+      "title": "Reverse Engineer Any App with REA and Claude Code",
+      "author": "remigiuszzalewski.com",
+      "date": "2026-11-28",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/angel__of__God/status/2126684308962242907",
+      "title": "It's working. I've been winning games since almost one hour and they just banned my account and declined my withdrawal",
+      "source": "X",
+      "found": "2026-12-01",
       "relevant": false,
-      "scored": "2026-11-30",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/paonx_eth/status/2126673747125866615",
+      "title": "I LEAKED A WAY TO CUT ALL YOUR AI SUBSCRIPTIONS WITH GROK BOT 10 pages of prompts: audit what you pay for, then REPLACE it with grok bot, RE",
+      "author": "@paonx_eth",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 28,
+      "pop": {
+        "likes": 28,
+        "views": 817
+      },
+      "lang": "en",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/chrischjh/dsh-rea",
+      "title": "chrischjh/dsh-rea: REA (Reverse Engineer Anything) for DeepSeek Harness: rea MCP bridge with a supported-Node launcher, bundled REA skill, readiness self-check and update/compatibility check",
+      "author": "chrischjh",
+      "date": "2026-11-27",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://qiita.com/pitaspot/items/52bb1c0300c18a2f95d9",
+      "title": "コード非公開のサイトやゲームをAIが解析し、類似版を自動生成する「Craft Anything」",
+      "author": "pitaspot",
+      "date": "2026-11-27",
+      "source": "Qiita",
+      "kind": "文章",
+      "score": 0,
+      "lang": "ja",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/1red2black/status/2125257278811001217",
+      "title": "ВОПРОС. Подскажите лучшую аблитерированную/разблокированную модель для реверс-инжиниринга. На маленьких размерах видеопамяти, класса RTX3080",
+      "author": "@1red2black",
+      "date": "2026-11-24",
+      "source": "X",
+      "kind": "貼文",
+      "score": 77,
+      "pop": {
+        "likes": 77,
+        "views": 16945
+      },
+      "lang": "ru",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/Sad_HAMs_/status/2125248628004413798",
+      "title": "If you ever want to have fun with your phone: Enable developer options. Enable wireless debugging. Have claude code connect to it. Install R",
+      "author": "@Sad_HAMs_",
+      "date": "2026-11-24",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3943,
+      "pop": {
+        "likes": 3943,
+        "views": 119045
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://youtu.be/_EKjDn-GwrM",
+      "title": "基于AI逆向分析app应用程序，REA逆向app，使用REA逆向apk，REA分析apk程序的后门",
+      "author": "极客事纪MK",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 8,
+      "lang": "zh",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-01",
       "scored_by": "jev"
     },
     {
@@ -247,7 +546,13 @@
         "views": 20
       },
       "lang": "ja",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
     },
     {
       "url": "https://newsletter.remigiuszzalewski.com/p/reverse-engineer-any-app-with-rea",
@@ -384,18 +689,12 @@
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126816110703980572",
-      "title": "Yeah me neither, its actually sick! or is the emulator too keen! will watch some vids! Ive built 9 bang on emulators now bro... Reaboy for a",
-      "author": "@ScientificBrad",
-      "date": "2026-11-28",
+      "title": "Yeah me neither, its actually sick! or is the emulator too keen! will watch some vids! Ive built 9 bang on emulators now",
       "source": "X",
-      "kind": "貼文",
-      "score": 1,
-      "pop": {
-        "likes": 1,
-        "views": 15
-      },
-      "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-01",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126809590377443571",
@@ -411,15 +710,6 @@
       },
       "lang": "en",
       "found": "2026-11-30"
-    },
-    {
-      "url": "https://x.com/ScientificBrad/status/2126785612866883777",
-      "title": "How's that looking? Byte for byte port of the Gameboy ROM ported to android. Actually feels like I'm holding a #gamrboy ",
-      "source": "X",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-11-30",
-      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126668277258600505",
@@ -692,15 +982,6 @@
       "found": "2026-11-30"
     },
     {
-      "url": "https://x.com/ScientificBrad/status/2125402513918628351",
-      "title": "Messed up again 😂 Whilst developing a Game Gear emulator, I accidentally dropped a Master System ROM into it. Turns out",
-      "source": "X",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-11-30",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/shshajs85/status/2124846741681766724",
       "title": "看到别人 App 里一个顺手的功能，心里痒痒想知道它到底咋实现的？以前只能干瞪眼，现在能让 Agent 直接帮你扒开看。  morluto/rea，一个给 Agent 用的逆向工程 MCP，47 万星，MIT 协议。  有真实例：DX-Ball 的音效定位算法从 x86 指令里还",
       "author": "@shshajs85",
@@ -714,6 +995,33 @@
       },
       "lang": "zh",
       "found": "2026-11-30"
+    },
+    {
+      "url": "https://github.com/pimlphm/3d-make-small-model",
+      "title": "pimlphm/3d-make-small-model: Local 9B model tools for validated 3D scenes, REA environments, and SFT/GRPO distillation",
+      "source": "GitHub",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126785612866883777",
+      "title": "How's that looking? Byte for byte port of the Gameboy ROM ported to android. Actually feels like I'm holding a #gamrboy ",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2125402513918628351",
+      "title": "Messed up again 😂 Whilst developing a Game Gear emulator, I accidentally dropped a Master System ROM into it. Turns out",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-11-30",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/itskara4u/Ghidra-myversion",
@@ -61772,6 +62080,37 @@
   ],
   "runs": [
     {
+      "date": "2026-12-01",
+      "added": 21,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 245,
+        "githubCode": 45,
+        "hackerNews": 24,
+        "qiita": 51,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 21
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 7,
+          "irrelevant": 2,
+          "errors": 0,
+          "toClaude": 46
+        },
+        "failed": 46,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-11-30",
       "added": 11,
       "stats": {
@@ -62627,36 +62966,7 @@
           "toClaude": 7
         }
       }
-    },
-    {
-      "date": "2026-11-16",
-      "added": 32,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 242,
-        "githubCode": 44,
-        "hackerNews": 26,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 5,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 30
-      },
-      "scoring": {
-        "scored": 20,
-        "jev": {
-          "low": 9,
-          "irrelevant": 3,
-          "errors": 0,
-          "toClaude": 20
-        }
-      }
     }
   ],
-  "updatedAt": "2026-11-30T04:36:50.881Z"
+  "updatedAt": "2026-12-01T00:24:37.433Z"
 }

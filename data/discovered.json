@@ -2,6 +2,66 @@
   "updated": "2026-12-01",
   "items": [
     {
+      "url": "https://bsky.app/profile/nkjjb.bsky.social/post/3n3kypafpq22z",
+      "title": "If it drives out the unprofessional predatory real estate agents then it's not a bad thing at all. There are very good R",
+      "source": "Bluesky",
+      "found": "2026-12-01",
+      "relevant": false,
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AtamanCossack/status/2127612999951143324",
+      "title": "Same Go metadata, very different CLI latency: 8.5–10.2 ms with `go version -m` vs. 496–500 ms with REA. 126 timed runs across Mach-O, ELF an",
+      "author": "@AtamanCossack",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 4
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/wquguru/status/2127609610039357751",
+      "title": "逆向实例：最近很火的Starryblu，有朋友说它存在信息采集问题（客观来说法币金融类应用一向在这块比较严格），逆向一下它的安卓版，结果如下👇https://rea.wqu.guru/jobs/b162d8cbf6d96c12496c44c9ccdedd71",
+      "author": "@wquguru",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 89
+      },
+      "lang": "zh",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/wquguru/status/2127609600883167424",
+      "title": "🎉 REA+DSH，给 App 做了台在线 X 光机，💯开源。  我把40万🌟的 REA 和 30万🌟的 DSH 搬到了网页上，拖进一个安装包，几分钟就能看清App：  1. 到底连了哪些域名  2. 要了哪些敏感权限、安不安全  3. 每一条发现都能直接点进具体的代码 ",
+      "author": "@wquguru",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 13,
+      "pop": {
+        "likes": 13,
+        "views": 1472
+      },
+      "lang": "zh",
+      "found": "2026-12-01"
+    },
+    {
       "url": "https://github.com/MuhafizKhairi/rea-gemini-cli",
       "title": "MuhafizKhairi/rea-gemini-cli: REA (Reverse Engineer Anything) skill untuk Gemini CLI + panduan install lokal",
       "author": "MuhafizKhairi",
@@ -189,6 +249,51 @@
       "scored_by": "jev"
     },
     {
+      "url": "https://x.com/humayunk_/status/2127535938398253121",
+      "title": "added rea skills to claude and got it to make me a executeprogram clone to teach me french after using it to learn ts, neither language is e",
+      "author": "@humayunk_",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 68
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/MahmutGundogdu/status/2127392298468073544",
+      "title": "Bu REA vidoolarında clickbait olarak  \"Clone any app\" gibi naralar atılıyor da hala çok pahalı. Sol gibi çok da pahalı olmayan bir model kul",
+      "author": "@MahmutGundogdu",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 862
+      },
+      "lang": "de",
+      "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/flyingCedSeg/status/2127339106485096618",
+      "title": "What the fuck is that?  1. Install REA (Reverse Engineer Anything) Claude Artifact  2. Point it at any software 3. Rebuilt it as a Claude ar",
+      "author": "@flyingCedSeg",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 59
+      },
+      "lang": "en",
+      "found": "2026-12-01"
+    },
+    {
       "url": "https://remigiuszzalewski.com/blog/reverse-engineer-any-app-with-rea-and-claude-code",
       "title": "Reverse Engineer Any App with REA and Claude Code",
       "author": "remigiuszzalewski.com",
@@ -197,15 +302,6 @@
       "kind": "文章",
       "lang": "en",
       "found": "2026-12-01"
-    },
-    {
-      "url": "https://x.com/angel__of__God/status/2126684308962242907",
-      "title": "It's working. I've been winning games since almost one hour and they just banned my account and declined my withdrawal",
-      "source": "X",
-      "found": "2026-12-01",
-      "relevant": false,
-      "scored": "2026-12-01",
-      "scored_by": "jev"
     },
     {
       "url": "https://x.com/paonx_eth/status/2126673747125866615",
@@ -290,7 +386,32 @@
         "views": 119045
       },
       "lang": "en",
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-01",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://post.smzdm.com/p/a9546mm7/",
+      "title": "我用 REA 逆向了付费颜色 APP，结果很意外！_服务软件_什么值得买",
+      "author": "程序员鱼皮 Ta还没有介绍自己",
+      "date": "2026-11-20",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
       "found": "2026-12-01"
+    },
+    {
+      "url": "https://x.com/angel__of__God/status/2126684308962242907",
+      "title": "It's working. I've been winning games since almost one hour and they just banned my account and declined my withdrawal",
+      "source": "X",
+      "found": "2026-12-01",
+      "relevant": false,
+      "scored": "2026-12-01",
+      "scored_by": "jev"
     },
     {
       "url": "https://youtu.be/_EKjDn-GwrM",
@@ -688,15 +809,6 @@
       "scored_by": "jev"
     },
     {
-      "url": "https://x.com/ScientificBrad/status/2126816110703980572",
-      "title": "Yeah me neither, its actually sick! or is the emulator too keen! will watch some vids! Ive built 9 bang on emulators now",
-      "source": "X",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-12-01",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/ScientificBrad/status/2126809590377443571",
       "title": "#Sega #SG1000 done. 🕹️ Built in C#, 27 tests passed, every rom is playable. Double-click, drop in a cartridge, and off you go. 1983 called.",
       "author": "@ScientificBrad",
@@ -995,6 +1107,15 @@
       },
       "lang": "zh",
       "found": "2026-11-30"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126816110703980572",
+      "title": "Yeah me neither, its actually sick! or is the emulator too keen! will watch some vids! Ive built 9 bang on emulators now",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-01",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/pimlphm/3d-make-small-model",
@@ -62081,6 +62202,37 @@
   "runs": [
     {
       "date": "2026-12-01",
+      "added": 8,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 251,
+        "githubCode": 45,
+        "hackerNews": 30,
+        "qiita": 51,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 10
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 2,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 51
+        },
+        "failed": 51,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-12-01",
       "added": 21,
       "stats": {
         "githubShowAndTell": 19,
@@ -62937,36 +63089,7 @@
           "toClaude": 21
         }
       }
-    },
-    {
-      "date": "2026-11-16",
-      "added": 9,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 242,
-        "githubCode": 44,
-        "hackerNews": 27,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 5,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 16
-      },
-      "scoring": {
-        "scored": 7,
-        "jev": {
-          "low": 2,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 7
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-01T00:24:37.433Z"
+  "updatedAt": "2026-12-01T04:40:09.788Z"
 }

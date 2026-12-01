@@ -101978,34 +101978,39 @@
     },
     {
       "date": "2026-12-01",
-      "stars": 484790,
-      "stars_delta": 1188,
+      "stars": 485040,
+      "stars_delta": 1438,
       "new": [
-        "d-c5e7d731f6",
         "d-71219ba8c5",
         "d-86ed5a9378",
+        "d-8a981b8173",
+        "d-1181373522",
         "d-2ffcdc2106",
         "d-358b47964a",
         "d-01f65ff186",
+        "d-a6de067a7f",
+        "d-ca233a4a9f",
         "d-cb6e2e264b",
         "d-baf3b188ea",
+        "d-7164f3b31a",
         "d-75916a95eb",
         "d-20381f152f",
         "d-422eb1e5e1",
         "d-a1d4188484",
         "d-7fd499ffca",
-        "d-ffd0582e03"
+        "d-ffd0582e03",
+        "d-a0fb206aff"
       ],
       "stats": {
-        "count": 14,
+        "count": 19,
         "wow": {
-          "none": 14
+          "none": 19
         },
         "type": {
-          "case": 14
+          "case": 19
         },
         "status": {
-          "none": 14
+          "none": 19
         }
       },
       "rank": [
@@ -103523,6 +103528,7 @@
         "d-8e51c88ae7",
         "d-b7bab8c269",
         "apisitlee-mac-pitfalls",
+        "d-c5e7d731f6",
         "d-c3f34e5bbc",
         "d-b285e693a3",
         "d-ff26255c74",
@@ -103948,6 +103954,7 @@
         "d-638c7f2748",
         "d-eba5d51a83",
         "d-56c7d044e5",
+        "d-91136e9946",
         "d-f71e85fca8",
         "d-4eb3314b7f",
         "d-d6d43268cf",
@@ -104827,15 +104834,16 @@
         "d-3db45b5ca0",
         "d-9c31b3d5b4",
         "d-f55abfcdb7",
-        "d-c5e7d731f6",
         "d-e36969ee50",
         "d-4185c5c763",
         "d-71219ba8c5",
         "d-86ed5a9378",
+        "d-8a981b8173",
         "d-7a353c8a79",
         "d-11010a856c",
         "d-d384d183f5",
         "d-26e5c8e6c6",
+        "d-1181373522",
         "d-3b66bdaeda",
         "d-ca1ae12e9f",
         "d-57b71e8d87",
@@ -104850,10 +104858,13 @@
         "d-56b0320dcd",
         "d-dc51d952d0",
         "d-c76c439ed7",
+        "d-a6de067a7f",
         "d-cd5f19041c",
+        "d-ca233a4a9f",
         "d-c44ca08044",
         "d-cb6e2e264b",
         "d-baf3b188ea",
+        "d-7164f3b31a",
         "d-75916a95eb",
         "d-20381f152f",
         "d-422eb1e5e1",
@@ -104870,6 +104881,7 @@
         "d-ffd0582e03",
         "d-352c998b6e",
         "d-2a3375ebbb",
+        "d-a0fb206aff",
         "d-b8da6143f9",
         "d-5d5153be4b"
       ]

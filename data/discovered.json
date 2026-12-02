@@ -1,14 +1,434 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "items": [
     {
-      "url": "https://bsky.app/profile/nkjjb.bsky.social/post/3n3kypafpq22z",
-      "title": "If it drives out the unprofessional predatory real estate agents then it's not a bad thing at all. There are very good R",
-      "source": "Bluesky",
-      "found": "2026-12-01",
+      "url": "https://github.com/qbrahym02-cmyk/REA",
+      "title": "qbrahym02-cmyk/REA: Agent skills catalog",
+      "source": "GitHub",
+      "found": "2026-12-02",
       "relevant": false,
-      "scored": "2026-12-01",
+      "scored": "2026-12-02",
       "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/Pi-in-Go/pig-rea",
+      "title": "Pi-in-Go/pig-rea: The REA harness: Reverse Engineer Anything (rea-agents) and a pinned Node runtime packaged as a fused PiG Piglet.",
+      "author": "Pi-in-Go",
+      "date": "2026-12-01",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/Fadliramadha/hermes-skills-repo",
+      "title": "Fadliramadha/hermes-skills-repo: Hermes skills bundle + REA/BugTraceAI stack",
+      "author": "Fadliramadha",
+      "date": "2026-12-01",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/beicaiai/beicaiworkflow",
+      "title": "beicaiai/beicaiworkflow: 全能力逆向工程工作流 · 六阶段流水线：一个编排层 + 一条证据总线 + 两条互不越界的分环。把 REA / Ghidra / IDA / JADX / Craft / Rust / Safe / Fast / Shrink 九个工具编成可复现、可审计、可交接的产线。作者：贝才",
+      "author": "beicaiai",
+      "date": "2026-12-01",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "zh",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://github.com/yanj123/yanj123.github.io",
+      "title": "yanj123/yanj123.github.io: Understand existing software, plan reconstructions, and build and validate results with this open-source AI agent skill compatible with REA.",
+      "author": "yanj123",
+      "date": "2026-12-01",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://www.mk.co.kr/jp/culture/12222930",
+      "title": "AIが作り、分析するソフト…有料ソフトの時代は終わったのか？【AI Nexus】 - MK",
+      "author": "조진혁(칼럼니스트, 외부기고자",
+      "date": "2026-12-01",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ja",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/zihua0/status/2127634340876345661",
+      "title": "原来 Google 也是草台班子啊，Antigravity 启动的时候会去检测账号所属的国家地区，这个检测竟然是放在客户端做的，REA 简单逆向一下把 Go 二进制代码改掉就能正常使用了🥲",
+      "author": "@zihua0",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 351,
+      "pop": {
+        "likes": 351,
+        "views": 69564
+      },
+      "lang": "zh",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/flyingCedSeg/status/2127695902831763488",
+      "title": "I pointed Claude at REA (reverse engineer anything), asked to convert it into an artifact, logged into Clay and it just replicated the whole",
+      "author": "@flyingCedSeg",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 36
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/flyingCedSeg/status/2127821509410644121",
+      "title": "I Built an artifcat off of REA, so now it converts any saas into an artifact. Replaced Clay, Gojiberry, Instantly and Heyreach. SaaS isn't d",
+      "author": "@flyingCedSeg",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 33
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/AnotherWayIn/status/2127707607624466772",
+      "title": "Given it took me about an hour using REA to make an almost identical version of burp pro I think the other 75% might soon be the next “under",
+      "author": "@AnotherWayIn",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 1052
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/ironcarbs/status/2127703452147220701",
+      "title": "Who else is addicted to using REA to replicate and rebuild some of your most regularly used software?",
+      "author": "@ironcarbs",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 363
+      },
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/chenzi0103/status/2127756553776508949",
+      "title": "试一下rea 我用rea破解了发信api",
+      "author": "@chenzi0103",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 40
+      },
+      "lang": "zh",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/0rdlibrary/status/2127831192950960448",
+      "title": "My clawd chain @bot forked @solana My reverse engineer anything @bot Solved the round 1 percolator bounty. You really can do anything with @",
+      "author": "@0rdlibrary",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 199
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/xingyuwang/status/2127738967646949607",
+      "title": "同一台 Mac，做同样四项逆向任务：REA 的 MCP 加配套技能花了 3.36 美元，leanrea 用一份 8 KB 的说明书配合现成工具，花了 2.17 美元。可要是什么插件都不加呢？2.21 美元。",
+      "author": "@xingyuwang",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 164
+      },
+      "lang": "zh",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/ChuunibyouGuild/status/2127657590867763674",
+      "title": "I use OpenMausBot. Opus or Fable sit about the agent teams. One focuses on documentation or research like REA tool calls, planning. The GLM ",
+      "author": "@ChuunibyouGuild",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 45
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/sketch942001/status/2127629087179243946",
+      "title": "单周再涨 1.21 万星、GitHub 总星标突破 483.2k 的开源项目 REA（morluto/rea，Reverse Engineer Anything v6.10.1），通过一条 npx rea-agents setup 命令就把整套二进制与应用行为逆向工具链封装成了统",
+      "author": "@sketch942001",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 122
+      },
+      "lang": "zh",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/wanliyao661/status/2127711179954860190",
+      "title": "以 REA 逆向工程项目为例。REA 涉及 MCP、原生二进制分析、Ghidra 等工具链。虽然可以部署在 VPS，再通过 MCP 接入本地 Codex，但对于个人学习和分析而言，本地 WSL2 往往更加合适。既能获得 Linux 环境的兼容性，又能减少文件传输、网络延迟和额外维",
+      "author": "@wanliyao661",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 80
+      },
+      "lang": "zh",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/wy_ones/status/2127762273188102507",
+      "title": "给 agent 塞一堆工具，不如告诉它哪条命令最快。leanrea 就一个 8 KB 的 skill 文件，说能顶掉逆向工具 REA：不要 MCP，不要 207 个工具，直接让 agent 用 jadx、Ghidra 这些现成命令，作者自己测的快 38%、便宜 35%。你让 ag",
+      "author": "@wy_ones",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 5,
+      "pop": {
+        "likes": 5,
+        "views": 201
+      },
+      "lang": "zh",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/Jocker_zero/status/2127645489252495780",
+      "title": "An 8 KB text file promising to replace a 207-tool MCP stack is an attention grab. The more important issue is context cost. leanrea says it ",
+      "author": "@Jocker_zero",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 47
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/rfanazhari/status/2127631525931897003",
+      "title": "respect udah dibedah sampe mode on demand-nya. 400 ribu vs 34,9 ribu itu jauh banget, dan yang viral pasti yang 400 ribu wkwk gw malah penas",
+      "author": "@rfanazhari",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 23
+      },
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/UNC415/status/2127451238325187008",
+      "title": "Why install morluto/rea and risk getting your Claude account nuked when native Claude / Fable + standard plugins already gets the job done c",
+      "author": "@UNC415",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 146
+      },
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://juejin.cn/post/7713498125888929807",
+      "title": "REA：从汇编到 Agent 编排",
+      "author": "土土哥tutuge",
+      "date": "2026-11-29",
+      "source": "掘金",
+      "kind": "文章",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 14
+      },
+      "lang": "zh",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/VadilloKob12501/status/2126478099529506915",
+      "title": "I mostly use Codex CLI paired with reverse engineer anything for my own personal projects what exactly is deepseek? I’m super new to the age",
+      "author": "@VadilloKob12501",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 343
+      },
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/aakashrtd/status/2125963933752480218",
+      "title": "\"I reverse engineered bla bla bla, bla bla, bla bla blaa, it reads your wifi, battery, other apps on your phone, bad, bad, bla, bla, bla\" No",
+      "author": "@aakashrtd",
+      "date": "2026-11-26",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 49
+      },
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AlexxForged/status/2125834205628149853",
+      "title": "Calling a one-line open-source install (npx rea agent setup) an \"8-module course\" while stapling someone else's viral tweets to it is peak X",
+      "author": "@AlexxForged",
+      "date": "2026-11-26",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 103
+      },
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/7zMgg8mxU-8",
+      "title": "REA totalmente gratis con Opencode: Clona cualquier App gratis!",
+      "author": "VademecumIA",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 1964,
+      "lang": "en",
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://korben.info/ko/rea-ai-eijeonteu-riboseu-enjinieoring-teseuteu.html",
+      "title": "REA - AI 에이전트로 리버스 엔지니어링을 해봤어요",
+      "author": "korben.info",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ko",
+      "found": "2026-12-02"
     },
     {
       "url": "https://x.com/AtamanCossack/status/2127612999951143324",
@@ -402,7 +822,22 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-01"
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/nkjjb.bsky.social/post/3n3kypafpq22z",
+      "title": "If it drives out the unprofessional predatory real estate agents then it's not a bad thing at all. There are very good R",
+      "source": "Bluesky",
+      "found": "2026-12-01",
+      "relevant": false,
+      "scored": "2026-12-01",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/angel__of__God/status/2126684308962242907",
@@ -977,7 +1412,13 @@
         "views": 848
       },
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126458278628729248",
@@ -1106,7 +1547,13 @@
         "views": 421
       },
       "lang": "zh",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126816110703980572",
@@ -1171,7 +1618,13 @@
       "kind": "影片",
       "score": 1205,
       "lang": "zh",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/CNCTrix/opencode-installation-guide",
@@ -1215,7 +1668,13 @@
       "kind": "文章",
       "score": 0,
       "lang": "en",
-      "found": "2026-11-29"
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://juejin.cn/post/7712880724412956713",
@@ -1298,7 +1757,13 @@
       "kind": "貼文",
       "score": 2,
       "lang": "en",
-      "found": "2026-11-29"
+      "found": "2026-11-29",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/diamondrubinny/Norea",
@@ -62201,6 +62666,37 @@
   ],
   "runs": [
     {
+      "date": "2026-12-02",
+      "added": 27,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 250,
+        "githubCode": 45,
+        "hackerNews": 27,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 3,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 30
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 16,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 61
+        },
+        "failed": 61,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-12-01",
       "added": 8,
       "stats": {
@@ -63060,36 +63556,7 @@
           "toClaude": 5
         }
       }
-    },
-    {
-      "date": "2026-11-17",
-      "added": 27,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 240,
-        "githubCode": 44,
-        "hackerNews": 28,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 4,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 15
-      },
-      "scoring": {
-        "scored": 21,
-        "jev": {
-          "low": 5,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 21
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-01T04:40:09.788Z"
+  "updatedAt": "2026-12-02T00:24:34.682Z"
 }

@@ -2,11 +2,23 @@
   "updated": "2026-12-02",
   "items": [
     {
-      "url": "https://github.com/qbrahym02-cmyk/REA",
-      "title": "qbrahym02-cmyk/REA: Agent skills catalog",
-      "source": "GitHub",
+      "url": "https://x.com/FideFortitudine/status/2127970890440941879",
+      "title": "It’s not something I’m going to release publicly. You can very easily have codex use REA to make your own version. Use binance and Hyperliqu",
+      "author": "@FideFortitudine",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 12
+      },
+      "lang": "en",
       "found": "2026-12-02",
-      "relevant": false,
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
       "scored": "2026-12-02",
       "scored_by": "jev"
     },
@@ -209,7 +221,13 @@
         "views": 45
       },
       "lang": "en",
-      "found": "2026-12-02"
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/sketch942001/status/2127629087179243946",
@@ -224,7 +242,13 @@
         "views": 122
       },
       "lang": "zh",
-      "found": "2026-12-02"
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "tested",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/wanliyao661/status/2127711179954860190",
@@ -275,7 +299,13 @@
         "views": 47
       },
       "lang": "en",
-      "found": "2026-12-02"
+      "found": "2026-12-02",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/rfanazhari/status/2127631525931897003",
@@ -297,6 +327,51 @@
       "status": "reported",
       "scored": "2026-12-02",
       "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/Klonzu/status/2127821239297220942",
+      "title": "holy sh*t. 697 functions in, 696 matched exactly, 0 lines copied. stop adding \"just rewrite it\" to your reverse prompts. REA // REVERSE ANYT",
+      "author": "@Klonzu",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 16,
+      "pop": {
+        "likes": 16,
+        "views": 474
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/oliveiraacc/status/2127806035180032027",
+      "title": "I upgraded my old bluetooth speakers Soundcore Motion+ firmware. One of them were years behaving wierdly (seemed very slow, played startup s",
+      "author": "@oliveiraacc",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 27
+      },
+      "lang": "en",
+      "found": "2026-12-02"
+    },
+    {
+      "url": "https://x.com/superdoccimo/status/2127685928839757907",
+      "title": "話題のRust製NVIDIAドライバ「nvdriver」の中身を数えたところ、名前の問題だけでは済まないものが入っていました。NVIDIAの非公開ドライバ（580.178.04）を逆コンパイルした擬似コードが約230関数・約1万6700行分と、その非公開ドライバから抜き出したGP",
+      "author": "@superdoccimo",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 375
+      },
+      "lang": "ja",
+      "found": "2026-12-02"
     },
     {
       "url": "https://x.com/UNC415/status/2127451238325187008",
@@ -400,6 +475,15 @@
       "wow": 1,
       "category": "報導 / 評論",
       "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/qbrahym02-cmyk/REA",
+      "title": "qbrahym02-cmyk/REA: Agent skills catalog",
+      "source": "GitHub",
+      "found": "2026-12-02",
+      "relevant": false,
       "scored": "2026-12-02",
       "scored_by": "jev"
     },
@@ -721,7 +805,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-12-01"
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/paonx_eth/status/2126673747125866615",
@@ -1003,7 +1093,13 @@
         "views": 199
       },
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/PeterJev/status/2127153567848894613",
@@ -1118,7 +1214,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/tonnylegacy18/status/2126750175163257135",
@@ -1133,7 +1235,13 @@
         "views": 400
       },
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/iamayushrawat/status/2126557152575967303",
@@ -1169,7 +1277,13 @@
         "views": 296084
       },
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ProtienHead/status/2126787843423105068",
@@ -1184,7 +1298,13 @@
         "views": 35
       },
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/wquguru/status/2126548712742863177",
@@ -1245,18 +1365,12 @@
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126809590377443571",
-      "title": "#Sega #SG1000 done. 🕹️ Built in C#, 27 tests passed, every rom is playable. Double-click, drop in a cartridge, and off you go. 1983 called.",
-      "author": "@ScientificBrad",
-      "date": "2026-11-28",
+      "title": "#Sega #SG1000 done. 🕹️ Built in C#, 27 tests passed, every rom is playable. Double-click, drop in a cartridge, and off ",
       "source": "X",
-      "kind": "貼文",
-      "score": 2,
-      "pop": {
-        "likes": 2,
-        "views": 561
-      },
-      "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126668277258600505",
@@ -1344,18 +1458,12 @@
     },
     {
       "url": "https://x.com/Viho_Huangg/status/2126350223660216341",
-      "title": "The case I keep coming back to is DX-Ball's sound-panning rebuild, verified byte-for-byte against 3,205 original x86 cases and all 63 compil",
-      "author": "@Viho_Huangg",
-      "date": "2026-11-27",
+      "title": "The case I keep coming back to is DX-Ball's sound-panning rebuild, verified byte-for-byte against 3,205 original x86 cas",
       "source": "X",
-      "kind": "貼文",
-      "score": 1,
-      "pop": {
-        "likes": 1,
-        "views": 89
-      },
-      "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/osnoser1/status/2126399173612159170",
@@ -1443,18 +1551,12 @@
     },
     {
       "url": "https://x.com/ScientificBrad/status/2126453941525524819",
-      "title": "Bruce Tomlin had the right key all along. I pulled apart the #Atari7800 NTSC #BIOS and checked his maths: p × q = N. All 956 bits matched. T",
-      "author": "@ScientificBrad",
-      "date": "2026-11-27",
+      "title": "Bruce Tomlin had the right key all along. I pulled apart the #Atari7800 NTSC #BIOS and checked his maths: p × q = N. All",
       "source": "X",
-      "kind": "貼文",
-      "score": 0,
-      "pop": {
-        "likes": 0,
-        "views": 68
-      },
-      "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/ORANGUTANo_o/status/2125955600375054445",
@@ -1532,7 +1634,13 @@
         "views": 441
       },
       "lang": "en",
-      "found": "2026-11-30"
+      "found": "2026-11-30",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/shshajs85/status/2124846741681766724",
@@ -1917,12 +2025,11 @@
     {
       "url": "https://zexingguo.com/blog/rea-reverse-engineer-anything",
       "title": "Jack Guo — Notes & Writing",
-      "author": "zexingguo.com",
-      "date": "2026-10-17",
       "source": "Web",
-      "kind": "文章",
-      "lang": "en",
-      "found": "2026-11-28"
+      "found": "2026-11-28",
+      "relevant": false,
+      "scored": "2026-12-02",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/Heretek-AI/opencode-rea",
@@ -62667,6 +62774,37 @@
   "runs": [
     {
       "date": "2026-12-02",
+      "added": 4,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 253,
+        "githubCode": 45,
+        "hackerNews": 31,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 2,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 11
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 11,
+          "irrelevant": 4,
+          "errors": 0,
+          "toClaude": 50
+        },
+        "failed": 50,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-12-02",
       "added": 27,
       "stats": {
         "githubShowAndTell": 20,
@@ -63527,36 +63665,7 @@
         },
         "error": "claude CLI unavailable; remaining items stay unscored"
       }
-    },
-    {
-      "date": "2026-11-17",
-      "added": 6,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 239,
-        "githubCode": 44,
-        "hackerNews": 33,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 4,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 15
-      },
-      "scoring": {
-        "scored": 5,
-        "jev": {
-          "low": 1,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 5
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-02T00:24:34.682Z"
+  "updatedAt": "2026-12-02T04:38:17.644Z"
 }

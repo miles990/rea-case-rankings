@@ -2,6 +2,77 @@
   "updated": "2026-12-03",
   "items": [
     {
+      "url": "https://github.com/weitongxucc-dev/problem-to-delivery-workbench",
+      "title": "weitongxucc-dev/problem-to-delivery-workbench: Desktop-first problem-to-delivery workbench with Plane, agent runtimes, evidence, REA, and GitHub connectors",
+      "author": "weitongxucc-dev",
+      "date": "2026-12-03",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-03",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/nencheppanpoo/status/2128333340134809994",
+      "title": "Then , i tried again to connect, it failed. Then i switched to astra 6.2, it read through every evidence and tried and i",
+      "source": "X",
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/nencheppanpoo/status/2128333334103408681",
+      "title": "I have an issue with my smart air purifier, i was unable to connect to the WiFi,  for more than 2 years. I gave Sol 6.2 to connect via app, ",
+      "author": "@nencheppanpoo",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 50
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/mathiasonea/status/2128307947377918082",
+      "title": "So yesterday I started implementing the first one with Laravel Rust: A small little CRM with quotation and invoicing baked in. Here is the p",
+      "author": "@mathiasonea",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 197
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/GaoXiaoxiao2022/status/2128280243266101416",
+      "title": "原来世界顶级大厂 Google，骨子里也是个草台班子。  最近有人扒了一下 Google Antigravity 的启动逻辑，直接看笑了：它确实会严格检测账号所属的国家地区，但这个核心校验，竟然是直接写在客户端本地的。  拿 REA 简单逆向一下，把 Go 二进制里的判断代码一改",
+      "author": "@GaoXiaoxiao2022",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 1221
+      },
+      "lang": "zh",
+      "found": "2026-12-03"
+    },
+    {
       "url": "https://github.com/XiaolanLin808/sango2-ios",
       "title": "XiaolanLin808/sango2-ios: Unofficial iOS port slice of 三國群英傳 2 (reverse engineered with REA/Ghidra)",
       "author": "XiaolanLin808",
@@ -289,6 +360,42 @@
       "wow": 1,
       "scored": "2026-12-03",
       "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/0rdlibrary/status/2128139625260614045",
+      "title": "Claimed a percolator bounty with REA @bot https://x.ai/bot/cl6RKn7Bk4x3OFwwEs-R8",
+      "author": "@0rdlibrary",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 31
+      },
+      "lang": "en",
+      "found": "2026-12-03",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AkitaOnRails/status/2127882363153645710",
+      "title": "Andei brincando bastante de launchers, decomp/recomp de games e finalmente documentei o que aprendi até agora:  \"Como fazer recomp de jogos ",
+      "author": "@AkitaOnRails",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 198,
+      "pop": {
+        "likes": 198,
+        "views": 5550
+      },
+      "lang": "pt",
+      "found": "2026-12-03"
     },
     {
       "url": "https://x.com/QuixiAI/status/2126428149378388330",
@@ -63667,6 +63774,37 @@
   "runs": [
     {
       "date": "2026-12-03",
+      "added": 7,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 236,
+        "githubCode": 45,
+        "hackerNews": 31,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 14
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 2,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 4
+        },
+        "failed": 4,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-12-03",
       "added": 19,
       "stats": {
         "githubShowAndTell": 20,
@@ -64526,38 +64664,7 @@
           "toClaude": 47
         }
       }
-    },
-    {
-      "date": "2026-11-18",
-      "added": 18,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 242,
-        "githubCode": 44,
-        "hackerNews": 30,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 2,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 23
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 7,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 29
-        },
-        "failed": 29,
-        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
-      }
     }
   ],
-  "updatedAt": "2026-12-03T00:25:13.587Z"
+  "updatedAt": "2026-12-03T04:39:28.775Z"
 }

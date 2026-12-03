@@ -93447,21 +93447,20 @@
       "new": [
         "d-f5b6a62010",
         "d-c76c439ed7",
-        "d-352c998b6e",
         "d-2a3375ebbb",
-        "d-b8da6143f9",
-        "d-5d5153be4b"
+        "d-b8da6143f9"
       ],
       "stats": {
-        "count": 6,
+        "count": 4,
         "wow": {
-          "none": 6
+          "2": 4
         },
         "type": {
-          "case": 6
+          "case": 1,
+          "app": 3
         },
         "status": {
-          "none": 6
+          "shipped": 4
         }
       },
       "rank": [
@@ -96256,6 +96255,28 @@
         "d-2a3375ebbb",
         "d-b8da6143f9",
         "d-5d5153be4b"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "REA 生態擴張：Android 移植與多宿主安裝工具同日冒出",
+          "summary": "11 月 28 日的 5 個項目全是生態整合：Android 離線 APK 逆向工具包（約 1.1 GB）、OpenCode 外掛、跨 agent 宿主安裝驗證工具、跨平台一鍵安裝腳本，以及彙整中心。GitHub 星數增至 481300，比前一紀錄多 1277。這些項目多半只有打包、安裝與文件，沒有針對具體目標的分析成果，顯示 REA 正往更多平台與宿主擴散，但實測證據仍然薄弱。"
+        },
+        "en": {
+          "headline": "REA ecosystem widens: Android port and multi-host installers land together",
+          "summary": "All five items on Nov 28 are ecosystem plumbing: an offline Android APK reversing kit (~1.1 GB), an OpenCode plugin, an install-and-assert tool for several agent hosts, cross-platform one-click setup scripts, and a hub page. GitHub stars rose to 481,300, up 1,277 from the previous record. Most entries offer packaging, installers and docs but no analysis results on real targets, so REA is spreading to more platforms and hosts while hands-on evidence remains thin."
+        },
+        "zh-CN": {
+          "headline": "REA 生态扩张：Android 移植与多宿主安装工具同日冒出",
+          "summary": "11 月 28 日的 5 个项目全是生态整合：Android 离线 APK 逆向工具包（约 1.1 GB）、OpenCode 插件、跨 agent 宿主安装验证工具、跨平台一键安装脚本，以及汇总中心。GitHub 星数增至 481300，比前一纪录多 1277。这些项目多半只有打包、安装与文档，没有针对具体目标的分析成果，显示 REA 正向更多平台与宿主扩散，但实测证据仍然薄弱。"
+        }
+      },
+      "signals": [
+        "G"
+      ],
+      "highlights": [
+        "d-f5b6a62010",
+        "d-2a3375ebbb",
+        "d-c76c439ed7"
       ]
     },
     {
@@ -96264,24 +96285,24 @@
       "stars_delta": 1097,
       "new": [
         "d-4185c5c763",
-        "d-25e7326548",
         "d-56b0320dcd",
         "d-dc51d952d0",
-        "d-e3c933ca7c",
-        "d-9cdb974662",
-        "d-83046c5ed5",
-        "d-bf8b62dabb"
+        "d-83046c5ed5"
       ],
       "stats": {
-        "count": 8,
+        "count": 4,
         "wow": {
-          "none": 8
+          "2": 3,
+          "5": 1
         },
         "type": {
-          "case": 8
+          "app": 2,
+          "case": 1,
+          "learn": 1
         },
         "status": {
-          "none": 8
+          "shipped": 3,
+          "tested": 1
         }
       },
       "rank": [
@@ -99088,6 +99109,30 @@
         "d-2a3375ebbb",
         "d-b8da6143f9",
         "d-5d5153be4b"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "REA 逆向《王國：經典版》並復刻成瀏覽器可玩版",
+          "summary": "當天最亮眼的是一個完整案例：作者用 REA 靜態分析 Unity 託管程式集，與原機插樁記錄交叉驗證，再以 JS 加 Canvas 重寫成可線上試玩的版本，並公開採樣與測試。另一端出現專門偵測並欺騙包含 REA 在內分析工具的防逆向工具包，但作者承認客戶端防護只能提高成本，且沒有實際攔截效果的證據。GitHub 星數增至 482397（增加 1097），其餘多為入門教學與介紹文章。"
+        },
+        "en": {
+          "headline": "REA reverse-engineers Kingdom Classic into a playable browser clone",
+          "summary": "The standout item is a full case: the author used REA for static analysis of Unity managed assemblies, cross-checked it against instrumented runs on the original, then rewrote the game in plain JS and Canvas as an online playable version, publishing the captured samples and tests. At the other end, an anti-reverse-engineering kit that detects and misleads analysis tools including REA appeared, though its author admits client-side defenses only raise costs and no evidence shows it actually blocks REA. GitHub stars rose to 482,397 (up 1,097); most other items were beginner guides and intro articles."
+        },
+        "zh-CN": {
+          "headline": "REA 逆向《王国：经典版》并复刻成浏览器可玩版",
+          "summary": "当天最亮眼的是一个完整案例：作者用 REA 静态分析 Unity 托管程序集，与原机插桩记录交叉验证，再以 JS 加 Canvas 重写成可在线试玩的版本，并公开采样与测试。另一端出现专门检测并欺骗包含 REA 在内分析工具的防逆向工具包，但作者承认客户端防护只能提高成本，且没有实际拦截效果的证据。GitHub 星数增至 482397（增加 1097），其余多为入门教程与介绍文章。"
+        }
+      },
+      "signals": [
+        "A",
+        "B",
+        "C"
+      ],
+      "highlights": [
+        "d-56b0320dcd",
+        "d-4185c5c763",
+        "d-dc51d952d0"
       ]
     },
     {
@@ -99095,38 +99140,28 @@
       "stars": 483602,
       "stars_delta": 1205,
       "new": [
-        "d-f55abfcdb7",
-        "d-e36969ee50",
-        "d-7a353c8a79",
-        "d-11010a856c",
-        "d-d384d183f5",
-        "d-26e5c8e6c6",
-        "d-3b66bdaeda",
-        "d-ca1ae12e9f",
-        "d-57b71e8d87",
-        "d-764f5f7365",
-        "d-363cf37624",
-        "d-29cedb94a5",
         "d-c5179addac",
-        "d-cd5f19041c",
-        "d-c44ca08044",
-        "d-308deebf52",
         "d-431fc0b056",
         "d-4eed501627",
         "d-57d3933517",
-        "d-1abcbbc912",
-        "d-c740260661"
+        "d-1abcbbc912"
       ],
       "stats": {
-        "count": 21,
+        "count": 5,
         "wow": {
-          "none": 21
+          "2": 2,
+          "3": 1,
+          "4": 1,
+          "5": 1
         },
         "type": {
-          "case": 21
+          "app": 3,
+          "case": 2
         },
         "status": {
-          "none": 21
+          "reported": 1,
+          "shipped": 2,
+          "tested": 2
         }
       },
       "rank": [
@@ -101974,6 +102009,30 @@
         "d-2a3375ebbb",
         "d-b8da6143f9",
         "d-5d5153be4b"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "REA 星數破 48 萬，Saturn 遊戲原生移植案登頂",
+          "summary": "11 月 30 日星數升至 483602，單日增加 1205。最值得看的是用 REA 與 Ghidra 把 Saturn《Bug Too!》移植為原生 Windows 版，並解析 70/70 BFF 容器，另有華為 Watch 2 感測器程式 shd 的逆向（423 個函式）。AntiRea 則嘗試量測 REA 抗逆向保護效果，顯示驗證與評分開始受重視。其餘多為 X 上的泛介紹與自述貼文，缺乏具體證據。"
+        },
+        "en": {
+          "headline": "REA passes 480k stars; native Saturn game port leads the day",
+          "summary": "GitHub stars rose to 483,602 on Nov 30, up 1,205. The standout cases are a native Windows port of Saturn's Bug Too! built with REA and Ghidra (70/70 BFF containers parsed) and a reverse of the Huawei Watch 2 sensor-hub daemon shd (423 functions decompiled) to reach its GPS. AntiRea, a benchmark that grades REA against protected samples, points to growing interest in verification. Most other items are X posts with general praise or unsupported claims."
+        },
+        "zh-CN": {
+          "headline": "REA 星数破 48 万，Saturn 游戏原生移植案居首",
+          "summary": "11 月 30 日星数升至 483602，单日增加 1205。最值得看的是用 REA 与 Ghidra 把 Saturn《Bug Too!》移植为原生 Windows 版，并解析 70/70 BFF 容器，另有华为 Watch 2 传感器程序 shd 的逆向（423 个函数）。AntiRea 则尝试衡量 REA 抗逆向保护效果，显示验证与评分开始受重视。其余多为 X 上的泛介绍与自述帖子，缺乏具体证据。"
+        }
+      },
+      "signals": [
+        "B",
+        "C",
+        "D"
+      ],
+      "highlights": [
+        "d-4eed501627",
+        "d-1abcbbc912",
+        "d-431fc0b056"
       ]
     },
     {
@@ -101981,36 +102040,35 @@
       "stars": 485040,
       "stars_delta": 1438,
       "new": [
-        "d-71219ba8c5",
         "d-86ed5a9378",
         "d-8a981b8173",
-        "d-1181373522",
-        "d-2ffcdc2106",
         "d-358b47964a",
         "d-01f65ff186",
         "d-a6de067a7f",
-        "d-ca233a4a9f",
-        "d-cb6e2e264b",
         "d-baf3b188ea",
         "d-7164f3b31a",
         "d-75916a95eb",
         "d-20381f152f",
         "d-422eb1e5e1",
         "d-a1d4188484",
-        "d-7fd499ffca",
-        "d-ffd0582e03",
-        "d-a0fb206aff"
+        "d-ffd0582e03"
       ],
       "stats": {
-        "count": 19,
+        "count": 12,
         "wow": {
-          "none": 19
+          "2": 9,
+          "3": 2,
+          "4": 1
         },
         "type": {
-          "case": 19
+          "app": 7,
+          "case": 3,
+          "learn": 2
         },
         "status": {
-          "none": 19
+          "shipped": 7,
+          "reported": 3,
+          "tested": 2
         }
       },
       "rank": [
@@ -104884,6 +104942,30 @@
         "d-a0fb206aff",
         "d-b8da6143f9",
         "d-5d5153be4b"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "REA 周邊工具大量湧現：桌面前端、線上分析服務與各式整合",
+          "summary": "12 月 1 日 REA 星數增至 485,040（前一紀錄 483,602，增加 1,438）。當天討論集中在周邊擴充：Windows 桌面前端 ReverseForge、可上傳安裝包的線上分析服務、DeepSeek Harness 的 MCP 橋接，以及 Gemini CLI、Letta 的技能包。真正的逆向成果很少，僅有一個遊戲匹配反編譯專案，多數項目只是整合或安裝教學，也有人批評「複製任何 App」成本仍高。這顯示 REA 正從單一工具擴展為生態系，但驗證與成本仍是待解的問題。"
+        },
+        "en": {
+          "headline": "REA ecosystem booms: desktop front end, web analyzers and new integrations",
+          "summary": "On Dec 1 REA's GitHub stars rose to 485,040 (previous record 483,602, up 1,438). Discussion centered on add-ons: the ReverseForge Windows desktop front end, online services where you upload an installer for analysis, a DeepSeek Harness MCP bridge, and skill packs for Gemini CLI and Letta. Actual reverse-engineering results were scarce, with one matching-decompilation game project; most items were integrations or install guides, and one commenter said 'clone any app' is still too expensive. REA is growing from a single tool into an ecosystem, while verification and cost remain open questions."
+        },
+        "zh-CN": {
+          "headline": "REA 周边工具大量涌现：桌面前端、在线分析服务与各类集成",
+          "summary": "12 月 1 日 REA 星数增至 485,040（前一纪录 483,602，增加 1,438）。当天讨论集中在周边扩展：Windows 桌面前端 ReverseForge、可上传安装包的在线分析服务、DeepSeek Harness 的 MCP 桥接，以及 Gemini CLI、Letta 的技能包。真正的逆向成果很少，仅有一个游戏匹配反编译项目，多数条目只是集成或安装教程，也有人批评“复制任何 App”成本仍高。这表明 REA 正从单一工具扩展为生态系统，但验证与成本仍是待解的问题。"
+        }
+      },
+      "signals": [
+        "G",
+        "F",
+        "B"
+      ],
+      "highlights": [
+        "d-01f65ff186",
+        "d-86ed5a9378",
+        "d-358b47964a"
       ]
     },
     {
@@ -104894,7 +104976,6 @@
         "d-9f67882fae",
         "d-b7c9b4d7fe",
         "d-ee2f334271",
-        "d-caf095cd31",
         "d-403a12c314",
         "d-ac5919a997",
         "d-e15262d655",
@@ -104902,22 +104983,26 @@
         "d-7783747dc8",
         "d-49c9b7ee07",
         "d-e90b7574c3",
-        "d-f4e334e417",
         "d-5b3eebb3c5",
         "d-9f8da597ce",
-        "d-42aaa83408",
-        "d-dfcfaa5ed4"
+        "d-42aaa83408"
       ],
       "stats": {
-        "count": 16,
+        "count": 13,
         "wow": {
-          "none": 16
+          "2": 8,
+          "3": 3,
+          "4": 2
         },
         "type": {
-          "case": 16
+          "case": 7,
+          "news": 1,
+          "app": 5
         },
         "status": {
-          "none": 16
+          "reported": 7,
+          "tested": 3,
+          "shipped": 3
         }
       },
       "rank": [
@@ -107817,7 +107902,23 @@
         "d-352c998b6e",
         "d-2a3375ebbb",
         "d-b8da6143f9"
-      ]
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "nvdriver 清點與三組成本對照，檢驗 REA 的實際價值",
+          "summary": "12/2 星數升至 486,294，單日增加 1,254。最有分量的是可驗證的內容：作者清點 nvdriver 儲存庫，發現 1,276 個 REA 輸出 JSON 與 GPU 韌體，cargo test 936 通過、0 失敗，並指出授權與「clean room」說法矛盾；另有救回 Soundcore Motion+ 音箱的硬體案例。兩項成本比較（REA MCP 加技能 3.36 美元得 75/75，leanrea 2.17 美元得 74/75，無外掛 2.21 美元得 67/75）與一項對照（不用 REA 的 Claude 四項也成功）都顯示 REA 的優勢有限。其餘多為缺乏證據的自述，例如複製 Clay、Burp Pro 或繞過 Antigravity 地區限制。"
+        },
+        "en": {
+          "headline": "nvdriver audit and cost comparisons test REA's real value",
+          "summary": "On 12/2 the star count rose to 486,294, up 1,254 in a day. The most substantive items are verifiable: an author audited the nvdriver repo and found 1,276 REA output JSON files plus GPU firmware, with cargo test at 936 passed and 0 failed, and flagged a contradiction between its license and its 'clean room' claim. Another case rescued a Soundcore Motion+ speaker. Two cost comparisons (REA MCP plus skill $3.36 for 75/75, leanrea $2.17 for 74/75, no plugin $2.21 for 67/75) and a head-to-head showing Claude without REA also succeeded on all four tasks suggest REA's edge is limited. Most remaining items are unsupported self-reports, such as cloning Clay, Burp Pro, or bypassing Antigravity's region check."
+        },
+        "zh-CN": {
+          "headline": "nvdriver 清点与三组成本对照，检验 REA 的实际价值",
+          "summary": "12/2 星数升至 486,294，单日增加 1,254。最有分量的是可验证的内容：作者清点 nvdriver 仓库，发现 1,276 个 REA 输出 JSON 与 GPU 固件，cargo test 936 通过、0 失败，并指出授权与“clean room”说法矛盾；另有救回 Soundcore Motion+ 音箱的硬件案例。两项成本比较（REA MCP 加技能 3.36 美元得 75/75，leanrea 2.17 美元得 74/75，无插件 2.21 美元得 67/75）与一项对照（不用 REA 的 Claude 四项也成功）都显示 REA 的优势有限。其余多为缺乏证据的自述，例如复制 Clay、Burp Pro 或绕过 Antigravity 地区限制。"
+        }
+      },
+      "signals": [],
+      "highlights": []
     },
     {
       "date": "2026-12-03",
@@ -107825,30 +107926,31 @@
       "stars_delta": 1022,
       "new": [
         "d-c7b03ad4f0",
-        "d-2b19a8b728",
         "d-84e2ca5afb",
         "d-c6df5eefc8",
         "d-aa8171beb5",
         "d-82540816ed",
-        "d-7ee049ab94",
         "d-eafa2103c0",
         "d-03ea80b57b",
         "d-bf97a4c16e",
-        "d-a8a4b67829",
-        "d-99a1560577",
-        "d-cfb110579d",
         "d-9d9d3ef44b"
       ],
       "stats": {
-        "count": 14,
+        "count": 9,
         "wow": {
-          "none": 14
+          "2": 6,
+          "4": 3
         },
         "type": {
-          "case": 14
+          "case": 4,
+          "news": 2,
+          "learn": 2,
+          "app": 1
         },
         "status": {
-          "none": 14
+          "shipped": 3,
+          "reported": 5,
+          "tested": 1
         }
       },
       "rank": [
@@ -110765,6 +110867,30 @@
         "d-b8da6143f9",
         "d-cfb110579d",
         "d-9d9d3ef44b"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "V100 驅動限制被逆向破解，REA 星數單日增加 1022",
+          "summary": "12-03 的最高分案例是作者用 REA 逆向 NVIDIA 驅動，解除 V100 無法使用開源驅動的限制，並公開 nvdriver 程式庫與文章。同日還有 IDM 下載管理器複製品（含 SHA-256 位元組比對與測試）、三國群英傳2 的 iOS 移植切片兩個高品質案例。REA 星數升至 487,316，比前一個紀錄增加 1,022。多數其他項目是推文、介紹或目錄，缺乏可驗證成果，顯示可驗證的實作仍是少數。"
+        },
+        "en": {
+          "headline": "V100 driver lock broken via REA; stars up 1,022 in a day",
+          "summary": "The top case on 12-03 has an author using REA to reverse the NVIDIA driver and lift the restriction that kept the V100 off the open-source driver, with an nvdriver repo and write-up published. Two more strong cases appeared: an IDM download manager clone verified with tests and SHA-256 byte comparison, and an iOS port slice of Romance of the Three Kingdoms II. REA stars reached 487,316, up 1,022 from the previous record. Most other items were tweets, intros or directories without verifiable results, so verified work remains the minority."
+        },
+        "zh-CN": {
+          "headline": "V100 驱动限制被逆向破解，REA 星数单日增加 1022",
+          "summary": "12-03 的最高分案例是作者用 REA 逆向 NVIDIA 驱动，解除 V100 无法使用开源驱动的限制，并公开 nvdriver 仓库与文章。同日还有 IDM 下载管理器复制品（含 SHA-256 字节比对与测试）、三国群英传2 的 iOS 移植切片两个高质量案例。REA 星数升至 487,316，比前一个记录增加 1,022。多数其他项目是推文、介绍或目录，缺少可验证成果，说明可验证的实现仍是少数。"
+        }
+      },
+      "signals": [
+        "A",
+        "B",
+        "C"
+      ],
+      "highlights": [
+        "d-c7b03ad4f0",
+        "d-03ea80b57b",
+        "d-eafa2103c0"
       ]
     }
   ],
@@ -110778,40 +110904,42 @@
     "G": "Ecosystem expansion (new architectures, formats, integrations, ports)"
   },
   "trend": {
-    "updated": "2026-11-27",
-    "from": "2026-11-21",
-    "to": "2026-11-27",
+    "updated": "2026-12-03",
+    "from": "2026-11-27",
+    "to": "2026-12-03",
     "text": {
       "zh-TW": {
-        "headline": "重心從可驗證重建案例移向工具整合擴張",
-        "summary": "週初到週中以遊戲與老軟體成果最扎實，包括 DX-Ball 270 個函式重編後逐位元組一致、SkiFree 的 Rust 移植，以及用原版 x86 逐筆比對的 DX-Ball C 重建。11/23 起生態擴張訊號天天出現，外掛、啟動器、安裝器與各種 AI 工具整合增多，11/26 與 11/27 的節錄則多缺少可驗證成果或驗證資料。驗證仍是分辨成果與自述的關鍵，多日簡報都指出熱門貼文常缺少程式碼、細節或證據。同期星數由 471,682 增至 480,023，但熱度不代表成果已獲證實；週末也出現串接去除拒答機制模型的專案，其作者自行警告自動核准指令有安全風險。",
-        "watch": "接下來幾天可觀察機車定位器 App 移植、ZX Spectrum 模擬器、舊版 exe 加功能等案例，以及 ReEngine 這類整合是否補上測試、雜湊比對或其他證據。想找機會的讀者可從遊戲與老軟體移植切入，嘗試製作差分測試、證據整理與評分工具；採用新外掛或啟動器前，先檢查權限政策，尤其是指令自動核准設定。"
+        "headline": "REA 從展示走向驗證，可驗證的復刻與移植成為少數亮點",
+        "summary": "本週前段以生態擴張為主：Wear OS、Android、OpenCode、Gemini CLI 等整合與安裝工具大量出現，但多半只有打包與文件，缺乏實測。中段開始出現可驗證的成果，例如《王國：經典版》以插樁記錄交叉驗證後復刻、Saturn《Bug Too!》原生移植，以及華為 Watch 2 韌體逆向。12/2 的 nvdriver 清點與成本對照（REA 3.36 美元得 75/75，無外掛 2.21 美元得 67/75，且不用 REA 的 Claude 也有成功案例）顯示 REA 的優勢有限。12/3 的 V100 驅動限制破解、IDM 複製品與三國群英傳2 的 iOS 移植，則以位元組比對與測試作為證據。整體上，『程式碼不再是護城河』與『驗證是瓶頸』同時成立，遊戲保存仍最常見，並開始延伸到驅動與硬體。",
+        "watch": "留意附有位元組比對、測試通過數或成本對照的案例，這類才是可行動的參考。可以嘗試把遊戲移植經驗延伸到驅動、韌體與穿戴裝置，並以可重現的驗證流程作為差異化。至於單純的整合、安裝工具與自述貼文，建議降低關注。"
       },
       "en": {
-        "headline": "Focus shifts from verified rebuilds to integrations",
-        "summary": "From early to mid-week, the most solid results came from games and legacy software: 270 DX-Ball functions recompiled to a byte-for-byte match, a Rust port of SkiFree, and a C reconstruction of DX-Ball compared case by case against the original x86. Ecosystem expansion has appeared every day since 11/23, with more plugins, launchers, installers and AI tool integrations, while the 11/26 and 11/27 material largely lacked verifiable results or validation data. Verification remains what separates results from self-reports, and several briefs noted that popular posts often had no code, detail or evidence. Stars rose from 471,682 to 480,023 over the period, but attention does not prove the work holds up; late in the week, one project also connected a model with refusals removed and warned of the security risk of auto-approving commands.",
-        "watch": "Over the next few days, watch whether the motorcycle tracker app port to Wear OS, the ZX Spectrum emulator work, the old-exe feature additions and integrations such as ReEngine add tests, hash comparisons or other evidence. Readers looking for opportunities could start with game and legacy software ports and build differential testing, evidence packaging or grading tools; before adopting a new plugin or launcher, check its permission policy, especially command auto-approval."
+        "headline": "REA is shifting from demos to verification; verified clones and ports are the rare bright spots",
+        "summary": "Early in the week was dominated by ecosystem expansion: Wear OS, Android, OpenCode and Gemini CLI integrations and installers, mostly just packaging and docs with little testing. Mid-week brought verifiable results, such as the Kingdom Classic clone cross-checked against instrumentation logs, the native Saturn Bug Too! port, and the Huawei Watch 2 firmware reversal. The Dec 2 nvdriver inventory and cost comparison (REA at $3.36 for 75/75 versus $2.21 and 67/75 with no plugin, plus a case where Claude succeeded without REA) showed REA's edge is limited. On Dec 3 the V100 driver restriction break, the IDM clone and the Sangokushi Gunyuuden 2 iOS port backed their claims with byte comparisons and tests. Overall, 'client code is no moat' and 'verification is the bottleneck' hold together; game preservation remains the most common theme and is starting to reach drivers and hardware.",
+        "watch": "Focus on cases that ship byte-level comparisons, passing test counts or cost comparisons, since those are actionable references. Consider carrying game-porting experience into drivers, firmware and wearables, using a reproducible verification pipeline as the differentiator. Integrations, installers and self-reported posts deserve less attention."
       },
       "zh-CN": {
-        "headline": "重心从可验证重建案例移向工具集成扩张",
-        "summary": "周初到周中以游戏与老软件成果最扎实，包括 DX-Ball 270 个函数重新编译后逐字节一致、SkiFree 的 Rust 移植，以及与原版 x86 逐笔比对的 DX-Ball C 重建。11/23 起生态扩张信号每天出现，插件、启动器、安装器与各类 AI 工具集成增多，11/26 与 11/27 的节录则大多缺少可验证成果或验证资料。验证仍是区分成果与自述的关键，多日简报都指出热门帖子常缺少代码、细节或证据。同期星数由 471,682 增至 480,023，但热度不代表成果已获证实；周末也出现接入去除拒答机制模型的项目，其作者自行警告自动批准命令存在安全风险。",
-        "watch": "接下来几天可观察机车定位器 App 移植、ZX Spectrum 模拟器、旧版 exe 增加功能等案例，以及 ReEngine 这类集成是否补上测试、哈希比对或其他证据。想寻找机会的读者可从游戏与老软件移植切入，尝试制作差分测试、证据整理与评分工具；采用新插件或启动器前，先检查权限策略，尤其是命令自动批准设置。"
+        "headline": "REA 从展示走向验证，可验证的复刻与移植成为少数亮点",
+        "summary": "本周前段以生态扩张为主：Wear OS、Android、OpenCode、Gemini CLI 等集成与安装工具大量出现，但多半只有打包与文档，缺乏实测。中段开始出现可验证的成果，例如《王国：经典版》以插桩记录交叉验证后复刻、Saturn《Bug Too!》原生移植，以及华为 Watch 2 固件逆向。12/2 的 nvdriver 清点与成本对照（REA 3.36 美元得 75/75，无插件 2.21 美元得 67/75，且不用 REA 的 Claude 也有成功案例）显示 REA 的优势有限。12/3 的 V100 驱动限制破解、IDM 复制品与三国群英传2 的 iOS 移植，则以字节比对与测试作为证据。整体上，“代码不再是护城河”与“验证是瓶颈”同时成立，游戏保存仍最常见，并开始延伸到驱动与硬件。",
+        "watch": "留意附有字节比对、测试通过数或成本对照的案例，这类才是可行动的参考。可以尝试把游戏移植经验延伸到驱动、固件与可穿戴设备，并以可复现的验证流程作为差异化。至于单纯的集成、安装工具与自述帖子，建议降低关注。"
       }
     },
     "rising": [
-      "G"
+      "B",
+      "C"
     ],
     "fading": [
+      "G",
       "A"
     ],
     "tally": {
-      "A": 3,
-      "B": 6,
-      "C": 5,
-      "D": 0,
+      "A": 2,
+      "B": 4,
+      "C": 4,
+      "D": 1,
       "E": 1,
-      "F": 0,
-      "G": 5
+      "F": 1,
+      "G": 3
     }
   }
 }

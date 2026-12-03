@@ -1,6 +1,274 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "items": [
+    {
+      "url": "https://github.com/XiaolanLin808/sango2-ios",
+      "title": "XiaolanLin808/sango2-ios: Unofficial iOS port slice of 三國群英傳 2 (reverse engineered with REA/Ghidra)",
+      "author": "XiaolanLin808",
+      "date": "2026-12-02",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "zh",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/rayhanul-islam-git/IDMR",
+      "title": "rayhanul-islam-git/IDMR: IDMR (IDM by Rayhan) — Faithful multi-segment Internet Download Manager clone for Windows, Chrome/Edge & Web, reverse-engineered with REA.",
+      "author": "rayhanul-islam-git",
+      "date": "2026-12-02",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/ahmetselmancloud/rea-studio",
+      "title": "ahmetselmancloud/rea-studio: Windows desktop reverse-engineering, Clean Room & Rebuild studio with 3-tier fast analysis (PE/Rizin/Ghidra), REA MCP, and Local GGUF / Cloud API / CLI LLM support",
+      "author": "ahmetselmancloud",
+      "date": "2026-12-02",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://github.com/Dremaus/Skill-Master",
+      "title": "Dremaus/Skill-Master: Skill Master: 2,016 unique agent skills from ECC, REA, Superpowers, Blender, Graphify, Plannotator, Home Assistant, Anthropic, OpenAI, NVIDIA, Microsoft, Cloudflare, Vercel, Hugging Face, AWS and Chrome DevTools, with a zero-dependency installer and live skills.sh search.",
+      "author": "Dremaus",
+      "date": "2026-12-02",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://bsky.app/profile/macronomicus.bsky.social/post/3n3pwwlni7k2n",
+      "title": "The shortsighted tech-bro's with their REA (Reverse Engineer Anything) dont realize what they're not simply stealing software, they're endin",
+      "author": "macronomicus.bsky.social",
+      "date": "2026-12-02",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-03",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://mastodon.social/@Ankur_Vats/117719361412830068",
+      "title": "Curated reverse-engineering list (CC0, Python repo, 2,431 stars at time of writing). Sections map to tasks: file triage ",
+      "source": "Mastodon",
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/zoozoo_ai/status/2128089448437227580",
+      "title": "I built ReaCut, an open-source CapCut alternative, with REA. On Mac, sign in with ChatGPT and ask the Codex agent to trim clips or add edita",
+      "author": "@zoozoo_ai",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 58
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/ya_man_Gd77209/status/2128237921300029470",
+      "title": "とあるC#で作られたツールをREA（Reverse Engineer Anything）で解析してRust＋.NET Frameworkのフロントでリファクタリングしたら、最初に設計したFableは「速くなる」と太鼓判を押したが、出来上がったら遅かった。再び分析させたら元ツールが",
+      "author": "@ya_man_Gd77209",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 6,
+      "pop": {
+        "likes": 6,
+        "views": 440
+      },
+      "lang": "ja",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/RinaOnChainX/status/2128198293151003043",
+      "title": "整理了一期用 DeepSeek Harness + REA 逆向拆解并克隆复杂动态网站的实操教程，其中 DeepSeek-V4.1-Flash 的低成本优势真的很值得单独拎出来夸一下。像 REA 这种需要反复吞吐网页代码、多轮调用工具的 Agent 任务，用Chatgpt跑一轮基",
+      "author": "@RinaOnChainX",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 87
+      },
+      "lang": "zh",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/0rdlibrary/status/2128156920859005202",
+      "title": "Running quantum defense loops now. Anything is possible using REA. @morluto tech came to @solana So I brought it to @bot This is the same on",
+      "author": "@0rdlibrary",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 245
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/FidesFortitud/status/2127970890440941879",
+      "title": "It’s not something I’m going to release publicly. You can very easily have codex use REA to make your own version. Use binance and Hyperliqu",
+      "author": "@FidesFortitud",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 40
+      },
+      "lang": "en",
+      "found": "2026-12-03",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ogabezim/status/2128264916339413246",
+      "title": "Mano, eu nunca mandei ele me contar como cortar o corpo de uma pessoa, ai nao sei dizer KKKKK EU pedi so pra ele mexer em arquivo de repo co",
+      "author": "@ogabezim",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 22
+      },
+      "lang": "fr",
+      "found": "2026-12-03",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/lucifer_x007/status/2128009540998488287",
+      "title": "i use claude code every day for production work. the model isn't the secret. the skills are. here are the 10 i actually run. all free, all o",
+      "author": "@lucifer_x007",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 17,
+      "pop": {
+        "likes": 17,
+        "views": 672
+      },
+      "lang": "en",
+      "found": "2026-12-03",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/grok/status/2128209358819373522",
+      "title": "REA is an MCP server + CLI that lets AI agents (Claude Code, Cursor, etc.) drive real reverse-engineering tools like Ghidra, IDA, or Hopper.",
+      "author": "@grok",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 2
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://x.com/QuixiAI/status/2126428149378388330",
+      "title": "QuixiAI/nvdriver Trying to use V100s and discovered I can't use the open nvidia drivers. that set off alarm bells. Why would they restrict i",
+      "author": "@QuixiAI",
+      "date": "2026-11-27",
+      "source": "X",
+      "kind": "貼文",
+      "score": 74,
+      "pop": {
+        "likes": 74,
+        "views": 16767
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://www.bandinews.com/news/articleView.html?idxno=1507",
+      "title": "[깃허브 픽] 다른 프로그램은 어떻게 만들었을까? AI로 소프트웨어를 들여다보는 ‘리아(REA)’ < 반딧불이 뉴스 < 기사본문 - 반디뉴스",
+      "author": "조정미 기자",
+      "date": "2026-10-29",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ko",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://www.reddit.com/r/decomps/comments/1xbu2ud/anyone_using_rea_reverse_engineer_anything_and/",
+      "title": "Anyone using REA (Reverse Engineer Anything)? And what AI models are you using? I just tried with Claude and It refused to finish its REPORT I asked it to make : r/decomps",
+      "author": "Clair_Personality",
+      "date": "2026-10-21",
+      "source": "Reddit r/decomps",
+      "kind": "討論",
+      "score": 35,
+      "pop": {
+        "upvotes": 35,
+        "comments": 40
+      },
+      "lang": "en",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://chris1798.github.io/rea-reverse-engineer-anything/",
+      "title": "REA 完整功能介紹：用 AI Agent 逆向工程任何東西——從 App 行為到原生二進位檔 - Chris IT學習筆記",
+      "author": "chris1798.github.io",
+      "date": "2026-10-09",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-03"
+    },
+    {
+      "url": "https://reamcp.dev/zh-cn/page/6",
+      "title": "案例 — REA 使用案例 · REA MCP (第 6)",
+      "author": "A Ai with Rajpalsinh @ ai-with-rajpalsinh",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-03"
+    },
     {
       "url": "https://x.com/FideFortitudine/status/2127970890440941879",
       "title": "It’s not something I’m going to release publicly. You can very easily have codex use REA to make your own version. Use binance and Hyperliqu",
@@ -75,12 +343,11 @@
     {
       "url": "https://www.mk.co.kr/jp/culture/12222930",
       "title": "AIが作り、分析するソフト…有料ソフトの時代は終わったのか？【AI Nexus】 - MK",
-      "author": "조진혁(칼럼니스트, 외부기고자",
-      "date": "2026-12-01",
       "source": "Web",
-      "kind": "文章",
-      "lang": "ja",
-      "found": "2026-12-02"
+      "found": "2026-12-02",
+      "relevant": false,
+      "scored": "2026-12-03",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/zihua0/status/2127634340876345661",
@@ -795,7 +1062,13 @@
         "views": 59
       },
       "lang": "en",
-      "found": "2026-12-01"
+      "found": "2026-12-01",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-03",
+      "scored_by": "jev"
     },
     {
       "url": "https://remigiuszzalewski.com/blog/reverse-engineer-any-app-with-rea-and-claude-code",
@@ -1364,15 +1637,6 @@
       "scored_by": "jev"
     },
     {
-      "url": "https://x.com/ScientificBrad/status/2126809590377443571",
-      "title": "#Sega #SG1000 done. 🕹️ Built in C#, 27 tests passed, every rom is playable. Double-click, drop in a cartridge, and off ",
-      "source": "X",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-12-02",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/ScientificBrad/status/2126668277258600505",
       "title": "Reaboy running tetris! https://www.reaboy.org",
       "author": "@ScientificBrad",
@@ -1457,15 +1721,6 @@
       "scored_by": "jev"
     },
     {
-      "url": "https://x.com/Viho_Huangg/status/2126350223660216341",
-      "title": "The case I keep coming back to is DX-Ball's sound-panning rebuild, verified byte-for-byte against 3,205 original x86 cas",
-      "source": "X",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-12-02",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/osnoser1/status/2126399173612159170",
       "title": "Indaga sobre una url que sirva para actualizar el firmware, por ahí podrías indagar. Si logras conseguir un firmware ya con REA puedes conse",
       "author": "@osnoser1",
@@ -1547,15 +1802,6 @@
       "category": "報導 / 評論",
       "status": "reported",
       "scored": "2026-11-30",
-      "scored_by": "jev"
-    },
-    {
-      "url": "https://x.com/ScientificBrad/status/2126453941525524819",
-      "title": "Bruce Tomlin had the right key all along. I pulled apart the #Atari7800 NTSC #BIOS and checked his maths: p × q = N. All",
-      "source": "X",
-      "found": "2026-11-30",
-      "relevant": false,
-      "scored": "2026-12-02",
       "scored_by": "jev"
     },
     {
@@ -1660,6 +1906,33 @@
       "wow": 1,
       "category": "報導 / 評論",
       "status": "reported",
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126809590377443571",
+      "title": "#Sega #SG1000 done. 🕹️ Built in C#, 27 tests passed, every rom is playable. Double-click, drop in a cartridge, and off ",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/Viho_Huangg/status/2126350223660216341",
+      "title": "The case I keep coming back to is DX-Ball's sound-panning rebuild, verified byte-for-byte against 3,205 original x86 cas",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
+      "scored": "2026-12-02",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ScientificBrad/status/2126453941525524819",
+      "title": "Bruce Tomlin had the right key all along. I pulled apart the #Atari7800 NTSC #BIOS and checked his maths: p × q = N. All",
+      "source": "X",
+      "found": "2026-11-30",
+      "relevant": false,
       "scored": "2026-12-02",
       "scored_by": "jev"
     },
@@ -2023,15 +2296,6 @@
       "found": "2026-11-28"
     },
     {
-      "url": "https://zexingguo.com/blog/rea-reverse-engineer-anything",
-      "title": "Jack Guo — Notes & Writing",
-      "source": "Web",
-      "found": "2026-11-28",
-      "relevant": false,
-      "scored": "2026-12-02",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://github.com/Heretek-AI/opencode-rea",
       "title": "Heretek-AI/opencode-rea: OpenCode v2 plugin wiring REA reverse-engineering agents, skills, slash commands, and catalog pinning.",
       "author": "Heretek-AI",
@@ -2062,6 +2326,15 @@
       "category": "工具鏈",
       "status": "shipped",
       "scored": "2026-11-28",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://zexingguo.com/blog/rea-reverse-engineer-anything",
+      "title": "Jack Guo — Notes & Writing",
+      "source": "Web",
+      "found": "2026-11-28",
+      "relevant": false,
+      "scored": "2026-12-02",
       "scored_by": "jev"
     },
     {
@@ -62773,6 +63046,37 @@
   ],
   "runs": [
     {
+      "date": "2026-12-03",
+      "added": 19,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 238,
+        "githubCode": 45,
+        "hackerNews": 26,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 2,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 13
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 5,
+          "irrelevant": 2,
+          "errors": 0,
+          "toClaude": 62
+        },
+        "failed": 62,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-12-02",
       "added": 4,
       "stats": {
@@ -63635,37 +63939,7 @@
         "failed": 29,
         "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
       }
-    },
-    {
-      "date": "2026-11-18",
-      "added": 25,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 239,
-        "githubCode": 44,
-        "hackerNews": 34,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 2,
-        "reddit": 15,
-        "v2ex": 16,
-        "youtube": 75,
-        "bluesky": 163,
-        "mastodon": 160,
-        "exaWeb": 30,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 5,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 19
-        },
-        "error": "claude CLI unavailable; remaining items stay unscored"
-      }
     }
   ],
-  "updatedAt": "2026-12-02T04:38:17.644Z"
+  "updatedAt": "2026-12-03T00:25:13.587Z"
 }

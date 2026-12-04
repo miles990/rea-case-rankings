@@ -1,6 +1,294 @@
 {
-  "updated": "2026-12-03",
+  "updated": "2026-12-04",
   "items": [
+    {
+      "url": "https://github.com/nircikt/dsh-plugin-rea-kit",
+      "title": "nircikt/dsh-plugin-rea-kit: REA Kit for DeepSeek Harness: mounts the upstream REA MCP server as native rea_* tools, ships an offline Chinese-first reverse-engineering index (97 repos), and a doctor that explains why something is missing.",
+      "author": "nircikt",
+      "date": "2026-12-03",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/li77724121/traceblade",
+      "title": "li77724121/traceblade: 溯刃 TraceBlade：REA 深度静态分析 × Craft Anything 净室重建，统一证据账本 + 中文报告 + 本地面板的融合逆向工作台",
+      "author": "li77724121",
+      "date": "2026-12-03",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "zh",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/Kauxik1910/teardown-copilot-mcp",
+      "title": "Kauxik1910/teardown-copilot-mcp: Competitive Release Teardown Copilot CLI and stdio MCP server powered by REA",
+      "author": "Kauxik1910",
+      "date": "2026-12-03",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/kelllar/kusic4ntares",
+      "title": "kelllar/kusic4ntares: REA Tech Pitch Correction - real-time autotune VST3/AU plugin with formant correction, key detecti",
+      "source": "GitHub",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/cnrrt/rea-strong",
+      "title": "cnrrt/rea-strong: iPhone workout log written by AI agents that study the Strong app with REA (Reverse Engineer Anything). Not affiliated with Strong Fitness PTE. LTD.",
+      "author": "cnrrt",
+      "date": "2026-12-03",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://bsky.app/profile/oludai.bsky.social/post/3n3qpcz2ito2n",
+      "title": "🚀 Blowing up right now:",
+      "author": "oludai.bsky.social",
+      "date": "2026-12-03",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/XBT_kw/status/2128615185904763167",
+      "title": "After Reverse Engineer Anything and Rust Anything: PQC Anything. An agent says it migrated your crypto to post-quantum. This referee checks.",
+      "author": "@XBT_kw",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 48
+      },
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://x.com/JoaquimLegal_/status/2128521111868682449",
+      "title": "eu reiniciei o projeto, estava refazendo ele do 0 novamente mas agora mais organizado, gracas ao rea, consegui fazer engenharia reversa e pe",
+      "author": "@JoaquimLegal_",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 5
+      },
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://x.com/OpenSourceSaaW/status/2128515564398117058",
+      "title": "I believe the meta for implementing features that already exist in another game you like is to just use https://github.com/morluto/rea on it",
+      "author": "@OpenSourceSaaW",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 36
+      },
+      "lang": "en",
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/shivasDISCOVERS/status/2128529807294214619",
+      "title": "The best is Claude Code + REA (Reverse Engineer Anything) or Craft anything. Banger combo that can understand the app's build and make it fu",
+      "author": "@shivasDISCOVERS",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 17
+      },
+      "lang": "en",
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/xingyuwang/status/2128483223776665713",
+      "title": "Same Mac, same four reverse-engineering tasks: REA with MCP and its companion skill cost $3.36. An 8 KB leanrea guide plus existing tools co",
+      "author": "@xingyuwang",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 4,
+      "pop": {
+        "likes": 4,
+        "views": 210
+      },
+      "lang": "en",
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/Ethan_zhh/status/2128449653242822855",
+      "title": "拿自己写的3个JS文件喂REA，4.4秒跑完，模块关系全对，但留了140个unknowns它把main到search/store的4个导入都解析对了，searchNotes定位到search.js第1-10行，存储键owned-notes-v1也挖出来了没说清的：搜索按什么过滤排",
+      "author": "@Ethan_zhh",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 51
+      },
+      "lang": "zh",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://x.com/hudsonbrendon/status/2128116131026362724",
+      "title": "Fiz o Claude criar um sistema novo pro meu Game Gear de 1990. Engenharia reversa no firmware do cartucho com o REA e daí saiu o Gear Menu: c",
+      "author": "@hudsonbrendon",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 67
+      },
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://x.com/btctrek/status/2127890884784161096",
+      "title": "Currently working on a clone of the classic (2014–2017 era) https://gitter.im because I think it was cool, and a corporate buyout ruined it,",
+      "author": "@btctrek",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 64
+      },
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://github.com/alexeulabs/dsh-red",
+      "title": "alexeulabs/dsh-red: Pentest-focused DeepSeek Harness edition: interactive terminal, SSH, REA reverse engineering, red-team console. Jailbreak built in, fully isolated from the official dsh. | 渗透测试专用发行版，开箱即用的终端、SSH、逆向引擎与演练台。",
+      "author": "alexeulabs",
+      "date": "2026-11-19",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 5,
+      "lang": "zh",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://www.feruzbuilds.com/guides/rea",
+      "title": "Take apart any app with your AI agent (REA) — free guide · feruzbuilds",
+      "author": "feruzbuilds.com",
+      "date": "2026-10-14",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "shipped",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/chu0119/Pojun",
+      "title": "chu0119/Pojun: AI 自主渗透测试 · 红队作战平台 | 多 Agent 自主推进 · 漏洞情报运营 · 后渗透与 C2 | LLM 三通道轮询 | 全程证据留痕 | 原百度攻防赛冠军项目独立演进版",
+      "author": "chu0119",
+      "date": "2026-10-09",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 652,
+      "pop": {
+        "stars": 652
+      },
+      "needsRepoKind": true,
+      "evidence": "Files that mention REA: skills/rea-vuln-verification/SKILL.md, skills/rea-binary-reversing/SKILL.md, skills/rea-app-behavior-analysis/SKILL.md",
+      "lang": "zh",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://moderncreator.app/2026-10-09-rob-shocks-rea-the-repo-teaching-ai-agents-to-reverse-engineer-any-app",
+      "title": "REA: The Repo Teaching AI Agents to Reverse-Engineer Any App — Rob Shocks · Modern Creator",
+      "author": "moderncreator.app",
+      "date": "2026-10-09",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://youtu.be/63T2lVQV5cc",
+      "title": "Craft Anything: Better Than REA? I Tested It on a Real Game",
+      "author": "Forked Lab",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 31074,
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://reamcp.dev/zh-cn/types/resource",
+      "title": "教程资源 — REA 使用案例 · REA MCP",
+      "author": "M MindfulReturn 身心修复局 @ MindfulReturn",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
     {
       "url": "https://github.com/weitongxucc-dev/problem-to-delivery-workbench",
       "title": "weitongxucc-dev/problem-to-delivery-workbench: Desktop-first problem-to-delivery workbench with Plane, agent runtimes, evidence, REA, and GitHub connectors",
@@ -15,15 +303,6 @@
       "wow": 1,
       "category": "工具鏈",
       "status": "shipped",
-      "scored": "2026-12-03",
-      "scored_by": "jev"
-    },
-    {
-      "url": "https://x.com/nencheppanpoo/status/2128333340134809994",
-      "title": "Then , i tried again to connect, it failed. Then i switched to astra 6.2, it read through every evidence and tried and i",
-      "source": "X",
-      "found": "2026-12-03",
-      "relevant": false,
       "scored": "2026-12-03",
       "scored_by": "jev"
     },
@@ -486,6 +765,15 @@
       "wow": 2,
       "scored": "2026-12-03",
       "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/nencheppanpoo/status/2128333340134809994",
+      "title": "Then , i tried again to connect, it failed. Then i switched to astra 6.2, it read through every evidence and tried and i",
+      "source": "X",
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-03",
+      "scored_by": "jev"
     },
     {
       "url": "https://mastodon.social/@Ankur_Vats/117719361412830068",
@@ -63773,6 +64061,37 @@
   ],
   "runs": [
     {
+      "date": "2026-12-04",
+      "added": 20,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 238,
+        "githubCode": 45,
+        "hackerNews": 33,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 23
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 6,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 17
+        },
+        "failed": 17,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-12-03",
       "added": 7,
       "stats": {
@@ -64635,36 +64954,7 @@
         },
         "error": "claude CLI unavailable; remaining items stay unscored"
       }
-    },
-    {
-      "date": "2026-11-19",
-      "added": 25,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 240,
-        "githubCode": 45,
-        "hackerNews": 27,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 3,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 162,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 12
-      },
-      "scoring": {
-        "scored": 46,
-        "jev": {
-          "low": 4,
-          "irrelevant": 3,
-          "errors": 0,
-          "toClaude": 47
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-03T04:39:28.775Z"
+  "updatedAt": "2026-12-04T00:24:15.644Z"
 }

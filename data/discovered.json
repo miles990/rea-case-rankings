@@ -2,6 +2,21 @@
   "updated": "2026-12-04",
   "items": [
     {
+      "url": "https://x.com/obragaelmo/status/2128659965866893618",
+      "title": "eu tentei descompilar  um projeto em delphi 2007 com o rea,  usei o grok nao deu boa,  vou testar com o deepseek.",
+      "author": "@obragaelmo",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 121
+      },
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
       "url": "https://github.com/nircikt/dsh-plugin-rea-kit",
       "title": "nircikt/dsh-plugin-rea-kit: REA Kit for DeepSeek Harness: mounts the upstream REA MCP server as native rea_* tools, ships an offline Chinese-first reverse-engineering index (97 repos), and a doctor that explains why something is missing.",
       "author": "nircikt",
@@ -33,15 +48,6 @@
       "score": 0,
       "lang": "en",
       "found": "2026-12-04"
-    },
-    {
-      "url": "https://github.com/kelllar/kusic4ntares",
-      "title": "kelllar/kusic4ntares: REA Tech Pitch Correction - real-time autotune VST3/AU plugin with formant correction, key detecti",
-      "source": "GitHub",
-      "found": "2026-12-04",
-      "relevant": false,
-      "scored": "2026-12-04",
-      "scored_by": "jev"
     },
     {
       "url": "https://github.com/cnrrt/rea-strong",
@@ -180,6 +186,39 @@
       "found": "2026-12-04"
     },
     {
+      "url": "https://x.com/zecpplus/status/2128487561203232960",
+      "title": "Mandei o Claudio salvar até onde ele chegou em um arquivo, então falei pro Deepseek analisar. Voilá! Deepseek pegou o fi",
+      "source": "X",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/zecpplus/status/2128487557549969743",
+      "title": "O Deepseek cometeu alguns erros. Não conseguiu decifrar um trecho. Então chamei meu bom e velho amigo Claudio. No caso o",
+      "source": "X",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/zecpplus/status/2128486080848801823",
+      "title": "Fazia tempo que eu não sentia euforia com tecnologia, aquela gargalhada vendo algo funcionar. Comprei $20 de créditos na Deepseek. Peguei um",
+      "author": "@zecpplus",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 97,
+      "pop": {
+        "likes": 97,
+        "views": 4643
+      },
+      "lang": "pt",
+      "found": "2026-12-04"
+    },
+    {
       "url": "https://x.com/hudsonbrendon/status/2128116131026362724",
       "title": "Fiz o Claude criar um sistema novo pro meu Game Gear de 1990. Engenharia reversa no firmware do cartucho com o REA e daí saiu o Gear Menu: c",
       "author": "@hudsonbrendon",
@@ -250,7 +289,13 @@
       "needsRepoKind": true,
       "evidence": "Files that mention REA: skills/rea-vuln-verification/SKILL.md, skills/rea-binary-reversing/SKILL.md, skills/rea-app-behavior-analysis/SKILL.md",
       "lang": "zh",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
     },
     {
       "url": "https://moderncreator.app/2026-10-09-rob-shocks-rea-the-repo-teaching-ai-agents-to-reverse-engineer-any-app",
@@ -263,6 +308,15 @@
       "found": "2026-12-04"
     },
     {
+      "url": "https://github.com/kelllar/kusic4ntares",
+      "title": "kelllar/kusic4ntares: REA Tech Pitch Correction - real-time autotune VST3/AU plugin with formant correction, key detecti",
+      "source": "GitHub",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
       "url": "https://youtu.be/63T2lVQV5cc",
       "title": "Craft Anything: Better Than REA? I Tested It on a Real Game",
       "author": "Forked Lab",
@@ -271,7 +325,13 @@
       "kind": "影片",
       "score": 31074,
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-04",
+      "scored_by": "jev"
     },
     {
       "url": "https://reamcp.dev/zh-cn/types/resource",
@@ -288,6 +348,26 @@
       "status": "reported",
       "scored": "2026-12-04",
       "scored_by": "jev"
+    },
+    {
+      "url": "https://ss33.ai/skills/skillstore33/how-to-reverse-engineer-any-app-with-ai-40525291830",
+      "title": "How to Reverse Engineer Any App with AI (REA + Ghidra MCP) | SS33",
+      "author": "ss33.ai",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-04"
+    },
+    {
+      "url": "https://reamcp.dev/zh-cn/top",
+      "title": "最多投票 — REA 使用案例 · REA MCP",
+      "author": "morluto @ morluto",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-04"
     },
     {
       "url": "https://github.com/weitongxucc-dev/problem-to-delivery-workbench",
@@ -64062,6 +64142,37 @@
   "runs": [
     {
       "date": "2026-12-04",
+      "added": 6,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 252,
+        "githubCode": 45,
+        "hackerNews": 33,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 13
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 2,
+          "irrelevant": 2,
+          "errors": 0,
+          "toClaude": 19
+        },
+        "failed": 19,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-12-04",
       "added": 20,
       "stats": {
         "githubShowAndTell": 20,
@@ -64924,37 +65035,7 @@
           "toClaude": 19
         }
       }
-    },
-    {
-      "date": "2026-11-19",
-      "added": 2,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 242,
-        "githubCode": 45,
-        "hackerNews": 32,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 3,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 162,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 1,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 2
-        },
-        "error": "claude CLI unavailable; remaining items stay unscored"
-      }
     }
   ],
-  "updatedAt": "2026-12-04T00:24:15.644Z"
+  "updatedAt": "2026-12-04T04:37:30.243Z"
 }

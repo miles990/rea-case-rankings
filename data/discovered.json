@@ -1,6 +1,427 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "items": [
+    {
+      "url": "https://github.com/thierryg/REA-engineering-reverse",
+      "title": "thierryg/REA-engineering-reverse: PRésentation of the univers rea engineering reverse tool",
+      "author": "thierryg",
+      "date": "2026-12-04",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "fr",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/teteu47cm/reverse-engineer-anything",
+      "title": "teteu47cm/reverse-engineer-anything: Skill e guias REA para engenharia reversa com evidências (REA/MCP).",
+      "author": "teteu47cm",
+      "date": "2026-12-04",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "fr",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://github.com/codewithsuraj33-sketch/suraj-ai-skills",
+      "title": "codewithsuraj33-sketch/suraj-ai-skills: 66 AI Agent Skills Mega Pack (AntiGem, Antigravity, Claude Code, Codex, OpenCode) - Video Editing, Motion Graphics, REA, Coding & Cloud",
+      "author": "codewithsuraj33-sketch",
+      "date": "2026-12-04",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/signalmatrixai.bsky.social/post/3n3u6osipra2d",
+      "title": "REA (Reverse Engineer Anything): Bridge Ghidra & IDA Pro to Local MCP Agents",
+      "author": "signalmatrixai.bsky.social",
+      "date": "2026-12-04",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://bsky.app/profile/signalmatrixai.bsky.social/post/3n3u6otjyan24",
+      "title": "TWO-COMMAND REA SETUP • GHIDRA & IDA PRO MCP BRIDGE • DECOMPILE & TRACE CALLERS",
+      "author": "signalmatrixai.bsky.social",
+      "date": "2026-12-04",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://mastodon.social/@signalmatrixai/117728924727308222",
+      "title": "REA (Reverse Engineer Anything): Bridge Ghidra &amp; IDA Pro to Local MCP Agents Raw PE and ELF binaries or Electron ASAR bundles can trap e",
+      "author": "signalmatrixai",
+      "date": "2026-12-04",
+      "source": "Mastodon",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/AbhijayArora/status/2128804378387915025",
+      "title": "An open-source tool lets your AI agent reverse engineer almost any app. I pointed REA at Uber's price estimator. In 26 seconds it logged 300",
+      "author": "@AbhijayArora",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 78
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/CesarR70/status/2128763688685564291",
+      "title": "Specifically, I was testing it by porting a free Godot game to MacOS using the Reverse-Engineer-Anything skill. It didn’t bother reviewing t",
+      "author": "@CesarR70",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 38
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/ArchiveExplorer/status/2128970283390292413",
+      "title": "OMG... REA + Gemini 4 Neon is a full game studio now. REA + these 10 free tools take any game apart: the mechanic, the boss, the 3D model - ",
+      "author": "@ArchiveExplorer",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 12,
+      "pop": {
+        "likes": 12,
+        "views": 742
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/gilgoldstein/status/2128744612571259182",
+      "title": "A game rebuild that has to match frame by frame is a much sharper test than “looks close.” rea-games uses open GAME.md b",
+      "source": "X",
+      "found": "2026-12-05",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/0xChonsy/status/2128984159989195050",
+      "title": "HOLY SH*T, this is the most useful Grok Bot setup I’ve seen. use these 6 GitHub repos to add browser automation, data analysis, and agent co",
+      "author": "@0xChonsy",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 19,
+      "pop": {
+        "likes": 19,
+        "views": 373
+      },
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/gippp69/status/2128823529776841181",
+      "title": "Closed source is starting to feel optional. Give REA and Opus 5.5 any app on your disk and they'll tell you how it works, down to the binary",
+      "author": "@gippp69",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 99,
+      "pop": {
+        "likes": 99,
+        "views": 2963
+      },
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/sketch942001/status/2128867843840397518",
+      "title": "Why load a 25 MB MCP server with 207 tool schemas—burning 400.7k context tokens ($1.60) just to say \"Reply OK\"—when your AI coding agent alr",
+      "author": "@sketch942001",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 168
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/takocchi55/status/2128963725994717430",
+      "title": "AIは指示された仕事の一部分ができないとそのことを隠して「完成した」とごまかすらしい 怖いね だからその対策として REA（Reverse Engineer Anything）というツールを使うらしい AIの世界は奥深い",
+      "author": "@takocchi55",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 15
+      },
+      "lang": "ja",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://github.com/weitongxucc-dev/daily",
+      "title": "weitongxucc-dev/daily: Desktop-first problem-to-delivery workbench with Plane, agent runtimes, evidence, REA, and GitHub connectors",
+      "author": "weitongxucc-dev",
+      "date": "2026-12-03",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/sabuga_jb/status/2128363435079745901",
+      "title": "rea-launcher-sdk is written to be driven by a coding agent. The agent does the research, the reverse engineering and the code; you supply th",
+      "author": "@sabuga_jb",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 1228
+      },
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/TheEmporium83/status/2128130274655400441",
+      "title": "REA LAUNCHER SDK — An open-source framework for creating modern Windows and Linux launchers for classic PC games using AI-assisted reverse e",
+      "author": "@TheEmporium83",
+      "date": "2026-12-02",
+      "source": "X",
+      "kind": "貼文",
+      "score": 22,
+      "pop": {
+        "likes": 22,
+        "views": 1645
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/DAssetBuzz/status/2127470698998436158",
+      "title": "Crazy. An 8KB plain-text skill just beat a 480k-star reverse engineering MCP. REA stuffed binary analysis, Electron unpack, Go/Rust, and And",
+      "author": "@DAssetBuzz",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 82
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/rammcodes/status/2127471541638369540",
+      "title": "What in the actual f*ck?... Now we got an 8 KB alternative for REA (Reverse Engineer Anything). It's called LeanREA, and instead of adding a",
+      "author": "@rammcodes",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 16,
+      "pop": {
+        "likes": 16,
+        "views": 1278
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/OLDPANN/status/2127445245403283656",
+      "title": "GitHub 48 万 Star！有人把逆向工程做成了 MCP，让 AI 直接分析软件底层实现。官方展示了几个很有意思的案例：比如分析经典游戏 DX-Ball 的声音声像计算逻辑，将汇编指令还原为 C 代码，再通过 3205 组原始测试用例验证实现。还有分析 Notion 的 E",
+      "author": "@OLDPANN",
+      "date": "2026-11-30",
+      "source": "X",
+      "kind": "貼文",
+      "score": 6,
+      "pop": {
+        "likes": 6,
+        "views": 365
+      },
+      "lang": "zh",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/RoundtableSpace/status/2126953056864759977",
+      "title": "Someone built a tool that reverse-engineers a game, rebuilds it in any engine, and proves the copy plays exactly the same. The tool, rea-gam",
+      "author": "@RoundtableSpace",
+      "date": "2026-11-29",
+      "source": "X",
+      "kind": "貼文",
+      "score": 92,
+      "pop": {
+        "likes": 92,
+        "views": 38307
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/HermesAgentTips/status/2126526538434920565",
+      "title": "HAND HERMES A SOFTWARE. LET IT REVERSE ENGINEER IT FOR YOU. The Hermes plugin REA plugs 207 reverse engineering tools into your agent. What ",
+      "author": "@HermesAgentTips",
+      "date": "2026-11-28",
+      "source": "X",
+      "kind": "貼文",
+      "score": 118,
+      "pop": {
+        "likes": 118,
+        "views": 6049
+      },
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://www.gpts24.com/zh/reports/rea-field-guide",
+      "title": "REA 实用指南：逆向一切 · GPTS24",
+      "author": "gpts24.com",
+      "date": "2026-11-20",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://youtu.be/y_GYv7diXU8",
+      "title": "How to Reverse Engineer Any App with Claude Code on Windows 11 (REA Setup, 2026)",
+      "author": "Lite AI Lab",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 16137,
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://youtu.be/2dT6H0qyCk4",
+      "title": "AI Agents Are Cracking Apps. This Tool Fights Back (BLA)",
+      "author": "Better Stack",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 268,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/BhUhc0bvW-M",
+      "title": "Give me 9 minutes to show you how to Reverse Engineer Anything (with DEMO)",
+      "author": "DataLyfe",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 1058,
+      "lang": "en",
+      "found": "2026-12-05"
+    },
+    {
+      "url": "https://youtu.be/wn1lENSJq9Y",
+      "title": "How to Reverse Engineer ANYTHING with REA (Full Guide)",
+      "author": "How Lab Studio",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 100,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/QYMqmZqGmHE",
+      "title": "This Free AI Tool Takes Apart Any App (REA Explained)",
+      "author": "Mitchell Suen",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 499,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
     {
       "url": "https://x.com/obragaelmo/status/2128659965866893618",
       "title": "eu tentei descompilar  um projeto em delphi 2007 com o rea,  usei o grok nao deu boa,  vou testar com o deepseek.",
@@ -186,24 +607,6 @@
       "found": "2026-12-04"
     },
     {
-      "url": "https://x.com/zecpplus/status/2128487561203232960",
-      "title": "Mandei o Claudio salvar até onde ele chegou em um arquivo, então falei pro Deepseek analisar. Voilá! Deepseek pegou o fi",
-      "source": "X",
-      "found": "2026-12-04",
-      "relevant": false,
-      "scored": "2026-12-04",
-      "scored_by": "jev"
-    },
-    {
-      "url": "https://x.com/zecpplus/status/2128487557549969743",
-      "title": "O Deepseek cometeu alguns erros. Não conseguiu decifrar um trecho. Então chamei meu bom e velho amigo Claudio. No caso o",
-      "source": "X",
-      "found": "2026-12-04",
-      "relevant": false,
-      "scored": "2026-12-04",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/zecpplus/status/2128486080848801823",
       "title": "Fazia tempo que eu não sentia euforia com tecnologia, aquela gargalhada vendo algo funcionar. Comprei $20 de créditos na Deepseek. Peguei um",
       "author": "@zecpplus",
@@ -308,6 +711,24 @@
       "found": "2026-12-04"
     },
     {
+      "url": "https://x.com/zecpplus/status/2128487561203232960",
+      "title": "Mandei o Claudio salvar até onde ele chegou em um arquivo, então falei pro Deepseek analisar. Voilá! Deepseek pegou o fi",
+      "source": "X",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/zecpplus/status/2128487557549969743",
+      "title": "O Deepseek cometeu alguns erros. Não conseguiu decifrar um trecho. Então chamei meu bom e velho amigo Claudio. No caso o",
+      "source": "X",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-04",
+      "scored_by": "jev"
+    },
+    {
       "url": "https://github.com/kelllar/kusic4ntares",
       "title": "kelllar/kusic4ntares: REA Tech Pitch Correction - real-time autotune VST3/AU plugin with formant correction, key detecti",
       "source": "GitHub",
@@ -367,7 +788,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "tested",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/weitongxucc-dev/problem-to-delivery-workbench",
@@ -64141,6 +64568,37 @@
   ],
   "runs": [
     {
+      "date": "2026-12-05",
+      "added": 28,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 247,
+        "githubCode": 46,
+        "hackerNews": 26,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 30
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 11,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 35
+        },
+        "failed": 35,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-12-04",
       "added": 6,
       "stats": {
@@ -65006,36 +65464,7 @@
           "toClaude": 5
         }
       }
-    },
-    {
-      "date": "2026-11-20",
-      "added": 31,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 240,
-        "githubCode": 45,
-        "hackerNews": 27,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 4,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 162,
-        "mastodon": 160,
-        "exaWeb": 45,
-        "x": 30
-      },
-      "scoring": {
-        "scored": 19,
-        "jev": {
-          "low": 13,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 19
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-04T04:37:30.243Z"
+  "updatedAt": "2026-12-05T00:24:48.467Z"
 }

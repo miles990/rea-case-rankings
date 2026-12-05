@@ -77,7 +77,13 @@
       "kind": "貼文",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/AbhijayArora/status/2128804378387915025",
@@ -123,15 +129,6 @@
       },
       "lang": "en",
       "found": "2026-12-05"
-    },
-    {
-      "url": "https://x.com/gilgoldstein/status/2128744612571259182",
-      "title": "A game rebuild that has to match frame by frame is a much sharper test than “looks close.” rea-games uses open GAME.md b",
-      "source": "X",
-      "found": "2026-12-05",
-      "relevant": false,
-      "scored": "2026-12-05",
-      "scored_by": "jev"
     },
     {
       "url": "https://x.com/0xChonsy/status/2128984159989195050",
@@ -292,7 +289,13 @@
         "views": 1278
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/OLDPANN/status/2127445245403283656",
@@ -307,22 +310,22 @@
         "views": 365
       },
       "lang": "zh",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "tested",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/RoundtableSpace/status/2126953056864759977",
-      "title": "Someone built a tool that reverse-engineers a game, rebuilds it in any engine, and proves the copy plays exactly the same. The tool, rea-gam",
-      "author": "@RoundtableSpace",
-      "date": "2026-11-29",
+      "title": "Someone built a tool that reverse-engineers a game, rebuilds it in any engine, and proves the copy plays exactly the sam",
       "source": "X",
-      "kind": "貼文",
-      "score": 92,
-      "pop": {
-        "likes": 92,
-        "views": 38307
-      },
-      "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/HermesAgentTips/status/2126526538434920565",
@@ -337,7 +340,13 @@
         "views": 6049
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://www.gpts24.com/zh/reports/rea-field-guide",
@@ -348,6 +357,15 @@
       "kind": "文章",
       "lang": "zh",
       "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/gilgoldstein/status/2128744612571259182",
+      "title": "A game rebuild that has to match frame by frame is a much sharper test than “looks close.” rea-games uses open GAME.md b",
+      "source": "X",
+      "found": "2026-12-05",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://youtu.be/y_GYv7diXU8",
@@ -413,6 +431,22 @@
       "source": "YouTube",
       "kind": "影片",
       "score": 499,
+      "lang": "en",
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/ZDEffswiBNM",
+      "title": "How To Recreate Any App Using GitHub REA + Antigravity AI",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": null,
       "lang": "en",
       "found": "2026-12-05",
       "relevant": true,
@@ -511,7 +545,13 @@
         "views": 48
       },
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/JoaquimLegal_/status/2128521111868682449",
@@ -830,18 +870,12 @@
     },
     {
       "url": "https://x.com/mathiasonea/status/2128307947377918082",
-      "title": "So yesterday I started implementing the first one with Laravel Rust: A small little CRM with quotation and invoicing baked in. Here is the p",
-      "author": "@mathiasonea",
-      "date": "2026-12-03",
+      "title": "So yesterday I started implementing the first one with Laravel Rust: A small little CRM with quotation and invoicing bak",
       "source": "X",
-      "kind": "貼文",
-      "score": 2,
-      "pop": {
-        "likes": 2,
-        "views": 197
-      },
-      "lang": "en",
-      "found": "2026-12-03"
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/GaoXiaoxiao2022/status/2128280243266101416",
@@ -1170,18 +1204,12 @@
     },
     {
       "url": "https://x.com/AkitaOnRails/status/2127882363153645710",
-      "title": "Andei brincando bastante de launchers, decomp/recomp de games e finalmente documentei o que aprendi até agora:  \"Como fazer recomp de jogos ",
-      "author": "@AkitaOnRails",
-      "date": "2026-12-01",
+      "title": "Andei brincando bastante de launchers, decomp/recomp de games e finalmente documentei o que aprendi até agora:  \"Como fa",
       "source": "X",
-      "kind": "貼文",
-      "score": 198,
-      "pop": {
-        "likes": 198,
-        "views": 5550
-      },
-      "lang": "pt",
-      "found": "2026-12-03"
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/QuixiAI/status/2126428149378388330",
@@ -64569,6 +64597,37 @@
   "runs": [
     {
       "date": "2026-12-05",
+      "added": 1,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 243,
+        "githubCode": 46,
+        "hackerNews": 26,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 161,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 8
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 6,
+          "irrelevant": 3,
+          "errors": 0,
+          "toClaude": 27
+        },
+        "failed": 27,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-12-05",
       "added": 28,
       "stats": {
         "githubShowAndTell": 20,
@@ -65435,36 +65494,7 @@
           "toClaude": 19
         }
       }
-    },
-    {
-      "date": "2026-11-20",
-      "added": 8,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 248,
-        "githubCode": 45,
-        "hackerNews": 28,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 4,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 162,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 16
-      },
-      "scoring": {
-        "scored": 5,
-        "jev": {
-          "low": 3,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 5
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-05T00:24:48.467Z"
+  "updatedAt": "2026-12-05T04:38:41.294Z"
 }

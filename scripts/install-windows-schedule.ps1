@@ -1,6 +1,8 @@
 # Registers the daily local run in Windows Task Scheduler: 08:18 and 12:30 (Taipei),
 # the same times the Mac launchd job used. Run once from PowerShell:
 #   powershell -ExecutionPolicy Bypass -File scripts\install-windows-schedule.ps1
+# To stop it (e.g. after moving the job to the Mac, scripts/install-mac-schedule.sh):
+#   Unregister-ScheduledTask -TaskName "rea-case-rankings daily" -Confirm:$false
 # A run that was missed (PC asleep or off) starts as soon as the PC is back on.
 param(
   [string]$BashExe = "$env:ProgramFiles\Git\bin\bash.exe"

@@ -3,8 +3,9 @@
 # signed in, so no subscription credential ever has to live in GitHub.
 # collect (all sources; X via Grok and Reddit via OpenCLI when installed) → score →
 # translate → daily brief → push → ask GitHub Actions to deploy. Runs under Git Bash
-# on Windows (Task Scheduler, see scripts/install-windows-schedule.ps1) or on a Mac
-# (launchd). GitHub Actions has no schedule of its own.
+# on a Mac (launchd, see scripts/install-mac-schedule.sh; the Mac mini runs it
+# since 2026-12-06) or on Windows (Task Scheduler, scripts/install-windows-schedule.ps1).
+# Only one machine should run it. GitHub Actions has no schedule of its own.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.grok/bin:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"

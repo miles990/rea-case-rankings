@@ -25483,5 +25483,215 @@
       "target": "REA(rea-agents)安装与配置",
       "metric": "一行命令 npx rea-agents@latest setup 即可完成多个 agent 的 MCP 与技能配置"
     }
+  },
+  "d-53ffd114f4": {
+    "hash": "98d30739bfde",
+    "en": {
+      "title": "Practical Guide (PDF) to Reverse Engineering with Claude Code and REA",
+      "summary": "A guide to doing reverse engineering with Claude Code and REA. It specifies how each finding should be recorded and requires a rea-evidence-bundle.json evidence bundle plus a report as output. The excerpt is fragmentary and contains no results for a specific target.",
+      "target": "General reverse engineering workflow (no specific target)",
+      "metric": "Produces a rea-evidence-bundle.json evidence bundle and a final report"
+    },
+    "zh-CN": {
+      "title": "使用 Claude Code 搭配 REA 进行逆向分析的实操指南 PDF",
+      "summary": "这是一份指导如何用 Claude Code 与 REA 做逆向分析的指南,规定了每项发现的记录方式,并要求产出 rea-evidence-bundle.json 证据包与报告。节选片段零散,没有针对具体目标的成果。",
+      "target": "通用逆向分析流程(无特定目标)",
+      "metric": "产出 rea-evidence-bundle.json 证据包与最终报告"
+    }
+  },
+  "d-52bcff8cbd": {
+    "hash": "f3d900732744",
+    "en": {
+      "title": "Reverse Engineering a Self-Written C Program's Mach-O Binary with REA, Ghidra and Codex",
+      "summary": "Chains Ghidra, REA and Codex together on Apple Silicon macOS to reverse engineer a C command-line program the author wrote. The content is a setup and workflow tutorial, verified with REA 6.4.0, Ghidra 12.1.4 and other versions. The target is a homemade sample, not an actual third-party product.",
+      "target": "Self-written C command-line program (Mach-O)",
+      "metric": "Verified working on REA 6.4.0 + Ghidra 12.1.4 + Java 21"
+    },
+    "zh-CN": {
+      "title": "用 REA、Ghidra 与 Codex 逆向自编的 C 程序 Mach-O 文件",
+      "summary": "在 Apple Silicon macOS 上串联 Ghidra、REA 与 Codex,对自己编写的 C 命令行程序做逆向分析。内容为安装配置与流程教程,并在 REA 6.4.0、Ghidra 12.1.4 等版本下验证。目标是自制示例,并非实际的第三方产品。",
+      "target": "自编 C 命令行程序(Mach-O)",
+      "metric": "在 REA 6.4.0 + Ghidra 12.1.4 + Java 21 环境下验证通过"
+    }
+  },
+  "d-51f1271a6a": {
+    "hash": "16cbb50a52fa",
+    "en": {
+      "title": "Using REA to reverse-engineer my own Mac app HoverSpeech and verify the findings",
+      "summary": "The author ran REA against their own HoverSpeech helper app, asking which engine and pipeline it uses for text-to-speech. Ghidra timed out on the 16 MB binary, so the agent switched to analyzing strings and type names. It still identified Kokoro-82M, FluidAudio, and the Heart voice, matching what the author actually built.",
+      "target": "HoverSpeech (a self-built macOS text-to-speech app)",
+      "metric": "24 findings confirmed against the files; correctly identified the Kokoro-82M model and the FluidAudio library"
+    },
+    "zh-CN": {
+      "title": "用 REA 逆向自己的 Mac 应用 HoverSpeech 并验证结论",
+      "summary": "作者对自己开发的 HoverSpeech 辅助程序运行 REA，询问文字转语音的引擎与流程。Ghidra 在 16 MB 文件上超时，agent 改为分析字符串和类型名称，仍找出 Kokoro-82M、FluidAudio 以及 Heart 语音，与作者的实际设计一致。",
+      "target": "HoverSpeech（自制 macOS 文字转语音应用）",
+      "metric": "24 项结论经文件证实，正确识别 Kokoro-82M 模型与 FluidAudio 库"
+    }
+  },
+  "d-9c5c9d4004": {
+    "hash": "fdbeada1d8c8",
+    "en": {
+      "title": "Having Claude Code reverse-engineer Loom's camera bubble with REA and rebuild it",
+      "summary": "The target is Loom, already installed on the Mac. Claude Code, paired with REA, studies how the camera bubble works and then builds a version of its own. A second session working from memory alone serves as a control. REA setup steps and the full prompt are included. The excerpt shows no concrete results.",
+      "target": "Loom camera bubble feature (macOS app)",
+      "metric": "Same task compared across two sessions: with REA vs. from memory only"
+    },
+    "zh-CN": {
+      "title": "用 REA 让 Claude Code 逆向 Loom 摄像头气泡功能并自行重建",
+      "summary": "目标是 Mac 上已安装的 Loom，让 Claude Code 搭配 REA 研究摄像头气泡的工作方式，再做出自己的版本。另开一个仅凭记忆的会话作为对照，并附有 REA 配置步骤和完整提示词。节选中未见具体的成果数据。",
+      "target": "Loom 摄像头气泡功能（macOS 应用）",
+      "metric": "同一任务对比“使用 REA”与“仅凭记忆”两个会话"
+    }
+  },
+  "d-c0a06769b7": {
+    "hash": "1def93fb2e10",
+    "en": {
+      "title": "Tutorial: connecting REA to Claude Code and running a first analysis",
+      "summary": "Part three of a tutorial series. It explains how to register REA in the analysis folder with claude mcp add and set GHIDRA_INSTALL_DIR. It then compiles a small program, has REA decompile main, and compares the output with the source and the assembly. The conclusion: pseudocode is easy to read, but only the assembly can be trusted.",
+      "target": "Self-compiled hello/score.c sample program",
+      "metric": "REA 6.7.0 with Claude Code; decompiled output checked against source and assembly"
+    },
+    "zh-CN": {
+      "title": "教程：将 REA 接入 Claude Code 并完成首次分析",
+      "summary": "系列教程第三篇，介绍如何用 claude mcp add 在分析文件夹中注册 REA 并设置 GHIDRA_INSTALL_DIR。随后编译一个小程序，用 REA 反编译 main，并与源码和汇编对照，结论是伪代码易读，但汇编才可信。",
+      "target": "自行编译的 hello/score.c 示例程序",
+      "metric": "REA 6.7.0 搭配 Claude Code，反编译结果与源码及汇编对照"
+    }
+  },
+  "d-a0ebf24cfd": {
+    "hash": "3ad8f81a7521",
+    "en": {
+      "title": "A collection of ready-to-paste REA prompts for all kinds of reverse-engineering targets",
+      "summary": "REA-Prompts is a set of ready-made prompts for REA, organized into categories such as understanding, dissecting, replicating, analyzing, and learning. The excerpt only describes its purpose and how to download it, and shows no actual results on a specific target.",
+      "target": "REA prompt library (general reverse-engineering targets)",
+      "metric": "A prompt collection; no tested results"
+    },
+    "zh-CN": {
+      "title": "收集可直接粘贴的 REA 提示词库，适用于各类逆向目标",
+      "summary": "REA-Prompts 是供 REA 使用的现成提示词集合，分为理解、拆解、复刻、分析和学习等类别。节选内容仅说明用途和下载方式，没有展示针对具体目标的实际成果。",
+      "target": "REA 提示词库（通用逆向目标）",
+      "metric": "提示词集合，无实测成果"
+    }
+  },
+  "d-a9ee2d1bb4": {
+    "hash": "b31ec0fd1558",
+    "en": {
+      "title": "Rebuilding a Genesis retro game with REA and Antigravity, plus regression tests",
+      "summary": "Over 30 hours and 1,434 agent steps, the author had an agent map original behavior from a Genesis ROM, record source addresses, and write regression tests. The result is a semi-playable game; the excerpt is truncated here, so the remaining figures are unknown.",
+      "target": "Genesis retro game ROM",
+      "metric": "30+ hours and 1,434 agent steps, producing a semi-playable reconstruction"
+    },
+    "zh-CN": {
+      "title": "用 REA 与 Antigravity 重建 Genesis 复古游戏并编写回归测试",
+      "summary": "作者花了超过 30 小时、1,434 个 agent 步骤,让 agent 从 Genesis ROM 中对应原版行为、记录来源地址并编写回归测试。成果是一款半可玩的游戏;摘录在此处被截断,其余数字不明。",
+      "target": "Genesis 复古游戏 ROM",
+      "metric": "30 多小时、1,434 个 agent 步骤,产出半可玩的重建版"
+    }
+  },
+  "d-10a537a214": {
+    "hash": "8a5556a577b8",
+    "en": {
+      "title": "Using REA to have DeepSeek reverse a 1984 DOS game and rebuild it in HTML/Canvas",
+      "summary": "The target is a 1984 DOS CGA game. After reversing it with REA, the model rebuilt it in HTML/Canvas at the original 320x200 CGA resolution, adding PC speaker-style sound effects. The author captured reference frames in DOSBox and compared them frame by frame, side by side, against the port running in headless Chrome.",
+      "target": "1984 DOS CGA game",
+      "metric": "Side-by-side comparison of the rebuild against 320x200 reference frames between DOSBox and headless Chrome"
+    },
+    "zh-CN": {
+      "title": "用 REA 让 DeepSeek 逆向 1984 年 DOS 游戏并重建为 HTML/Canvas 版",
+      "summary": "目标是一款 1984 年的 DOS CGA 游戏。模型用 REA 逆向后,以 HTML/Canvas 在原始 320x200 CGA 分辨率下重建,并加入 PC 喇叭风格音效。作者在 DOSBox 中截取参考画面,并与 headless Chrome 中的移植版逐帧并排比对。",
+      "target": "1984 年 DOS CGA 游戏",
+      "metric": "在 DOSBox 与 headless Chrome 之间以 320x200 参考画面并排比对重建结果"
+    }
+  },
+  "d-83db11e6b6": {
+    "hash": "1362eac1480c",
+    "en": {
+      "title": "Using REA to crack a turn-based game's two-layer encrypted save and edit equipment affixes",
+      "summary": "The target is a 2013 single-player turn-based game packed with VMProtect. Its save is a SQLite database with per-page AES encryption, and fields inside use a further zlib plus Blowfish two-layer structure. The author switched to REA to batch-decompile 1832 functions in one pass, traced a crash to lowercase hex using the decompiled code, and finally managed to edit the equipment affixes in the save.",
+      "target": "《霧隱山河》single-player turn-based game, its saves and main executable",
+      "metric": "1832 functions (3664 files) exported in a single session, and the crash root cause located"
+    },
+    "zh-CN": {
+      "title": "用 REA 解开回合制游戏的双层加密存档并修改装备词条",
+      "summary": "目标是一款加了 VMProtect 壳的 2013 年单机回合制游戏,存档为 SQLite 逐页 AES 加密,字段内又有 zlib 加 Blowfish 的双层结构。作者改用 REA 一次批量反编译出 1832 个函数,并通过反编译代码定位出小写 hex 导致闪退的根因,最终完成存档装备词条的修改。",
+      "target": "《霧隱山河》单机回合制游戏存档与主程序",
+      "metric": "单次会话导出 1832 个函数(3664 个文件),并定位闪退根因"
+    }
+  },
+  "d-f058d66ed1": {
+    "hash": "2a198a7f36a2",
+    "en": {
+      "title": "Using REA with Codex to study TickTick and recreate a working local web version",
+      "summary": "Codex, paired with REA, inspected a productivity app on Mac, inventorying 401 UI files and parsing 64 of them to pick up controller names and Chinese copy clues. From this, Codex rewrote a working local web version with lists, calendar, Eisenhower matrix, search, and drag-and-drop, and compared it against screenshots of the original. Cloud sync, reminders, habits, and similar features are not yet built, and the original was not checked item by item. Ghidra analysis timed out the first time and returned preliminary results on retry.",
+      "target": "TickTick (Mac productivity app)",
+      "metric": "Inventoried 401 UI files, parsed 64, and built a working local clone"
+    },
+    "zh-CN": {
+      "title": "用 REA 让 Codex 研究滴答清单并复刻出可用的本地网页版",
+      "summary": "让 Codex 搭配 REA 检视 Mac 上的效率软件,清点出 401 个界面文件并解析其中 64 个,获取控制器名称与中文文案线索。Codex 据此重写出可用的本地网页版,包含清单、日历、四象限、搜索与拖拽,并与原版画面对照;云同步、提醒、习惯等功能尚未实现,原版也未逐项对照。Ghidra 分析第一次超时,重试后取得初步结果。",
+      "target": "滴答清单(Mac 效率管理应用)",
+      "metric": "清点 401 个界面文件、解析 64 个,并做出可运行的本地复刻版"
+    }
+  },
+  "d-7dd3197c2c": {
+    "hash": "0163d4a2ba1f",
+    "en": {
+      "title": "Analyzing the Contra ROM with REA and rewriting a playable web version of Stage 1",
+      "summary": "Analysis was limited to a local ROM, with no off-the-shelf disassembly. After tracing about 24,000 frames, the first third of Stage 1 was rewritten in pure JavaScript, including running, jumping, eight-direction aiming, shooting, prone, early enemies, and the broken bridge. It took about 20 minutes from analysis to a playable web page. Core feel is estimated at roughly 80%; death animation and weapon capsules are incomplete, as the author states plainly.",
+      "target": "Contra (NES), first third of Stage 1",
+      "metric": "Playable web version in about 20 minutes, core feel around 80%"
+    },
+    "zh-CN": {
+      "title": "用 REA 分析魂斗罗 ROM 并重写出可玩的第一关网页版",
+      "summary": "仅限对本机 ROM 做分析，不使用现成反汇编，先追踪约 24,000 帧，再用纯 JavaScript 重写第一关前三分之一，包含跑跳、八向瞄准、射击、趴下、前段敌人与断桥。从分析到可玩网页约 20 分钟，核心手感估计约八成，死亡动作与武器胶囊尚未完整，作者也如实标明。",
+      "target": "魂斗罗（FC）第一关前三分之一",
+      "metric": "约 20 分钟做出可玩网页，核心手感约 80%"
+    }
+  },
+  "d-84a96aa42b": {
+    "hash": "cbbe6eca933a",
+    "en": {
+      "title": "Rebuilding the 1998 Cluedo with REA and Codex and porting it to x64 and Raspberry Pi 4",
+      "summary": "The author had Codex use REA to analyze the old EXE and got a functionally equivalent first version after about five hours. Cluedo was then rebuilt to run natively on x64 Windows, with 16:9 support added and an ARM64 build for Raspberry Pi 4. The author also tried widescreen and gamepad support for Daytona USA Deluxe. The result is a playable version by the author's own account; no line-by-line comparison tests or public repo are provided.",
+      "target": "1998 Cluedo, Daytona USA Deluxe, and an unnamed protected piece of software",
+      "metric": "First version in about five hours; playable on x64 Windows and Raspberry Pi 4"
+    },
+    "zh-CN": {
+      "title": "用 REA 与 Codex 重建 1998 年《Cluedo》并移植到 x64 与 Raspberry Pi 4",
+      "summary": "作者让 Codex 搭配 REA 分析旧 EXE，约五小时后得到功能等价的第一版，随后将《Cluedo》重建为可在 x64 Windows 原生运行的版本，并加入 16:9 支持与 Raspberry Pi 4 ARM64 版本，另尝试了 Daytona USA Deluxe 的宽屏与手柄支持。成果为作者自述的可玩版本，未提供逐项比对测试或公开 repo。",
+      "target": "1998 年《Cluedo》、Daytona USA Deluxe 与一款未公开名称的受保护软件",
+      "metric": "约五小时完成第一版，并可在 x64 Windows 与 Raspberry Pi 4 上游玩"
+    }
+  },
+  "d-c3fbd1d094": {
+    "hash": "5471f0da3f12",
+    "en": {
+      "title": "Remaking Black Ops 2 Zombies in Rust/Bevy with REA and Gemini",
+      "summary": "The author used the REA MCP with Gemini to reverse the Black Ops 2 executable and rewrote it in Rust with Bevy. After about a day, the Bus Depot zombies map was playable, with assets streamed from the author's own BO2 copy. Issues remain, including missing collision and floating zombies.",
+      "target": "Call of Duty: Black Ops 2 Zombies mode",
+      "metric": "Bus Depot zombies map playable in Bevy, with assets taken from the original game"
+    },
+    "zh-CN": {
+      "title": "用 REA 与 Gemini 把 Black Ops 2 僵尸模式用 Rust/Bevy 重做",
+      "summary": "作者借助 REA MCP 与 Gemini 逆向 Black Ops 2 的可执行文件，并用 Rust 与 Bevy 重写。约一天后即可游玩 Bus Depot 僵尸地图，素材从自己的 BO2 副本流式加载，但仍存在碰撞缺失与僵尸漂浮等问题。",
+      "target": "Call of Duty: Black Ops 2 僵尸模式",
+      "metric": "在 Bevy 中可玩 Bus Depot 僵尸地图，素材取自原版"
+    }
+  },
+  "d-3e6bca5e36": {
+    "hash": "824548085d0c",
+    "en": {
+      "title": "Dissecting Codex.app with REA: documenting the integrity and resource gates",
+      "summary": "The targets were Codex.app 26.611.62324 and ollama 0.40.3, testing rea-agents 6.5.0 on macOS arm64. While analyzing the JavaScript, an asar integrity check blocked progress; continuing with record-and-continue turned up hash mismatches in 8 native modules and revealed the @worklouder/device-kit-oai hardware communication stack. Later analysis was cut off at a resource limit. All figures come from local raw output, and capabilities that were not tested are explicitly marked as such.",
+      "target": "Codex.app 26.611.62324 (Electron)",
+      "metric": "Found 8 native modules with asar integrity hash mismatches, and uncovered the hardware communication stack for Work Louder keyboards"
+    },
+    "zh-CN": {
+      "title": "以 REA 拆解 Codex.app，记录完整性与资源两道闸门",
+      "summary": "目标为 Codex.app 26.611.62324 与 ollama 0.40.3，在 macOS arm64 上实测 rea-agents 6.5.0。分析 JavaScript 时遇到 asar 完整性检查拦截，以 record-and-continue 继续后清点出 8 个原生模块的哈希矛盾，并发现 @worklouder/device-kit-oai 硬件通信栈；后续分析在资源限制处中断。文中数字均来自本机原始输出，并明确标注了未实测的能力。",
+      "target": "Codex.app 26.611.62324（Electron）",
+      "metric": "清点出 8 个 asar 完整性哈希矛盾的原生模块，并发现 Work Louder 键盘的硬件通信栈"
+    }
   }
 }

@@ -116927,13 +116927,23 @@
     },
     {
       "date": "2026-12-06",
-      "stars": 490638,
-      "stars_delta": 924,
+      "stars": 491060,
+      "stars_delta": 1346,
       "new": [
         "d-ddcbe7afd5",
+        "d-a9ee2d1bb4",
+        "d-10a537a214",
+        "d-83db11e6b6",
         "d-4143e0171c",
+        "d-f058d66ed1",
+        "d-7dd3197c2c",
+        "d-84a96aa42b",
+        "d-c3fbd1d094",
         "d-a2152ffeca",
+        "d-3e6bca5e36",
+        "d-51f1271a6a",
         "d-581678d596",
+        "d-9c5c9d4004",
         "d-9ddaf30427",
         "d-4cbb97530b",
         "d-a07621e0c8",
@@ -116943,55 +116953,59 @@
         "d-064cd3ba2d",
         "d-00e4524924",
         "d-4805050290",
+        "d-c0a06769b7",
         "d-662673b03f",
+        "d-a0ebf24cfd",
         "d-07ce930ea2",
         "d-0932180739",
         "d-f782180b4a",
+        "d-53ffd114f4",
         "d-ba90c728f6",
+        "d-52bcff8cbd",
         "d-f6e10b0b41"
       ],
       "stats": {
-        "count": 19,
+        "count": 33,
         "wow": {
-          "2": 15,
-          "3": 2,
-          "4": 2
+          "2": 19,
+          "3": 5,
+          "4": 9
         },
         "type": {
-          "case": 10,
+          "case": 20,
           "news": 2,
-          "app": 4,
-          "learn": 3
+          "app": 5,
+          "learn": 6
         },
         "status": {
-          "reported": 10,
-          "shipped": 8,
-          "tested": 1
+          "reported": 15,
+          "tested": 7,
+          "shipped": 11
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "REA 搭配 Claude Code 與 Ghidra，數小時移植三款老遊戲到 Linux",
-          "summary": "今天星數升至 490,638，比前一個紀錄多 924。最受關注的是一則案例：作者用 Claude Code 結合 REA 與 Ghidra，在數小時內把 Crash Bandicoot、Warcraft 3 與 Alpha Centauri 做成原生 Linux 版，並稱未內嵌模擬器或 Wine/Proton，不過這是作者自述，我們只看到貼文說明。另有 Android App 逆向後自製 XR 眼鏡控制、GBA《阿拉丁》物理參數還原等具體案例，其他多為安裝教學、打包與整合（NixOS、iOS ish、KingAgent）。這顯示 REA 正從單點逆向走向老軟體移植與周邊生態，但多數結果仍缺少獨立驗證，例如 Ollama 的 Rust 重寫沒有附 repo 或效能數據，CTF 實測也只解出 1/3。"
+          "headline": "REA 搭配 AI agent 把老遊戲與應用重建、移植成可玩版本",
+          "summary": "今天 REA 星數升至 491060，比前一個紀錄多 1346。最熱的是用 Claude Code、REA 與 Ghidra 在數小時內把三款老遊戲移植到原生 Linux，另有 Genesis、魂斗羅、Cluedo、Black Ops 2 殭屍模式等重建案例，作者多半標明尚未完成的部分。與只看單一分析結果相比，今天更多案例走到「可玩成品」，並有人以逐幀比對、回歸測試與標註推測來驗證；但也有實測只解出 1/3 挑戰，顯示可靠度仍是關鍵。"
         },
         "en": {
-          "headline": "REA with Claude Code and Ghidra ports three classic games to Linux in hours",
-          "summary": "GitHub stars reached 490,638, up 924 from the previous record. The top item is a case in which the author used Claude Code with REA and Ghidra to build native Linux versions of Crash Bandicoot, Warcraft 3 and Sid Meier's Alpha Centauri within hours, saying no emulator or Wine/Proton is embedded; this is self-reported and we only saw the post's description. Other concrete cases include reverse engineering an Android app to control XR glasses and recovering physics parameters from the GBA Aladdin ROM, while most remaining items are install guides, packaging and integrations (NixOS, iOS ish, KingAgent). REA seems to be moving from one-off reverse engineering toward legacy software porting and a broader ecosystem, but most results lack independent verification: the Rust rewrite of Ollama has no repo or benchmarks, and the CTF test solved only 1 of 3 challenges."
+          "headline": "REA plus AI agents turns old games and apps into playable rebuilds and ports",
+          "summary": "REA's GitHub stars rose to 491,060 today, up 1,346 from the previous record. The hottest item has Claude Code, REA and Ghidra porting three classic games to native Linux within hours, alongside rebuilds of Genesis, Contra, Cluedo and a Black Ops 2 zombies map, with authors mostly noting what is unfinished. Compared with reports of isolated analysis results, more cases now reach a playable product, and some verify it through frame-by-frame comparison, regression tests and marked guesses. One test still solved only 1 of 3 challenges, so reliability remains the key question."
         },
         "zh-CN": {
-          "headline": "REA 搭配 Claude Code 与 Ghidra，数小时移植三款老游戏到 Linux",
-          "summary": "今天星数升至 490,638，比前一个记录多 924。最受关注的是一则案例：作者用 Claude Code 结合 REA 与 Ghidra，在数小时内把 Crash Bandicoot、Warcraft 3 与 Alpha Centauri 做成原生 Linux 版，并称未内嵌模拟器或 Wine/Proton，不过这是作者自述，我们只看到帖子说明。另有 Android App 逆向后自制 XR 眼镜控制、GBA《阿拉丁》物理参数还原等具体案例，其他多为安装教程、打包与集成（NixOS、iOS ish、KingAgent）。这显示 REA 正从单点逆向走向老软件移植与周边生态，但多数结果仍缺少独立验证，例如 Ollama 的 Rust 重写没有附 repo 或性能数据，CTF 实测也只解出 1/3。"
+          "headline": "REA 搭配 AI agent 把老游戏与应用重建、移植成可玩版本",
+          "summary": "今天 REA 星数升至 491060，比前一个纪录多 1346。最热的是用 Claude Code、REA 与 Ghidra 在数小时内把三款老游戏移植到原生 Linux，另有 Genesis、魂斗罗、Cluedo、Black Ops 2 僵尸模式等重建案例，作者多半标明尚未完成的部分。与只看单一分析结果相比，今天更多案例走到“可玩成品”，并有人通过逐帧比对、回归测试与标注推测来验证；但也有实测只解出 1/3 挑战，说明可靠性仍是关键。"
         }
       },
       "signals": [
-        "C",
-        "G",
-        "B"
+        "A",
+        "B",
+        "C"
       ],
       "highlights": [
         "d-ddcbe7afd5",
-        "d-4143e0171c",
-        "d-581678d596"
+        "d-7dd3197c2c",
+        "d-10a537a214"
       ],
       "rank": [
         "dx-ball-sound-pan",
@@ -117157,6 +117171,7 @@
         "d-d2698bcb79",
         "d-692e4961f4",
         "d-03ea80b57b",
+        "d-a9ee2d1bb4",
         "d-1abcbbc912",
         "d-5396547718",
         "d-bd90a7030e",
@@ -117166,6 +117181,7 @@
         "d-e684d92a03",
         "d-fde272ff86",
         "d-6d688e42d3",
+        "d-10a537a214",
         "d-074ce3c4b0",
         "d-fe777badf9",
         "d-ffdf43da66",
@@ -117183,6 +117199,7 @@
         "d-646e3d013c",
         "d-2639a29274",
         "d-2ce6a65733",
+        "d-83db11e6b6",
         "d-2f14c41c3b",
         "d-6e7727b744",
         "d-69c807bd6b",
@@ -117227,6 +117244,7 @@
         "d-6751dc4d9d",
         "d-7ab7516c3c",
         "d-06cd85c0c1",
+        "d-f058d66ed1",
         "d-263b0b3ff5",
         "d-54b8c9231a",
         "d-982bd02734",
@@ -117268,14 +117286,17 @@
         "d-73285cffab",
         "d-7c91ed16e0",
         "d-97bd3f54b9",
+        "d-7dd3197c2c",
         "d-31a4697cd9",
         "d-c7df969fb6",
         "d-f89356bcea",
         "d-f0ba2f76ab",
         "d-37b48a30da",
+        "d-84a96aa42b",
         "d-b912e082d8",
         "d-a24c11cd8f",
         "d-b7b78eff15",
+        "d-c3fbd1d094",
         "d-44b05a613b",
         "smart-toilet",
         "d-39a6a89f43",
@@ -117510,6 +117531,7 @@
         "d-6c0afd5e75",
         "d-6840ab3975",
         "d-1584370128",
+        "d-3e6bca5e36",
         "d-5b3eebb3c5",
         "d-20381f152f",
         "d-bca6d1173d",
@@ -117532,6 +117554,7 @@
         "d-29a0f7ce64",
         "d-debe9dcba2",
         "d-0f357bf846",
+        "d-51f1271a6a",
         "d-8b38f154e8",
         "d-79ada06595",
         "d-57b32b5b62",
@@ -117594,6 +117617,7 @@
         "d-db5ea31b01",
         "d-4306768540",
         "d-b3a7a923a0",
+        "d-9c5c9d4004",
         "d-986a902143",
         "d-ffa515d625",
         "d-fd8cc51b1b",
@@ -118126,6 +118150,7 @@
         "d-a5960144ea",
         "d-78266f1fb7",
         "d-6ddbb1b68c",
+        "d-c0a06769b7",
         "d-b5767f98c6",
         "d-314b8e4183",
         "d-cd9b53964f",
@@ -118159,6 +118184,7 @@
         "d-49c3fe3859",
         "heartland-side-effects",
         "d-662673b03f",
+        "d-a0ebf24cfd",
         "d-07ce930ea2",
         "d-0932180739",
         "d-f782180b4a",
@@ -118438,6 +118464,7 @@
         "d-0c2d1d1da6",
         "d-1c53830679",
         "d-beb2070b7b",
+        "d-53ffd114f4",
         "d-5876c3d485",
         "d-76b4858aaa",
         "d-6767dbfb4d",
@@ -118508,6 +118535,7 @@
         "d-f1e3353cf3",
         "d-0449afba5d",
         "d-ba90c728f6",
+        "d-52bcff8cbd",
         "d-5fd7481b29",
         "d-0ba406f633",
         "d-260787126e",
@@ -119566,6 +119594,7 @@
         "d-2761852b3d",
         "d-2f09a54a93",
         "d-0c5dfa5ad9",
+        "d-f2c4fc4652",
         "d-85cb8a7758",
         "d-3706dc2044",
         "d-9b6520194e",
@@ -119798,6 +119827,7 @@
         "d-65550d8e80",
         "d-d87fc586f9",
         "d-cb9740a91b",
+        "d-9d33af26c9",
         "d-71777aeebb",
         "d-c7bd066228",
         "d-135572c44d",
@@ -120006,37 +120036,39 @@
     "to": "2026-12-06",
     "text": {
       "zh-TW": {
-        "headline": "老軟體移植升溫，但驗證仍是最大缺口",
-        "summary": "本週 REA 星數從 483,602 升到 490,638，但單日增幅由 1,438 逐步降到 924。內容先從 Saturn《Bug Too!》移植、華為手錶與 nvdriver 這類硬體與驅動案例，轉向 DX-Ball 音效重建（3,205 筆案例全數吻合）和數小時移植三款老遊戲到 Linux。中段 12/1 與 12/4 則被桌面前端、MCP 橋接、技能包等整合佔滿，顯示 REA 正變成可嵌入的元件。驗證（B）整週有 6 天出現，成本對照也指出 REA 的優勢有限（3.36 美元得 75/75，無外掛 2.21 美元得 67/75）。真正有可重現證據的案例仍是少數，多數貼文只是作者自述。",
-        "watch": "留意 12/6 那則 Crash Bandicoot、Warcraft 3、Alpha Centauri 的 Linux 移植是否補上 repo、差異測試或行為比對，這會決定老軟體移植是真趨勢還是話題。想找機會的人可參考 DX-Ball 那種「大量案例與原版逐一比對」的做法，把驗證與評分工具做成移植流程的標配。另外可觀察 Rust 的 REA Launcher SDK 這類老遊戲現代化周邊，是否出現更多採用者。"
+        "headline": "老軟體重建走向可驗證，證據成為關鍵",
+        "summary": "本週 REA 星數從 11/30 的 483,602 升到 12/6 的 491,060，每天約增加 1,000 至 1,400。討論早期以周邊整合與工具擴充為主（12/1、12/4），多數項目缺乏可重現的成果，12/2 的成本對照也顯示 REA 的優勢有限。從 12/3 起，可驗證的案例變多，例如 IDM 的 SHA-256 位元組比對、nvdriver 的 936 項測試通過、DX-Ball 的 3,205 筆案例全吻合。12/6 更多案例走到可玩的老遊戲移植成品，並用逐幀比對、回歸測試與標註推測來驗證，但也有實測只解出 1/3 挑戰。驗證（B）幾乎天天出現，遊戲與老軟體重建（C）持續升溫，硬體與成本議題則明顯降溫。",
+        "watch": "接下來幾天可留意老遊戲重建案例是否持續附上逐幀比對、差異測試與未完成清單，這類做法可能成為可信度的門檻。有機會的方向是驗證與評分工具、老軟體的可玩移植與現代啟動器，以及能清楚說明相對於不用 REA 的優勢與成本的方案。硬體逆向（如 nvdriver、Soundcore）仍有零星案例，值得觀察是否再度升溫。"
       },
       "en": {
-        "headline": "Legacy ports are heating up, but verification remains the biggest gap",
-        "summary": "This week REA stars rose from 483,602 to 490,638, though the daily gain slowed from 1,438 to 924. Content moved from hardware and driver cases (Saturn Bug Too! port, Huawei watch, nvdriver) toward verifiable game rebuilds like DX-Ball audio (all 3,205 cases matching the original) and claims of porting three old games to Linux in hours. The middle of the week, 12/1 and 12/4, was dominated by integrations such as desktop frontends, MCP bridges and skill packs, so REA is becoming an embeddable component. Verification (B) appeared on 6 of 7 days, and cost comparisons showed REA's edge is limited ($3.36 for 75/75 versus $2.21 for 67/75 without plugins). Cases with reproducible evidence are still a minority; most posts are author self-reports.",
-        "watch": "Watch whether the 12/6 Linux ports of Crash Bandicoot, Warcraft 3 and Alpha Centauri come with a repo, differential tests or behavior comparisons, since that decides whether legacy porting is a real trend or just buzz. For anyone looking for opportunities, the DX-Ball approach of checking thousands of cases against the original is a model for making verification and grading a standard part of the porting pipeline. Also see whether tools like the Rust REA Launcher SDK, which modernizes old games, gain more adopters."
+        "headline": "Legacy-software rebuilds turn verifiable; evidence is now the bar",
+        "summary": "REA stars rose from 483,602 on 11/30 to 491,060 on 12/6, roughly 1,000 to 1,400 per day. Early coverage was mostly peripheral integrations and tooling (12/1, 12/4), with few reproducible results, and the 12/2 cost comparisons showed REA's edge was limited. From 12/3 on, more verifiable cases appeared: byte-level SHA-256 comparison for the IDM clone, 936 passing tests in nvdriver, and 3,205 DX-Ball cases all matching the original. By 12/6 several cases had reached playable ports of old games, validated with frame-by-frame comparison, regression tests and labeled guesses, though one test solved only 1 of 3 challenges. Verification (B) appeared almost daily and legacy rebuilds (C) kept growing, while hardware and cost topics cooled.",
+        "watch": "Over the next few days, watch whether old-game rebuilds keep shipping frame-level comparisons, differential tests and explicit lists of unfinished parts, since that may become the credibility bar. Opportunities lie in verification and grading tooling, playable ports and modern launchers for legacy software, and offerings that clearly show their advantage and cost versus not using REA. Hardware reverse engineering (nvdriver, Soundcore) still shows up occasionally and is worth checking for a revival."
       },
       "zh-CN": {
-        "headline": "老软件移植升温，但验证仍是最大缺口",
-        "summary": "本周 REA 星数从 483,602 升到 490,638，但单日增幅由 1,438 逐步降到 924。内容先从 Saturn《Bug Too!》移植、华为手表与 nvdriver 这类硬件与驱动案例，转向 DX-Ball 音效重建（3,205 个案例全部吻合）和数小时移植三款老游戏到 Linux。中段 12/1 与 12/4 则被桌面前端、MCP 桥接、技能包等集成占据，说明 REA 正变成可嵌入的组件。验证（B）整周有 6 天出现，成本对照也表明 REA 的优势有限（3.36 美元得 75/75，无插件 2.21 美元得 67/75）。真正有可复现证据的案例仍是少数，多数帖子只是作者自述。",
-        "watch": "留意 12/6 那则 Crash Bandicoot、Warcraft 3、Alpha Centauri 的 Linux 移植是否补上 repo、差异测试或行为对比，这会决定老软件移植是真趋势还是话题。想找机会的人可参考 DX-Ball 那种「大量案例与原版逐一比对」的做法，把验证与评分工具做成移植流程的标配。另外可观察 Rust 的 REA Launcher SDK 这类老游戏现代化周边，是否出现更多采用者。"
+        "headline": "老软件重建走向可验证，证据成为关键",
+        "summary": "本周 REA 星数从 11/30 的 483,602 升到 12/6 的 491,060，每天约增加 1,000 至 1,400。早期讨论以周边整合与工具扩展为主（12/1、12/4），多数项目缺乏可复现的成果，12/2 的成本对照也显示 REA 的优势有限。从 12/3 起，可验证的案例变多，例如 IDM 的 SHA-256 字节比对、nvdriver 的 936 项测试通过、DX-Ball 的 3,205 个用例全部吻合。12/6 更多案例走到可玩的老游戏移植成品，并用逐帧比对、回归测试与标注推测来验证，但也有实测只解出 1/3 的挑战。验证（B）几乎天天出现，老游戏与老软件重建（C）持续升温，硬件与成本议题则明显降温。",
+        "watch": "接下来几天可留意老游戏重建案例是否继续附上逐帧比对、差异测试与未完成清单，这类做法可能成为可信度的门槛。有机会的方向是验证与评分工具、老软件的可玩移植与现代启动器，以及能清楚说明相对于不用 REA 的优势与成本的方案。硬件逆向（如 nvdriver、Soundcore）仍有零星案例，值得观察是否再度升温。"
       }
     },
     "rising": [
+      "B",
       "C",
-      "G"
+      "A"
     ],
     "fading": [
       "D",
+      "E",
       "F"
     ],
     "tally": {
-      "A": 2,
+      "A": 3,
       "B": 6,
       "C": 4,
       "D": 1,
       "E": 0,
       "F": 1,
-      "G": 4
+      "G": 3
     }
   }
 }

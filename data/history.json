@@ -116927,8 +116927,8 @@
     },
     {
       "date": "2026-12-06",
-      "stars": 491060,
-      "stars_delta": 1346,
+      "stars": 491137,
+      "stars_delta": 1423,
       "new": [
         "d-ddcbe7afd5",
         "d-a9ee2d1bb4",
@@ -116985,27 +116985,27 @@
       },
       "text": {
         "zh-TW": {
-          "headline": "REA 搭配 AI agent 把老遊戲與應用重建、移植成可玩版本",
-          "summary": "今天 REA 星數升至 491060，比前一個紀錄多 1346。最熱的是用 Claude Code、REA 與 Ghidra 在數小時內把三款老遊戲移植到原生 Linux，另有 Genesis、魂斗羅、Cluedo、Black Ops 2 殭屍模式等重建案例，作者多半標明尚未完成的部分。與只看單一分析結果相比，今天更多案例走到「可玩成品」，並有人以逐幀比對、回歸測試與標註推測來驗證；但也有實測只解出 1/3 挑戰，顯示可靠度仍是關鍵。"
+          "headline": "老遊戲逆向重建集中出現，REA 星數創新高達 491137",
+          "summary": "REA 的 GitHub 星數升到 491137，比前一個紀錄多 1423。當天最受矚目的是一則 X 貼文，作者稱用 Claude Code 搭配 REA 與 Ghidra，數小時內把三款老遊戲移植到原生 Linux。網頁上也有多篇重建案例，包括 1984 年 DOS 遊戲、魂斗羅第一關、Genesis 遊戲與 GBA 版 Aladdin 的物理參數。其中幾篇附上逐幀比對或回歸測試，也有作者如實標出尚未完成的部分，顯示重點正從「做得出來」轉向「怎麼驗證」。"
         },
         "en": {
-          "headline": "REA plus AI agents turns old games and apps into playable rebuilds and ports",
-          "summary": "REA's GitHub stars rose to 491,060 today, up 1,346 from the previous record. The hottest item has Claude Code, REA and Ghidra porting three classic games to native Linux within hours, alongside rebuilds of Genesis, Contra, Cluedo and a Black Ops 2 zombies map, with authors mostly noting what is unfinished. Compared with reports of isolated analysis results, more cases now reach a playable product, and some verify it through frame-by-frame comparison, regression tests and marked guesses. One test still solved only 1 of 3 challenges, so reliability remains the key question."
+          "headline": "Retro-game reverse-engineering cases cluster as REA hits 491,137 stars",
+          "summary": "REA's GitHub stars rose to 491,137, up 1,423 from the previous record of 489,714. The most prominent item was an X post in which the author says they used Claude Code with REA and Ghidra to port three old games to native Linux within hours. Several other cases rebuilt legacy games, including a 1984 DOS title, the first stage of Contra, a Genesis game, and the physics parameters of the GBA Aladdin. A few of these included frame-by-frame comparison or regression tests, and some authors stated plainly what was unfinished, which suggests the focus is shifting from whether a rebuild is possible to how it is verified."
         },
         "zh-CN": {
-          "headline": "REA 搭配 AI agent 把老游戏与应用重建、移植成可玩版本",
-          "summary": "今天 REA 星数升至 491060，比前一个纪录多 1346。最热的是用 Claude Code、REA 与 Ghidra 在数小时内把三款老游戏移植到原生 Linux，另有 Genesis、魂斗罗、Cluedo、Black Ops 2 僵尸模式等重建案例，作者多半标明尚未完成的部分。与只看单一分析结果相比，今天更多案例走到“可玩成品”，并有人通过逐帧比对、回归测试与标注推测来验证；但也有实测只解出 1/3 挑战，说明可靠性仍是关键。"
+          "headline": "老游戏逆向重建集中出现，REA 星数创新高达 491137",
+          "summary": "REA 的 GitHub 星数升到 491137，比之前的纪录多 1423。当天最受关注的是一则 X 帖子，作者称用 Claude Code 搭配 REA 与 Ghidra，数小时内把三款老游戏移植到原生 Linux。网页上也有多篇重建案例，包括 1984 年 DOS 游戏、魂斗罗第一关、Genesis 游戏与 GBA 版 Aladdin 的物理参数。其中几篇附上逐帧比对或回归测试，也有作者如实标出尚未完成的部分，显示重点正从“做得出来”转向“如何验证”。"
         }
       },
       "signals": [
-        "A",
+        "C",
         "B",
-        "C"
+        "A"
       ],
       "highlights": [
         "d-ddcbe7afd5",
-        "d-7dd3197c2c",
-        "d-10a537a214"
+        "d-10a537a214",
+        "d-7dd3197c2c"
       ],
       "rank": [
         "dx-ball-sound-pan",
@@ -120036,30 +120036,30 @@
     "to": "2026-12-06",
     "text": {
       "zh-TW": {
-        "headline": "老軟體重建走向可驗證，證據成為關鍵",
-        "summary": "本週 REA 星數從 11/30 的 483,602 升到 12/6 的 491,060，每天約增加 1,000 至 1,400。討論早期以周邊整合與工具擴充為主（12/1、12/4），多數項目缺乏可重現的成果，12/2 的成本對照也顯示 REA 的優勢有限。從 12/3 起，可驗證的案例變多，例如 IDM 的 SHA-256 位元組比對、nvdriver 的 936 項測試通過、DX-Ball 的 3,205 筆案例全吻合。12/6 更多案例走到可玩的老遊戲移植成品，並用逐幀比對、回歸測試與標註推測來驗證，但也有實測只解出 1/3 挑戰。驗證（B）幾乎天天出現，遊戲與老軟體重建（C）持續升溫，硬體與成本議題則明顯降溫。",
-        "watch": "接下來幾天可留意老遊戲重建案例是否持續附上逐幀比對、差異測試與未完成清單，這類做法可能成為可信度的門檻。有機會的方向是驗證與評分工具、老軟體的可玩移植與現代啟動器，以及能清楚說明相對於不用 REA 的優勢與成本的方案。硬體逆向（如 nvdriver、Soundcore）仍有零星案例，值得觀察是否再度升溫。"
+        "headline": "老軟體重建升溫，驗證證據成為 REA 生態的真正門檻",
+        "summary": "本週 REA 星數從 483,602 升到 491,137，每天約增加 1,000 到 1,400。週初的亮點多是展示型成果，例如 Saturn《Bug Too!》移植與 V100 驅動逆向。12 月 1 日與 4 日則出現大量整合、桌面前端與技能包，工具生態擴張，但真正的分析成果很少。後半週的重心轉向可驗證的老軟體重建，例如 DX-Ball 音效 3,205 筆案例全數吻合，以及 12 月 6 日附逐幀比對或回歸測試的多款老遊戲。12 月 2 日的成本對照（REA 加技能 3.36 美元得 75/75，無外掛 2.21 美元得 67/75，不用 REA 的 Claude 也有四項成功）顯示 REA 的優勢有限，因此驗證與誠實評分成為最常出現的主題（6 天）。",
+        "watch": "接下來可留意老遊戲重建案例是否繼續附上逐幀比對與回歸測試，因為能提供可重現證據的工具、測試框架與啟動器（如 Rust 的 REA Launcher SDK）目前仍有空間。nvdriver 的授權與「clean room」說法矛盾也值得追蹤。評估 REA 相關工具時，可參考 12 月 2 日那組成本與分數對照，不要只看自述。"
       },
       "en": {
-        "headline": "Legacy-software rebuilds turn verifiable; evidence is now the bar",
-        "summary": "REA stars rose from 483,602 on 11/30 to 491,060 on 12/6, roughly 1,000 to 1,400 per day. Early coverage was mostly peripheral integrations and tooling (12/1, 12/4), with few reproducible results, and the 12/2 cost comparisons showed REA's edge was limited. From 12/3 on, more verifiable cases appeared: byte-level SHA-256 comparison for the IDM clone, 936 passing tests in nvdriver, and 3,205 DX-Ball cases all matching the original. By 12/6 several cases had reached playable ports of old games, validated with frame-by-frame comparison, regression tests and labeled guesses, though one test solved only 1 of 3 challenges. Verification (B) appeared almost daily and legacy rebuilds (C) kept growing, while hardware and cost topics cooled.",
-        "watch": "Over the next few days, watch whether old-game rebuilds keep shipping frame-level comparisons, differential tests and explicit lists of unfinished parts, since that may become the credibility bar. Opportunities lie in verification and grading tooling, playable ports and modern launchers for legacy software, and offerings that clearly show their advantage and cost versus not using REA. Hardware reverse engineering (nvdriver, Soundcore) still shows up occasionally and is worth checking for a revival."
+        "headline": "Legacy software rebuilds rise; verifiable evidence is now the real bar for the REA ecosystem",
+        "summary": "REA's stars climbed from 483,602 to 491,137 this week, roughly 1,000–1,400 per day. Early highlights were showcase results such as the Saturn Bug Too! port and the V100 driver reverse engineering. On Dec 1 and Dec 4 a wave of integrations, desktop front ends and skill packs appeared, so the ecosystem widened while real analysis results stayed scarce. The second half of the week shifted toward verifiable legacy rebuilds: the DX-Ball audio rebuild matched all 3,205 cases, and on Dec 6 several old-game rebuilds came with frame-by-frame comparisons or regression tests. The Dec 2 cost comparisons (REA with skills $3.36 for 75/75 vs. $2.21 for 67/75 without plugins, and a Claude run without REA succeeding on four items) show REA's edge is limited, which is why verification and honest grading was the most frequent theme (6 days).",
+        "watch": "Watch whether old-game rebuilds keep shipping with frame-by-frame comparisons and regression tests. Tooling that supplies reproducible evidence, such as test harnesses and launchers like the Rust REA Launcher SDK, still looks like open ground. The contradiction between nvdriver's licensing and its 'clean room' claim is also worth tracking. When evaluating REA-related tools, use the Dec 2 cost and score comparisons as a yardstick rather than relying on self-reported claims."
       },
       "zh-CN": {
-        "headline": "老软件重建走向可验证，证据成为关键",
-        "summary": "本周 REA 星数从 11/30 的 483,602 升到 12/6 的 491,060，每天约增加 1,000 至 1,400。早期讨论以周边整合与工具扩展为主（12/1、12/4），多数项目缺乏可复现的成果，12/2 的成本对照也显示 REA 的优势有限。从 12/3 起，可验证的案例变多，例如 IDM 的 SHA-256 字节比对、nvdriver 的 936 项测试通过、DX-Ball 的 3,205 个用例全部吻合。12/6 更多案例走到可玩的老游戏移植成品，并用逐帧比对、回归测试与标注推测来验证，但也有实测只解出 1/3 的挑战。验证（B）几乎天天出现，老游戏与老软件重建（C）持续升温，硬件与成本议题则明显降温。",
-        "watch": "接下来几天可留意老游戏重建案例是否继续附上逐帧比对、差异测试与未完成清单，这类做法可能成为可信度的门槛。有机会的方向是验证与评分工具、老软件的可玩移植与现代启动器，以及能清楚说明相对于不用 REA 的优势与成本的方案。硬件逆向（如 nvdriver、Soundcore）仍有零星案例，值得观察是否再度升温。"
+        "headline": "老软件重建升温，验证证据成为 REA 生态的真正门槛",
+        "summary": "本周 REA 星数从 483,602 升到 491,137，每天约增加 1,000 到 1,400。周初的亮点多是展示型成果，例如 Saturn《Bug Too!》移植与 V100 驱动逆向。12 月 1 日与 4 日则出现大量集成、桌面前端与技能包，工具生态扩张，但真正的分析成果很少。后半周的重心转向可验证的老软件重建，例如 DX-Ball 音效 3,205 个案例全部吻合，以及 12 月 6 日附逐帧比对或回归测试的多款老游戏。12 月 2 日的成本对照（REA 加技能 3.36 美元得 75/75，无插件 2.21 美元得 67/75，不用 REA 的 Claude 也有四项成功）显示 REA 的优势有限，因此验证与诚实评分成为最常出现的主题（6 天）。",
+        "watch": "接下来可留意老游戏重建案例是否继续附上逐帧比对与回归测试，因为能提供可复现证据的工具、测试框架与启动器（如 Rust 的 REA Launcher SDK）目前仍有空间。nvdriver 的授权与「clean room」说法矛盾也值得跟踪。评估 REA 相关工具时，可参考 12 月 2 日那组成本与分数对照，不要只看自述。"
       }
     },
     "rising": [
-      "B",
       "C",
+      "B",
       "A"
     ],
     "fading": [
       "D",
-      "E",
-      "F"
+      "F",
+      "E"
     ],
     "tally": {
       "A": 3,

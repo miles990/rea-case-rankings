@@ -65779,6 +65779,35 @@
   "runs": [
     {
       "date": "2026-12-06",
+      "added": 0,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 244,
+        "githubCode": 46,
+        "hackerNews": 28,
+        "qiita": 53,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 162,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 11
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 0
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
       "added": 16,
       "stats": {
         "githubShowAndTell": 19,
@@ -66649,36 +66678,7 @@
           "toClaude": 14
         }
       }
-    },
-    {
-      "date": "2026-11-22",
-      "added": 5,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 244,
-        "githubCode": 44,
-        "hackerNews": 26,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 2,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 13
-      },
-      "scoring": {
-        "scored": 4,
-        "jev": {
-          "low": 1,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 4
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-06T14:49:43.755Z"
+  "updatedAt": "2026-12-06T16:25:07.430Z"
 }

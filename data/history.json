@@ -110910,32 +110910,27 @@
       "stars": 488723,
       "stars_delta": 1182,
       "new": [
-        "d-a91a6c620c",
-        "d-15185a095a",
-        "d-13ede38e31",
-        "d-b50901a3f8",
         "d-07ed918d4d",
-        "d-f03663bf0e",
+        "d-15185a095a",
         "d-15016f7285",
-        "d-d0b5ed9def",
-        "d-d927dcdbe5",
-        "d-de2de4b41a",
         "d-24f61d8574",
         "d-f55112df59",
         "d-5bc5880767",
-        "d-666b949198",
-        "d-08cc1909b1"
+        "d-666b949198"
       ],
       "stats": {
-        "count": 15,
+        "count": 7,
         "wow": {
-          "none": 15
+          "2": 6,
+          "3": 1
         },
         "type": {
-          "case": 15
+          "case": 3,
+          "app": 4
         },
         "status": {
-          "none": 15
+          "reported": 2,
+          "shipped": 5
         }
       },
       "rank": [
@@ -113881,6 +113876,30 @@
         "d-5bc5880767",
         "d-666b949198",
         "d-08cc1909b1"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "REA 被接進更多工具鏈，但具體成果仍少、證據是重點",
+          "summary": "這天 REA 的 GitHub 星數來到 488,723，比前一個紀錄多 1,182。7 個項目中有 5 個是把 REA 接進其他工具的整合：DeepSeek Harness 的滲透測試版與外掛、結合 Craft Anything 的「溯刃」工作台、App 版本比對簡報產生器。多數項目只展示流程與工具設計，沒有對真實目標的分析成果。較具體的成果是自寫 3 個 JS 檔的測試：4.4 秒解出模組關係，但仍留下 140 個 unknowns。另有 Game Gear 卡匣韌體逆向與用 REA 研究 Strong App 的案例，前者只有作者自述，後者還在 pre-alpha。這顯示 REA 正在成為可嵌入的元件，而可驗證的證據仍是缺口。"
+        },
+        "en": {
+          "headline": "REA gets wired into more toolchains, but concrete results stay thin and evidence matters",
+          "summary": "REA's GitHub stars reached 488,723, up 1,182 from the previous record. Five of the seven items are integrations that plug REA into other tools: a pentest edition and a plugin for DeepSeek Harness, the TraceBlade workbench combining REA with Craft Anything, and an app-version comparison briefing generator. Most show workflow and tool design rather than results on real targets. The most concrete result is a test on three self-written JS files: module relationships resolved in 4.4 seconds, though 140 unknowns remained. A Game Gear cartridge firmware reverse-engineering case rests on the author's own account, and a Strong app study is still pre-alpha. REA is increasingly an embeddable component, while verifiable evidence remains the gap."
+        },
+        "zh-CN": {
+          "headline": "REA 被接入更多工具链，但具体成果仍少、证据是重点",
+          "summary": "这天 REA 的 GitHub 星数达到 488,723，比前一个纪录多 1,182。7 个项目中有 5 个是把 REA 接入其他工具的集成：DeepSeek Harness 的渗透测试版与插件、结合 Craft Anything 的“溯刃”工作台、App 版本对比简报生成器。多数项目只展示流程与工具设计，没有对真实目标的分析成果。较具体的成果是自写 3 个 JS 文件的测试：4.4 秒解析出模块关系，但仍留下 140 个 unknowns。另有 Game Gear 卡带固件逆向和用 REA 研究 Strong App 的案例，前者只有作者自述，后者仍处于 pre-alpha。这说明 REA 正在成为可嵌入的组件，而可验证的证据仍是缺口。"
+        }
+      },
+      "signals": [
+        "G",
+        "B",
+        "A"
+      ],
+      "highlights": [
+        "d-15016f7285",
+        "d-5bc5880767",
+        "d-666b949198"
       ]
     },
     {
@@ -113888,29 +113907,28 @@
       "stars": 489714,
       "stars_delta": 991,
       "new": [
-        "d-c26b9c2d59",
-        "d-59c5433604",
         "d-f1943e0338",
-        "d-9644ceddd9",
-        "d-bfc26eea88",
+        "d-59c5433604",
         "d-2dc989b09c",
-        "d-aa92f09268",
-        "d-d21175652f",
         "d-e37773d7df",
-        "d-d19733fe46",
-        "d-9b6520194e",
-        "d-326aa3c854"
+        "d-d19733fe46"
       ],
       "stats": {
-        "count": 12,
+        "count": 5,
         "wow": {
-          "none": 12
+          "2": 2,
+          "3": 2,
+          "5": 1
         },
         "type": {
-          "case": 12
+          "case": 2,
+          "app": 2,
+          "learn": 1
         },
         "status": {
-          "none": 12
+          "tested": 1,
+          "shipped": 3,
+          "reported": 1
         }
       },
       "rank": [
@@ -116881,6 +116899,30 @@
         "d-666b949198",
         "d-326aa3c854",
         "d-08cc1909b1"
+      ],
+      "text": {
+        "zh-TW": {
+          "headline": "REA 重建 DX-Ball 音效，3,205 筆案例與原版全數吻合",
+          "summary": "12 月 5 日 REA 的 GitHub 星數升至 489,714，比前一個紀錄增加 991。當天最受矚目的是以 REA 重建 DX-Ball 左右聲道邏輯，與原版 3,205 筆案例全數一致，另有 Rust 的 REA Launcher SDK 協助為老遊戲製作現代啟動器。相較之下，Uber 價格估算器分析只有作者自述、無可重現步驟，而 GitHub 上的 7.0.0 技術報告與 Skill 指南偏向文件與使用指引。這顯示 REA 的應用正從單點示範走向可驗證的老軟體重建，以及更完整的工具與文件生態。"
+        },
+        "en": {
+          "headline": "REA rebuilds DX-Ball audio panning, matching all 3,205 original cases",
+          "summary": "On Dec 5, REA's GitHub stars rose to 489,714, up 991 from the previous record. The standout was a DX-Ball stereo-pan rebuild made with REA that matched all 3,205 original cases, alongside a Rust REA Launcher SDK for building modern launchers for old games. By contrast, the Uber price-estimator analysis is self-reported with no reproducible steps, while the REA 7.0.0 technical report and the Skill guides on GitHub are documentation and usage guidance. Together they point to REA moving from one-off demos toward verifiable legacy-software rebuilds and a fuller tooling and documentation ecosystem."
+        },
+        "zh-CN": {
+          "headline": "REA 重建 DX-Ball 音效，3,205 条案例与原版全部吻合",
+          "summary": "12 月 5 日 REA 的 GitHub 星数升至 489,714，比前一个纪录增加 991。当天最受关注的是用 REA 重建 DX-Ball 左右声道逻辑，与原版 3,205 条案例全部一致，另有 Rust 的 REA Launcher SDK 帮助为老游戏制作现代启动器。相比之下，Uber 价格估算器分析只有作者自述、没有可复现步骤，而 GitHub 上的 7.0.0 技术报告与 Skill 指南偏向文档和使用指引。这表明 REA 的应用正从单点演示走向可验证的老软件重建，以及更完整的工具与文档生态。"
+        }
+      },
+      "signals": [
+        "B",
+        "C",
+        "G"
+      ],
+      "highlights": [
+        "d-f1943e0338",
+        "d-59c5433604",
+        "d-2dc989b09c"
       ]
     },
     {
@@ -116888,40 +116930,69 @@
       "stars": 490638,
       "stars_delta": 924,
       "new": [
-        "d-3635a6aecd",
+        "d-ddcbe7afd5",
+        "d-4143e0171c",
+        "d-a2152ffeca",
+        "d-581678d596",
         "d-9ddaf30427",
         "d-4cbb97530b",
-        "d-a2152ffeca",
         "d-a07621e0c8",
         "d-0806ff6f85",
         "d-abb5920c6a",
         "d-9a1d98323f",
         "d-064cd3ba2d",
-        "d-ddcbe7afd5",
         "d-00e4524924",
-        "d-662673b03f",
         "d-4805050290",
+        "d-662673b03f",
         "d-07ce930ea2",
         "d-0932180739",
         "d-f782180b4a",
-        "d-4143e0171c",
-        "d-581678d596",
         "d-ba90c728f6",
-        "d-5e357e8a72",
         "d-f6e10b0b41"
       ],
       "stats": {
-        "count": 21,
+        "count": 19,
         "wow": {
-          "none": 21
+          "2": 15,
+          "3": 2,
+          "4": 2
         },
         "type": {
-          "case": 21
+          "case": 10,
+          "news": 2,
+          "app": 4,
+          "learn": 3
         },
         "status": {
-          "none": 21
+          "reported": 10,
+          "shipped": 8,
+          "tested": 1
         }
       },
+      "text": {
+        "zh-TW": {
+          "headline": "REA 搭配 Claude Code 與 Ghidra，數小時移植三款老遊戲到 Linux",
+          "summary": "今天星數升至 490,638，比前一個紀錄多 924。最受關注的是一則案例：作者用 Claude Code 結合 REA 與 Ghidra，在數小時內把 Crash Bandicoot、Warcraft 3 與 Alpha Centauri 做成原生 Linux 版，並稱未內嵌模擬器或 Wine/Proton，不過這是作者自述，我們只看到貼文說明。另有 Android App 逆向後自製 XR 眼鏡控制、GBA《阿拉丁》物理參數還原等具體案例，其他多為安裝教學、打包與整合（NixOS、iOS ish、KingAgent）。這顯示 REA 正從單點逆向走向老軟體移植與周邊生態，但多數結果仍缺少獨立驗證，例如 Ollama 的 Rust 重寫沒有附 repo 或效能數據，CTF 實測也只解出 1/3。"
+        },
+        "en": {
+          "headline": "REA with Claude Code and Ghidra ports three classic games to Linux in hours",
+          "summary": "GitHub stars reached 490,638, up 924 from the previous record. The top item is a case in which the author used Claude Code with REA and Ghidra to build native Linux versions of Crash Bandicoot, Warcraft 3 and Sid Meier's Alpha Centauri within hours, saying no emulator or Wine/Proton is embedded; this is self-reported and we only saw the post's description. Other concrete cases include reverse engineering an Android app to control XR glasses and recovering physics parameters from the GBA Aladdin ROM, while most remaining items are install guides, packaging and integrations (NixOS, iOS ish, KingAgent). REA seems to be moving from one-off reverse engineering toward legacy software porting and a broader ecosystem, but most results lack independent verification: the Rust rewrite of Ollama has no repo or benchmarks, and the CTF test solved only 1 of 3 challenges."
+        },
+        "zh-CN": {
+          "headline": "REA 搭配 Claude Code 与 Ghidra，数小时移植三款老游戏到 Linux",
+          "summary": "今天星数升至 490,638，比前一个记录多 924。最受关注的是一则案例：作者用 Claude Code 结合 REA 与 Ghidra，在数小时内把 Crash Bandicoot、Warcraft 3 与 Alpha Centauri 做成原生 Linux 版，并称未内嵌模拟器或 Wine/Proton，不过这是作者自述，我们只看到帖子说明。另有 Android App 逆向后自制 XR 眼镜控制、GBA《阿拉丁》物理参数还原等具体案例，其他多为安装教程、打包与集成（NixOS、iOS ish、KingAgent）。这显示 REA 正从单点逆向走向老软件移植与周边生态，但多数结果仍缺少独立验证，例如 Ollama 的 Rust 重写没有附 repo 或性能数据，CTF 实测也只解出 1/3。"
+        }
+      },
+      "signals": [
+        "C",
+        "G",
+        "B"
+      ],
+      "highlights": [
+        "d-ddcbe7afd5",
+        "d-4143e0171c",
+        "d-581678d596"
+      ],
       "rank": [
         "dx-ball-sound-pan",
         "obsidian-quick-switcher",
@@ -116929,6 +117000,7 @@
         "touhou-factory",
         "d-f0f6905464",
         "d-676ebb5248",
+        "d-f1943e0338",
         "d-d0aeb4edd2",
         "d-a7cd402a86",
         "d-e321680ea6",
@@ -117063,6 +117135,7 @@
         "d-5cf0c71930",
         "d-669fc5abac",
         "d-b8cf7cf16c",
+        "d-ddcbe7afd5",
         "d-ef2f88b375",
         "d-c3193be7ee",
         "d-6944356cf1",
@@ -117128,6 +117201,7 @@
         "d-45164a9283",
         "d-831a3c86b4",
         "d-6417fa2b6c",
+        "d-4143e0171c",
         "d-eafa2103c0",
         "d-6b34c6b113",
         "d-654f6c0258",
@@ -117249,6 +117323,7 @@
         "d-b2d9e2ee8a",
         "d-b3c93269c4",
         "d-7f67fbf8a7",
+        "d-59c5433604",
         "d-545594b076",
         "d-441e4300c6",
         "d-2a7bb3f0bd",
@@ -117271,6 +117346,7 @@
         "d-5302fb22b6",
         "d-ee78e9d70f",
         "d-0a25be356c",
+        "d-57b8a0f134",
         "d-c639837ee3",
         "d-d26c3f7351",
         "d-d48e1fe87e",
@@ -117306,10 +117382,12 @@
         "d-9c9b054962",
         "d-43ba2a9c24",
         "d-8f2bebd111",
+        "d-a2152ffeca",
         "d-291d79b449",
         "d-d4ac31aaf8",
         "d-733ba71db9",
         "d-661e831152",
+        "d-2dc989b09c",
         "d-56d030f191",
         "d-5115359eed",
         "d-e2c199a635",
@@ -117371,6 +117449,7 @@
         "d-9409d062f4",
         "d-8aa113d77d",
         "d-174bb50dcb",
+        "d-07ed918d4d",
         "d-70fc599fd3",
         "d-ec49bf6b05",
         "d-cd793e46e1",
@@ -117484,6 +117563,7 @@
         "d-b8192dac1f",
         "d-29cd402eed",
         "d-6943269a13",
+        "d-581678d596",
         "d-6195edf409",
         "d-7cd5f87cd3",
         "d-6053c3ceeb",
@@ -117620,6 +117700,7 @@
         "d-d91a43cc64",
         "d-e5dfa9e14e",
         "d-9b0798b548",
+        "d-9ddaf30427",
         "d-9bdb061b03",
         "d-eac7e36ada",
         "d-98784efad3",
@@ -117720,11 +117801,13 @@
         "d-b476482170",
         "d-77b1c71994",
         "d-3107427373",
+        "d-15185a095a",
         "d-912f5e4595",
         "d-48e797d2e8",
         "d-bbb03904da",
         "d-88cdc0d74f",
         "d-a82ddff1d7",
+        "d-4cbb97530b",
         "d-f85f50ca6f",
         "d-4958308adc",
         "d-94f24dd97b",
@@ -117785,6 +117868,7 @@
         "d-401348f3a4",
         "d-29f3025565",
         "d-e8ddfd6636",
+        "d-a07621e0c8",
         "d-f544f2b3ba",
         "d-f946e2d686",
         "d-628e2cb7b8",
@@ -117794,6 +117878,7 @@
         "d-a8ca00f73c",
         "d-20a3f03ca3",
         "d-2a88659ee2",
+        "d-0806ff6f85",
         "d-c85f2be9ba",
         "d-e8bb9b5c5c",
         "d-9744c0ebe9",
@@ -117823,6 +117908,7 @@
         "d-94a05a4cd7",
         "d-88e3eb4684",
         "d-135476cbb2",
+        "d-6265d86aa0",
         "d-82540816ed",
         "d-6f075571bb",
         "d-2e58e86369",
@@ -117836,6 +117922,7 @@
         "d-e3123ea2a3",
         "d-b89a174b85",
         "d-fe05032adb",
+        "d-abb5920c6a",
         "d-5c927a56e3",
         "d-f2f4d519db",
         "d-87c96d5da6",
@@ -117873,6 +117960,7 @@
         "d-474313631a",
         "d-d3c3a5e30d",
         "d-58c16f12d8",
+        "d-9a1d98323f",
         "d-49c9b7ee07",
         "d-dc51d952d0",
         "d-59e75bc93a",
@@ -117920,6 +118008,7 @@
         "d-db76f53aba",
         "d-69c54848b7",
         "d-0775009db4",
+        "d-064cd3ba2d",
         "d-c5179addac",
         "d-369473fbbd",
         "d-1f9d5f0199",
@@ -117939,6 +118028,7 @@
         "d-54e393b9fe",
         "d-3060fb6422",
         "d-550ac824c1",
+        "d-15016f7285",
         "d-8a275245a4",
         "d-05156d09b5",
         "d-bb57785727",
@@ -117982,6 +118072,7 @@
         "d-fa40d24345",
         "d-5df65cb299",
         "d-20641caf85",
+        "d-00e4524924",
         "d-baf3b188ea",
         "d-398792e684",
         "d-ea3501e774",
@@ -118028,6 +118119,7 @@
         "d-d7e149d4b2",
         "d-793448136a",
         "d-1c34171707",
+        "d-4805050290",
         "d-7164f3b31a",
         "d-f1fff75cd8",
         "d-16f345e376",
@@ -118066,6 +118158,16 @@
         "d-40c0474406",
         "d-49c3fe3859",
         "heartland-side-effects",
+        "d-662673b03f",
+        "d-07ce930ea2",
+        "d-0932180739",
+        "d-f782180b4a",
+        "d-e37773d7df",
+        "d-d19733fe46",
+        "d-24f61d8574",
+        "d-f55112df59",
+        "d-5bc5880767",
+        "d-666b949198",
         "d-bf97a4c16e",
         "d-9f8da597ce",
         "d-42aaa83408",
@@ -118405,6 +118507,7 @@
         "d-c750f6ac0f",
         "d-f1e3353cf3",
         "d-0449afba5d",
+        "d-ba90c728f6",
         "d-5fd7481b29",
         "d-0ba406f633",
         "d-260787126e",
@@ -118454,6 +118557,7 @@
         "d-a5261129ea",
         "d-43170c8eca",
         "d-269ae047fe",
+        "d-f6e10b0b41",
         "d-af68c1f421",
         "d-b441119fce",
         "d-f5aa9129b9",
@@ -118552,6 +118656,7 @@
         "d-e62c08c883",
         "d-5b053df591",
         "d-a20c63ec85",
+        "d-3635a6aecd",
         "d-f5b7d364ce",
         "d-4c328de944",
         "d-aa1d4757f6",
@@ -118724,6 +118829,7 @@
         "d-f1f2673ff3",
         "d-abd3cdda58",
         "d-46454c1b46",
+        "d-9644ceddd9",
         "d-a10ba4ea9f",
         "d-dd16b10259",
         "d-96b39eade3",
@@ -118803,6 +118909,7 @@
         "d-b4b9c4170b",
         "d-f2965ebbaf",
         "d-0697816d39",
+        "d-bfc26eea88",
         "d-702a4f3e91",
         "d-39b94db750",
         "d-a4a6b67b31",
@@ -118990,6 +119097,7 @@
         "d-d12a2a782b",
         "d-afa59998e8",
         "d-9c91146c62",
+        "d-b50901a3f8",
         "d-bc5f0b3f38",
         "d-799eac8689",
         "d-e5c9f923ad",
@@ -119119,6 +119227,7 @@
         "d-059fa8d3c0",
         "d-d3a9e10411",
         "d-5ec54ee2a1",
+        "d-aa92f09268",
         "d-85bc3d1cfa",
         "d-ed6101aaff",
         "d-17e636cd46",
@@ -119150,6 +119259,7 @@
         "d-2f4886fa58",
         "d-69d3362977",
         "d-f570638a60",
+        "d-d21175652f",
         "d-b55652f359",
         "d-f4e334e417",
         "d-135a04d34c",
@@ -119254,6 +119364,7 @@
         "d-8029ecf797",
         "d-fae9d57e5b",
         "d-aefcaff5ff",
+        "d-d0b5ed9def",
         "d-065dc0e921",
         "d-25bccacdb7",
         "d-5d323bab43",
@@ -119457,6 +119568,7 @@
         "d-0c5dfa5ad9",
         "d-85cb8a7758",
         "d-3706dc2044",
+        "d-9b6520194e",
         "d-c0ae444a96",
         "d-d927dcdbe5",
         "d-7ee049ab94",
@@ -119484,6 +119596,7 @@
         "d-75778cd63e",
         "d-624469c932",
         "d-3f672e99f9",
+        "d-326aa3c854",
         "d-a0fb206aff",
         "d-8a9f3baddf",
         "d-003545dc3c",
@@ -119644,6 +119757,7 @@
         "d-1b8f85ff9a",
         "d-10f53d8787",
         "d-5e39b4b560",
+        "d-5e357e8a72",
         "d-3aeeb5f3c7",
         "d-5ba5858696",
         "d-ebcf1c876f",
@@ -119873,50 +119987,7 @@
         "d-a6e2b9dbd3",
         "d-8a15203586",
         "d-3db45b5ca0",
-        "d-9c31b3d5b4",
-        "d-3635a6aecd",
-        "d-59c5433604",
-        "d-9ddaf30427",
-        "d-f1943e0338",
-        "d-57b8a0f134",
-        "d-9644ceddd9",
-        "d-15185a095a",
-        "d-4cbb97530b",
-        "d-bfc26eea88",
-        "d-a2152ffeca",
-        "d-2dc989b09c",
-        "d-a07621e0c8",
-        "d-0806ff6f85",
-        "d-6265d86aa0",
-        "d-abb5920c6a",
-        "d-b50901a3f8",
-        "d-9a1d98323f",
-        "d-064cd3ba2d",
-        "d-aa92f09268",
-        "d-07ed918d4d",
-        "d-ddcbe7afd5",
-        "d-15016f7285",
-        "d-d21175652f",
-        "d-00e4524924",
-        "d-d0b5ed9def",
-        "d-662673b03f",
-        "d-4805050290",
-        "d-07ce930ea2",
-        "d-0932180739",
-        "d-f782180b4a",
-        "d-4143e0171c",
-        "d-e37773d7df",
-        "d-d19733fe46",
-        "d-9b6520194e",
-        "d-24f61d8574",
-        "d-f55112df59",
-        "d-5bc5880767",
-        "d-666b949198",
-        "d-326aa3c854",
-        "d-581678d596",
-        "d-ba90c728f6",
-        "d-5e357e8a72",
-        "d-f6e10b0b41"
+        "d-9c31b3d5b4"
       ]
     }
   ],
@@ -119930,42 +120001,42 @@
     "G": "Ecosystem expansion (new architectures, formats, integrations, ports)"
   },
   "trend": {
-    "updated": "2026-12-03",
-    "from": "2026-11-27",
-    "to": "2026-12-03",
+    "updated": "2026-12-06",
+    "from": "2026-11-30",
+    "to": "2026-12-06",
     "text": {
       "zh-TW": {
-        "headline": "REA 從展示走向驗證，可驗證的復刻與移植成為少數亮點",
-        "summary": "本週前段以生態擴張為主：Wear OS、Android、OpenCode、Gemini CLI 等整合與安裝工具大量出現，但多半只有打包與文件，缺乏實測。中段開始出現可驗證的成果，例如《王國：經典版》以插樁記錄交叉驗證後復刻、Saturn《Bug Too!》原生移植，以及華為 Watch 2 韌體逆向。12/2 的 nvdriver 清點與成本對照（REA 3.36 美元得 75/75，無外掛 2.21 美元得 67/75，且不用 REA 的 Claude 也有成功案例）顯示 REA 的優勢有限。12/3 的 V100 驅動限制破解、IDM 複製品與三國群英傳2 的 iOS 移植，則以位元組比對與測試作為證據。整體上，『程式碼不再是護城河』與『驗證是瓶頸』同時成立，遊戲保存仍最常見，並開始延伸到驅動與硬體。",
-        "watch": "留意附有位元組比對、測試通過數或成本對照的案例，這類才是可行動的參考。可以嘗試把遊戲移植經驗延伸到驅動、韌體與穿戴裝置，並以可重現的驗證流程作為差異化。至於單純的整合、安裝工具與自述貼文，建議降低關注。"
+        "headline": "老軟體移植升溫，但驗證仍是最大缺口",
+        "summary": "本週 REA 星數從 483,602 升到 490,638，但單日增幅由 1,438 逐步降到 924。內容先從 Saturn《Bug Too!》移植、華為手錶與 nvdriver 這類硬體與驅動案例，轉向 DX-Ball 音效重建（3,205 筆案例全數吻合）和數小時移植三款老遊戲到 Linux。中段 12/1 與 12/4 則被桌面前端、MCP 橋接、技能包等整合佔滿，顯示 REA 正變成可嵌入的元件。驗證（B）整週有 6 天出現，成本對照也指出 REA 的優勢有限（3.36 美元得 75/75，無外掛 2.21 美元得 67/75）。真正有可重現證據的案例仍是少數，多數貼文只是作者自述。",
+        "watch": "留意 12/6 那則 Crash Bandicoot、Warcraft 3、Alpha Centauri 的 Linux 移植是否補上 repo、差異測試或行為比對，這會決定老軟體移植是真趨勢還是話題。想找機會的人可參考 DX-Ball 那種「大量案例與原版逐一比對」的做法，把驗證與評分工具做成移植流程的標配。另外可觀察 Rust 的 REA Launcher SDK 這類老遊戲現代化周邊，是否出現更多採用者。"
       },
       "en": {
-        "headline": "REA is shifting from demos to verification; verified clones and ports are the rare bright spots",
-        "summary": "Early in the week was dominated by ecosystem expansion: Wear OS, Android, OpenCode and Gemini CLI integrations and installers, mostly just packaging and docs with little testing. Mid-week brought verifiable results, such as the Kingdom Classic clone cross-checked against instrumentation logs, the native Saturn Bug Too! port, and the Huawei Watch 2 firmware reversal. The Dec 2 nvdriver inventory and cost comparison (REA at $3.36 for 75/75 versus $2.21 and 67/75 with no plugin, plus a case where Claude succeeded without REA) showed REA's edge is limited. On Dec 3 the V100 driver restriction break, the IDM clone and the Sangokushi Gunyuuden 2 iOS port backed their claims with byte comparisons and tests. Overall, 'client code is no moat' and 'verification is the bottleneck' hold together; game preservation remains the most common theme and is starting to reach drivers and hardware.",
-        "watch": "Focus on cases that ship byte-level comparisons, passing test counts or cost comparisons, since those are actionable references. Consider carrying game-porting experience into drivers, firmware and wearables, using a reproducible verification pipeline as the differentiator. Integrations, installers and self-reported posts deserve less attention."
+        "headline": "Legacy ports are heating up, but verification remains the biggest gap",
+        "summary": "This week REA stars rose from 483,602 to 490,638, though the daily gain slowed from 1,438 to 924. Content moved from hardware and driver cases (Saturn Bug Too! port, Huawei watch, nvdriver) toward verifiable game rebuilds like DX-Ball audio (all 3,205 cases matching the original) and claims of porting three old games to Linux in hours. The middle of the week, 12/1 and 12/4, was dominated by integrations such as desktop frontends, MCP bridges and skill packs, so REA is becoming an embeddable component. Verification (B) appeared on 6 of 7 days, and cost comparisons showed REA's edge is limited ($3.36 for 75/75 versus $2.21 for 67/75 without plugins). Cases with reproducible evidence are still a minority; most posts are author self-reports.",
+        "watch": "Watch whether the 12/6 Linux ports of Crash Bandicoot, Warcraft 3 and Alpha Centauri come with a repo, differential tests or behavior comparisons, since that decides whether legacy porting is a real trend or just buzz. For anyone looking for opportunities, the DX-Ball approach of checking thousands of cases against the original is a model for making verification and grading a standard part of the porting pipeline. Also see whether tools like the Rust REA Launcher SDK, which modernizes old games, gain more adopters."
       },
       "zh-CN": {
-        "headline": "REA 从展示走向验证，可验证的复刻与移植成为少数亮点",
-        "summary": "本周前段以生态扩张为主：Wear OS、Android、OpenCode、Gemini CLI 等集成与安装工具大量出现，但多半只有打包与文档，缺乏实测。中段开始出现可验证的成果，例如《王国：经典版》以插桩记录交叉验证后复刻、Saturn《Bug Too!》原生移植，以及华为 Watch 2 固件逆向。12/2 的 nvdriver 清点与成本对照（REA 3.36 美元得 75/75，无插件 2.21 美元得 67/75，且不用 REA 的 Claude 也有成功案例）显示 REA 的优势有限。12/3 的 V100 驱动限制破解、IDM 复制品与三国群英传2 的 iOS 移植，则以字节比对与测试作为证据。整体上，“代码不再是护城河”与“验证是瓶颈”同时成立，游戏保存仍最常见，并开始延伸到驱动与硬件。",
-        "watch": "留意附有字节比对、测试通过数或成本对照的案例，这类才是可行动的参考。可以尝试把游戏移植经验延伸到驱动、固件与可穿戴设备，并以可复现的验证流程作为差异化。至于单纯的集成、安装工具与自述帖子，建议降低关注。"
+        "headline": "老软件移植升温，但验证仍是最大缺口",
+        "summary": "本周 REA 星数从 483,602 升到 490,638，但单日增幅由 1,438 逐步降到 924。内容先从 Saturn《Bug Too!》移植、华为手表与 nvdriver 这类硬件与驱动案例，转向 DX-Ball 音效重建（3,205 个案例全部吻合）和数小时移植三款老游戏到 Linux。中段 12/1 与 12/4 则被桌面前端、MCP 桥接、技能包等集成占据，说明 REA 正变成可嵌入的组件。验证（B）整周有 6 天出现，成本对照也表明 REA 的优势有限（3.36 美元得 75/75，无插件 2.21 美元得 67/75）。真正有可复现证据的案例仍是少数，多数帖子只是作者自述。",
+        "watch": "留意 12/6 那则 Crash Bandicoot、Warcraft 3、Alpha Centauri 的 Linux 移植是否补上 repo、差异测试或行为对比，这会决定老软件移植是真趋势还是话题。想找机会的人可参考 DX-Ball 那种「大量案例与原版逐一比对」的做法，把验证与评分工具做成移植流程的标配。另外可观察 Rust 的 REA Launcher SDK 这类老游戏现代化周边，是否出现更多采用者。"
       }
     },
     "rising": [
-      "B",
-      "C"
+      "C",
+      "G"
     ],
     "fading": [
-      "G",
-      "A"
+      "D",
+      "F"
     ],
     "tally": {
       "A": 2,
-      "B": 4,
+      "B": 6,
       "C": 4,
       "D": 1,
-      "E": 1,
+      "E": 0,
       "F": 1,
-      "G": 3
+      "G": 4
     }
   }
 }

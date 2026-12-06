@@ -7,7 +7,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { join } from "node:path";
-import { askClaudeJSONAsync, claudeAvailable, clean } from "./claude.mjs";
+import { askClaudeJSONAsync, claudeAvailable, claudeProblem, clean } from "./claude.mjs";
 import { judge, jevAvailable } from "./jev.mjs";
 
 const ROOT = new URL("..", import.meta.url);
@@ -400,7 +400,7 @@ async function scorePending(items, contexts) {
     pending = keep;
   }
   const jev = { low: jevLow, irrelevant: jevIrrelevant, errors: jevErrors, toClaude: pending.length };
-  if (!claudeAvailable()) return { scored: 0, jev, error: "claude CLI unavailable; remaining items stay unscored" };
+  if (!claudeAvailable()) return { scored: 0, jev, error: `${claudeProblem() || "claude unavailable"}; remaining items stay unscored` };
   // Claude in batches of 6, four batches at a time.
   const batches = [];
   for (let i = 0; i < pending.length; i += 6) batches.push(pending.slice(i, i + 6));

@@ -10,16 +10,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-06"
-    },
-    {
-      "url": "https://github.com/likalight/plexus",
-      "title": "likalight/plexus: Multiplayer AI workspace for hackathon teams: plan, build, preview, review and merge code together wit",
-      "source": "GitHub",
       "found": "2026-12-06",
-      "relevant": false,
+      "relevant": true,
+      "title_zh": "提供用 REA 逆向 3D 網站並在本地重建的 Skill 與提示範本",
+      "summary": "目標是讓 AI coding agent 使用 REA 對 3D 網站進行逆向，再於本地重建可執行版本。作者整理成 rea-clone-website skill，但節錄內容僅有目錄與使用說明，沒有展示具體目標或成果。",
+      "target": "3D 網站（未具名）",
+      "metric": "提供 rea-clone-website skill，無具體成果展示",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
       "scored": "2026-12-06",
-      "scored_by": "jev"
+      "scored_by": "sonnet"
     },
     {
       "url": "https://juejin.cn/post/7715463588391977014",
@@ -55,7 +56,17 @@
         "views": 52
       },
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 Claude Code 搭配 REA 與 Ghidra 把三款老遊戲移植到原生 Linux",
+      "summary": "作者用 Claude Code 結合 REA 與 Ghidra，在數小時內將 Crash Bandicoot、Warcraft 3 與 Sid Meier's Alpha Centauri 移植為原生 Linux 版，並確認未內嵌模擬器或 Wine/Proton。Crash Bandicoot 部分參考了公開的反編譯專案，Warcraft 3 則來自舊版光碟檔案；作者附有影片展示，並稱修正了 Proton 下 Alt+Tab 貼圖變黑的問題。",
+      "target": "Crash Bandicoot、Warcraft 3、Sid Meier's Alpha Centauri",
+      "metric": "數小時內完成三款遊戲的原生 Linux 移植，附影片展示",
+      "category": "Native / 遊戲",
+      "status": "reported",
+      "wow": 4,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/doimty/minis-ish",
@@ -66,7 +77,17 @@
       "kind": "專案",
       "score": 1,
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "把 REA 適配到 iOS 的 ish 環境，用 radare2 與 Frida 提供逆向 MCP 服務",
+      "summary": "目標是讓 REA 能在 Minis Root 的 ish（Alpine aarch64）環境中運作。做法是建置時拉取上游 tag 並打補丁，以 radare2 取代 Ghidra/Hopper/IDA，動態分析接 Frida 16.1.4，並自動隱藏必然失敗的工具。成果以 GitHub Actions 建置並發布 Release。",
+      "target": "Minis Root 的 ish（Alpine aarch64）環境",
+      "metric": "發布 rea-v7.0.0-ish.1 Release，以 radare2 + Frida 16.1.4 取代 Ghidra",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/MOT1209/KINGAGENTCODE",
@@ -77,7 +98,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "在 Windows AI 程式開發桌面應用中內建 REA 逆向工作區",
+      "summary": "KingAgent 是 Electron 桌面應用，讓 AI agent 規劃、實作並跑測試，同時內建 REA，提供 270 多個分析工具與工具主控台。內容著重整合與產品功能，沒有展示用 REA 逆向特定目標的成果。",
+      "target": "KingAgent 桌面應用（整合 REA）",
+      "metric": "內建 REA 提供 270+ 分析工具，93 個測試通過",
+      "category": "Electron",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/suncat54/dsh-peel",
@@ -88,7 +119,17 @@
       "kind": "專案",
       "score": 2,
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "在授權安全評估工作台中加入 REA 與 Scrapling 逆向／抓取橋接",
+      "summary": "dsh-peel 是以作用域閘門與哈希鏈審計為核心的白帽安全評估工具箱，其中 REA 橋透過 MCP 協議提供 open、xrefs、triage 等逆向能力。REA 只是眾多模組之一，內容沒有展示用 REA 分析具體目標。",
+      "target": "授權範圍內的 Web 與基礎設施安全評估",
+      "metric": "188 個測試通過，含 REA（MCP）逆向橋模組",
+      "category": "Web / 資安",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/Altirix/nix-packages",
@@ -99,7 +140,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "為 NixOS 家用實驗室打包 REA（含 Ghidra 12.2）與多個 MCP 伺服器",
+      "summary": "此 repo 把 KiCad、REA 及其依賴的 Ghidra 12.2（含 ARCompact）等套件做成 Nix 套件，透過 CI 建置並推送到快取。REA 有每週上游版本檢查與自動更新 PR，屬於套件維護與整合，沒有逆向分析成果。",
+      "target": "Nix 套件（REA、Ghidra、KiCad 與 MCP 伺服器）",
+      "metric": "REA 與 Ghidra 12.2 打包進 Nix flake，並有每週上游更新 CI",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://bsky.app/profile/openpicking.bsky.social/post/3n3xj3ap3jq2e",
@@ -131,7 +182,17 @@
         "views": 8624
       },
       "lang": "ar",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "阿拉伯語貼文稱用 REA 對網站做逆向，但頁面已不存在",
+      "summary": "貼文標題提到作者為了學習嘗試用 REA（Reverse Engineer Anything）讓 AI Agent 從內部檢查網站。但抓取到的頁面內容為 X 的「頁面不存在」，看不到任何實際目標、做法或結果。",
+      "target": "未知網站（內容無法取得）",
+      "metric": "頁面已不存在，無可驗證成果",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/multimax_ai/status/2129109511579549979",
@@ -146,7 +207,17 @@
         "views": 101
       },
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA、Ghidra 與本地 LLM 逆向 Ollama 並以 Rust 重寫",
+      "summary": "作者以 REA 搭配 Ghidra 和本地 LLM 逆向已編譯的 Ollama，僅依逆向出的 API 以 Rust 重寫，再與 Ollama 原始碼比對以補完未測試的 API。作者自述結果是更快的 Rust 版 Ollama，但貼文未附 repo、測試或效能數據。",
+      "target": "Ollama（已編譯版本）",
+      "metric": "自述以 Rust 重寫且比原版更快（無數據佐證）",
+      "category": "Native",
+      "status": "reported",
+      "wow": 3,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/Rcat999/status/2129092011353665848",
@@ -161,7 +232,17 @@
         "views": 138
       },
       "lang": "ja",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA 與本地 LLM 解析 Android 應用以脫離官方 App 控制 XR 眼鏡",
+      "summary": "作者在 note 文章中以 REA 搭配本地 LLM 分析 Android 應用，目標是脫離官方 App 控制 XR 眼鏡。X 貼文只有標題與連結，文章內容未提供，看不到具體發現或證據。",
+      "target": "XR 眼鏡官方 Android App",
+      "metric": "文章標題宣稱可脫離官方 App 控制 XR 眼鏡（內容未見）",
+      "category": "Android",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/alroy_zhang/status/2129082404795277657",
@@ -176,7 +257,17 @@
         "views": 6
       },
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA 對 ScreenBench 做 JavaScript 靜態分析，24 秒完成",
+      "summary": "作者安裝 REA CLI 後（36 秒），對 ScreenBench 的 mcp.js、server.js、project.js 執行 analyze-javascript-application，不需 Ghidra 或 IDA。結果解析 13,247 個 AST 節點、0 個解析失敗，並追蹤出一個功能從按鍵到資料庫的路徑。",
+      "target": "ScreenBench（JavaScript 應用）",
+      "metric": "24 秒、13,247 個 AST 節點、0 解析失敗",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/alroy_zhang/status/2129081732276408514",
@@ -191,7 +282,17 @@
         "views": 16
       },
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA 在 24 秒內追蹤一個陌生應用功能，從按鍵到資料庫",
+      "summary": "作者把 REA 對準一個從未讀過的應用，24 秒內追蹤出單一功能從按鍵到資料庫的路徑。同時指出 setup 只安裝 CLI 不含引擎，分析二進位檔需自備引擎，JS 則不需要。",
+      "target": "ScreenBench（JavaScript 應用）",
+      "metric": "24 秒追蹤單一功能從按鍵到資料庫",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/fourj_x/status/2129076495146795289",
@@ -206,16 +307,17 @@
         "views": 38
       },
       "lang": "en",
-      "found": "2026-12-06"
-    },
-    {
-      "url": "https://x.com/AkitaOnRails/status/2129268458474885186",
-      "title": "Acho da hora que quando montei meu home PC eu achava \"over\" (que não iria usar tudo dele), mas com LLMs hoje em dia, usa",
-      "source": "X",
       "found": "2026-12-06",
-      "relevant": false,
+      "relevant": true,
+      "title_zh": "實測 REA 搭配 Groq 做 CTF 式挑戰，第 7 次僅解出 1/3",
+      "summary": "作者嘗試用 REA 與 Groq 完成逆向挑戰，前 6 次失敗，第 7 次耗時 771 秒、15 輪、11 次工具呼叫、56,142 tokens，破解解鎖碼 R3Aq76，另外兩項未解。作者並指出在其機器上只有 open_binary 與 objdump 可用，字串與函式列表需先有 Ghidra 或 Hopper。",
+      "target": "逆向挑戰（三項目標，REA + Groq）",
+      "metric": "第 7 次 771 秒解出 1/3，解鎖碼 R3Aq76",
+      "category": "CTF",
+      "status": "reported",
+      "wow": 2,
       "scored": "2026-12-06",
-      "scored_by": "jev"
+      "scored_by": "sonnet"
     },
     {
       "url": "https://note.com/rcat999/n/nf58e67514c06",
@@ -225,7 +327,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "ja",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA 搭配本地 LLM 逆向 Android 公式 App，自製 XR 眼鏡控制 App",
+      "summary": "目標是擺脫 XR 眼鏡官方 App 的限制，讓低頭時自動關閉鏡片遮光罩的功能能在 App 之外使用。作者用 REA CLI 分析 APK 的 USB 控制部分，再接上實機以 adb 觀察，並做出實驗 App，可用按鈕與陀螺儀閾值自動控制遮光罩。最後還找出 OLED 熄屏、亮度、音量等指令，實測達成低頭時完全透光、看得到鍵盤。",
+      "target": "XR 眼鏡官方 Android App（USB 控制協定）",
+      "metric": "自製實驗 App 在實機上完成低頭自動控制遮光罩，並額外找出關閉 OLED 顯示的指令",
+      "category": "Android",
+      "status": "shipped",
+      "wow": 4,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://www.d9bl.com/article/i-let-ai-reverse-engineer-a-gba-rom-it-found-the-gravity-not-the-jump-4ilo",
@@ -235,7 +347,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA 逆向 GBA 版 Aladdin ROM，找出重力與移動速度並做出瀏覽器小遊戲",
+      "summary": "目標是從 3,987,712 位元組的 GBA ROM 還原主角的物理參數。作者透過 REA 驅動 Ghidra，找到輸入處理、每幀重力函式（0x08010024）、雙重力值（0x38 與 0x80）與水平速度上限（0x180、0x200），並依此做出瀏覽器小遊戲。但跳躍本身的參數沒有找到，文中也標註哪些是推測。",
+      "target": "GBA 遊戲 Aladdin（Capcom，歐版）ROM",
+      "metric": "在 1,732 個函式中定位重力函式與速度上限，但沒找到跳躍參數",
+      "category": "Native / 遊戲",
+      "status": "shipped",
+      "wow": 3,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1xbwtzl/so_i_tested_the_rea_repo_its_very_mid/",
@@ -266,7 +388,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "ja",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 OpenCode 加 REA 分析自製 .NET 遊戲 DLL 並產生修補版",
+      "summary": "影片示範安裝 REA、接上 OpenCode，讓 AI 代理分析作者自己的 .NET 遊戲 RGRunner.dll。代理產生修補後的 DLL，並在授權實驗環境測試修改後的行為。內容偏操作展示與教學。",
+      "target": "自製 .NET 遊戲 RGRunner.dll",
+      "metric": "產生修補版 DLL，測試達成無限代幣",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://note.com/jimu_ai_lab/n/n095dd1167209",
@@ -276,7 +408,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "ja",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "整理三則 REA 海外實測：Sony App 復刻、7,092 筆輸入比對、T3 Code 121 項 API 比對",
+      "summary": "這是一篇評論整理文，介紹三個他人的實驗：用 REA 與 Codex 在約 30 分鐘做出 Sony 耳機控制 App「XM4 Wind」、GitTested 以 7,092 筆輸入比對 5 個重建函式全部一致、DevToolLab 對 T3 Code 的 121 項公開 API 全數吻合。文章同時指出 REA 在小型程式上未必比標準工具有利。",
+      "target": "Sony Sound Connect、小型程式（md2html 等）、T3 Code 桌面 App",
+      "metric": "7,092 筆輸入下 5/5 個重建函式與原版一致；121/121 項 API 吻合",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://jishuzhan.net/article/2111404105185124354",
@@ -339,7 +481,35 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "REA MCP 安裝教學：用 rea-agents 設定 Claude Code、Cursor 與 Codex",
+      "summary": "這是 REA 6.7.0 的安裝設定指南，說明 Node.js 版本需求、執行 npx rea-agents setup、指定不同 agent、查看 rea providers 與 capabilities，以及第一次分析與疑難排解。內容是工具使用教學，沒有針對具體逆向目標的成果。",
+      "target": "REA（rea-agents）安裝與設定",
+      "metric": "一行指令 npx rea-agents@latest setup 完成多個 agent 的 MCP 與技能設定",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/likalight/plexus",
+      "title": "likalight/plexus: Multiplayer AI workspace for hackathon teams: plan, build, preview, review and merge code together wit",
+      "source": "GitHub",
+      "found": "2026-12-06",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AkitaOnRails/status/2129268458474885186",
+      "title": "Acho da hora que quando montei meu home PC eu achava \"over\" (que não iria usar tudo dele), mas com LLMs hoje em dia, usa",
+      "source": "X",
+      "found": "2026-12-06",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/Wanfeng1028/muse",
@@ -375,7 +545,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "用 REA 與 Codex 逆向 Chrome 恐龍遊戲加速規則並做出可調速網頁版",
+      "summary": "這是一篇轉載的逐步教學：用 REA 接上 Codex 與除錯模式的 Chrome，分析恐龍遊戲障礙物為何越來越快，再讓 Codex 做出帶速度滑塊的新網頁遊戲。文中步驟在 Mac 上以 REA 6.4.0 實測瀏覽器頁面發現與程式讀取，並包含核對結果的流程。",
+      "target": "Chrome 恐龍小遊戲（t-rex-runner）",
+      "metric": "還原加速規則並做出可拖動滑塊調速的網頁遊戲",
+      "category": "教學",
+      "status": "tested",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://aipmandy.github.io/rea-guide-cn/",
@@ -385,7 +565,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "發布 38 章 REA 中文教學與 64 條指令的獨立指南",
+      "summary": "針對 REA 製作繁簡中文使用者可用的免費教學網站，涵蓋安裝、Codex／Claude／Cursor 接入、證據鏈、各類目標的分析方法與 12 組案例。內容以自有 Mini App 範例示範折扣規則的分析與測試，屬教學與整理，並非對實際產品的逆向成果。",
+      "target": "REA 工具教學（含自有 JavaScript 範例）",
+      "metric": "38 章教程、64 條可複製指令、12 組案例",
+      "category": "教學",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://youtu.be/eiP3tz_7oJM",
@@ -396,7 +586,17 @@
       "kind": "影片",
       "score": 3564,
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "影片示範用 REA 搭配 Claude Code 拆解 Windows 應用並重建核心",
+      "summary": "作者將已安裝的 Windows 應用交給 REA 與 Claude Code，由 REA 分析出結構後再由 Claude Code 重建核心功能。節錄只有影片簡介，沒有具體目標名稱、程式碼或驗證結果。",
+      "target": "某 Windows 桌面應用（未具名）",
+      "metric": "影片 3.6K 次觀看（未提供具體成果數據）",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://youtu.be/D_fv8w6jjB4",
@@ -407,7 +607,17 @@
       "kind": "影片",
       "score": 459,
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "影片實測 REA 搭配 Claude Code 分析 .NET DLL 與 Windows 應用",
+      "summary": "作者把一個 .NET DLL 與一個 Windows 應用在無原始碼下交給 Claude Code 與 REA，並檢視哪些結果站得住腳。節錄僅有簡介，未列出具體目標、發現或測試結果。",
+      "target": ".NET DLL 與 Windows 應用（未具名）",
+      "metric": "影片 459 次觀看（未提供具體發現）",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://raw.githubusercontent.com/morluto/rea/bee73fcb67cd/docs/installation.md",
@@ -434,7 +644,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "fr",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "發布 REA 7.0.0 技術參考報告（英法雙語 PDF）",
+      "summary": "針對 rea-agents 7.0.0（commit 7c53f21）整理架構、安裝設定、使用方式、安全分析、限制與詞彙表等，並附 Graphviz 圖與 PDF 建置腳本。屬文件型整理，沒有對特定目標的逆向成果。",
+      "target": "rea-agents 7.0.0 套件文件",
+      "metric": "分析 commit 7c53f21，提供英文與法文 PDF 報告",
+      "category": "教學",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/teteu47cm/reverse-engineer-anything",
@@ -445,7 +665,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "fr",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "發布 REA 的 Skill 與多領域逆向指南",
+      "summary": "提供可放入 Claude Code、Cursor、Codex 等代理的 SKILL.md，以及原生程式、Android、JavaScript／Electron、執行期觀察、證據流程與連線修復等參考文件。內容是使用指引與 CLI 備援指令，沒有針對特定目標的分析成果。",
+      "target": "REA 代理 Skill 與參考文件",
+      "metric": "SKILL.md 第 42 版，記載約 207 個工具",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/codewithsuraj33-sketch/suraj-ai-skills",
@@ -473,7 +703,17 @@
       "kind": "貼文",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "貼文簡介 REA 可把 Ghidra 與 IDA 接到本機 MCP 代理",
+      "summary": "Bluesky 貼文用一句話介紹 REA 的安裝指令，說明它能橋接 Ghidra 與 IDA 處理 PE、ELF 與 Electron ASAR。沒有實際使用或具體成果，屬於轉述介紹。",
+      "target": "REA 工具介紹（無具體目標）",
+      "metric": "無實測成果，僅列出安裝指令",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://bsky.app/profile/signalmatrixai.bsky.social/post/3n3u6otjyan24",
@@ -522,7 +762,17 @@
         "views": 78
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "用 REA 分析 Uber 價格估算器，26 秒記錄 300 筆請求並找出 GraphQL 查詢",
+      "summary": "作者以 REA 對準 Uber 的價格估算器，目標是找出乘車清單背後的 API。據稱 26 秒內記錄 300 筆請求，並定位出產生乘車清單的單一 GraphQL 查詢。內容只有作者自述，沒有附程式碼或可重現步驟。",
+      "target": "Uber 價格估算器",
+      "metric": "26 秒記錄 300 筆請求，找出一個 GraphQL 查詢",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 3,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/CesarR70/status/2128763688685564291",
@@ -537,7 +787,17 @@
         "views": 38
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "用 Reverse-Engineer-Anything 技能嘗試將 Godot 遊戲移植到 macOS（模型沒用技能）",
+      "summary": "作者在測試模型時，讓它用 Reverse-Engineer-Anything 技能把一款免費 Godot 遊戲移植到 macOS。模型沒有讀技能內容，也沒用 Ghidra、Hopper 等 MCP，改花大量思考 token 手動處理。內容重點是模型評論，沒有逆向成果。",
+      "target": "Godot 遊戲（macOS 移植）",
+      "metric": "無具體成果，模型未使用技能",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/ArchiveExplorer/status/2128970283390292413",
@@ -552,7 +812,17 @@
         "views": 742
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "以 REA 重建 DX-Ball 音效聲道，3,205 筆原版案例全數吻合，並整理遊戲重建工具鏈",
+      "summary": "貼文介紹以 REA 搭配 10 項免費工具拆解並重建遊戲的流程。其中引用的成果是用 REA 重建 DX-Ball 的聲音左右聲道（pan）邏輯，與原版 3,205 筆案例全數一致。其餘主要是工具清單與推廣，成果細節來自連結的 repo。",
+      "target": "DX-Ball（音效 pan 邏輯）",
+      "metric": "3,205/3,205 筆原版案例吻合",
+      "category": "Native / 遊戲",
+      "status": "tested",
+      "wow": 5,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/0xChonsy/status/2128984159989195050",
@@ -609,7 +879,17 @@
         "views": 168
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "報導 leanrea 以 8KB 技能取代 REA MCP，速度快 38%、成本低 35%",
+      "summary": "貼文介紹 leanrea 以單一 SKILL.md 搭配原生 CLI 取代 REA 的 207 個 MCP 工具，避免約 40 萬 token 的 schema 開銷。作者引用基準測試：36 次執行中耗時 388 秒對 627 秒、花費 $2.17 對 $3.36、準確度 74/75。內容是對他人專案與基準的轉述與評論，不是 REA 本身的逆向成果。",
+      "target": "leanrea 與 REA MCP 的比較",
+      "metric": "快 38%（388 秒 vs 627 秒）、省 35% 成本、準確度 74/75",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/takocchi55/status/2128963725994717430",
@@ -683,7 +963,17 @@
         "views": 1645
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "REA Launcher SDK：用 AI 輔助逆向為老遊戲製作現代啟動器的 Rust 框架",
+      "summary": "akitaonrails 開發可重用的 Rust SDK，協助為老 PC 遊戲製作 Windows 與 Linux 啟動器，涵蓋版本辨識、補丁、手把支援、存檔管理與發佈流程。已有多款遊戲專案採用，並搭配 REA 等逆向工具與 AI coding agent。此貼文為第三方介紹，並說明這是開發工具而非通用啟動器。",
+      "target": "老 PC 遊戲（Colin McRae Rally、Screamer、OutRun 2006 等）",
+      "metric": "已有 5 款遊戲專案使用該 SDK",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 3,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/DAssetBuzz/status/2127470698998436158",
@@ -698,7 +988,17 @@
         "views": 82
       },
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "轉述 leanrea 技能對比 REA MCP 的基準數字",
+      "summary": "貼文轉述 leanrea 以 8KB 純文字技能取代 REA 的 207 個工具，並引用作者數據：快 38%、便宜 35%、少 60% token、準確度 74/75 對 REA 的 75/75。內容為對他人專案的轉述與評論，沒有對具體目標的逆向成果。",
+      "target": "leanrea 與 REA MCP 的比較",
+      "metric": "快 38%、省 35% 成本、少 60% token，準確度 74/75 對 75/75",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/rammcodes/status/2127471541638369540",
@@ -771,7 +1071,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "整理 REA 6.9.0 原始碼與 24 個公開演示的實用指南",
+      "summary": "作者閱讀 REA 6.9.0 原始碼並複盤 24 個公開影片演示，撰寫涵蓋運作原理、實戰手冊、提示詞與法律邊界的研究報告。內容為評論與教學性質，並非對具體目標的逆向成果；多數章節需付費訂閱才能閱讀。",
+      "target": "REA 工具本身與 24 個公開演示",
+      "metric": "複盤 24 個公開演示，共 369 節、約 39,715 字",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/RoundtableSpace/status/2126953056864759977",
@@ -834,7 +1144,17 @@
       "kind": "影片",
       "score": 1058,
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "title_zh": "九分鐘影片示範如何用 REA 逆向工程",
+      "summary": "影片標題宣稱以 9 分鐘示範使用 REA 逆向任何東西。但提供的內容節錄為空，無法確認實際目標、做法或成果。",
+      "target": "未提供",
+      "metric": "內容未提供，僅有影片標題",
+      "category": "教學",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://youtu.be/wn1lENSJq9Y",
@@ -899,7 +1219,17 @@
         "views": 121
       },
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "嘗試用 REA 搭配 Grok 反編譯 Delphi 2007 專案，未成功後改試 DeepSeek",
+      "summary": "作者想用 REA 反編譯一個 Delphi 2007 專案，先用 Grok 但效果不佳，打算改用 DeepSeek 再試。貼文只提到嘗試與計畫，沒有任何成果或證據。",
+      "target": "Delphi 2007 專案",
+      "metric": "使用 Grok 未成功，尚未取得成果",
+      "category": "Native",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/nircikt/dsh-plugin-rea-kit",
@@ -910,7 +1240,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "為 DeepSeek Harness 打造 REA 外掛，掛載 REA MCP 並附離線索引與診斷",
+      "summary": "此外掛把上游 REA MCP 伺服器掛載為 DeepSeek Harness 的原生 rea_* 工具，另提供 97 個逆向 repo 的離線中文索引，以及說明缺失原因的 doctor 診斷。外掛本身不含分析能力，分析仍由上游 REA 負責。",
+      "target": "DeepSeek Harness 與 REA MCP 整合",
+      "metric": "8 個 rea_kit_* 工具、97 個 repo 的離線索引",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/li77724121/traceblade",
@@ -921,7 +1261,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "zh",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "整合 REA 與 Craft Anything 的逆向工作台，統一證據帳本並產出中文報告",
+      "summary": "溯刃 TraceBlade 把 REA 的深度靜態分析與 Craft Anything 的淨室重建串成流水線，將證據寫入帶 sha256 的統一帳本，並產出中文報告與本地面板。內容主要是工具與流程設計，節錄中沒有對具體目標的分析成果。",
+      "target": "REA 與 Craft Anything 的整合工作流",
+      "metric": "統一證據帳本，每條證據附 sha256；整合 274 個 REA 工具",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/Kauxik1910/teardown-copilot-mcp",
@@ -932,7 +1282,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "用 REA 比對 App 兩個版本，自動產生有證據依據的競品拆解簡報",
+      "summary": "此 CLI 與 MCP 伺服器呼叫 REA 分析兩個版本的 JavaScript 應用，做結構差異比對，再由 LLM 依證據產出簡報與 HTML 報告。專案附測試與範例資料，但節錄中沒有對真實產品的分析成果。",
+      "target": "App 版本間的競品發版拆解",
+      "metric": "提供 4 個 teardown_* MCP 工具與 pytest 測試",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/cnrrt/rea-strong",
@@ -943,7 +1303,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "用 REA 研究 Strong 健身 App，由 AI 代理撰寫 iPhone 重訓紀錄 App",
+      "summary": "目標是讓 AI 代理用 REA 觀察 Strong 健身 App 的行為，再自行寫出功能相同的開源 iPhone 重訓紀錄 App。目前為 pre-alpha，repo 只有建置流程（CI、IPA 打包、安裝腳本）與佔位畫面，研究筆記放在 docs/research/strong。",
+      "target": "Strong 健身 App（iOS）",
+      "metric": "pre-alpha：僅有建置流程與佔位畫面，尚無功能性復刻",
+      "category": "Native",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://bsky.app/profile/oludai.bsky.social/post/3n3qpcz2ito2n",
@@ -996,7 +1366,17 @@
         "views": 5
       },
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "作者靠 REA 逆向，重寫並整理自己的專案",
+      "summary": "作者表示重啟專案、從零重寫得更有條理，並藉由 REA 完成逆向工程。節錄內容沒有說明具體目標與成果，也沒有證據。",
+      "target": "未說明",
+      "metric": "僅作者自述，無具體成果",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/OpenSourceSaaW/status/2128515564398117058",
@@ -1074,16 +1454,17 @@
         "views": 51
       },
       "lang": "zh",
-      "found": "2026-12-04"
-    },
-    {
-      "url": "https://x.com/zecpplus/status/2128486080848801823",
-      "title": "Fazia tempo que eu não sentia euforia com tecnologia, aquela gargalhada vendo algo funcionar. Comprei $20 de créditos na",
-      "source": "X",
       "found": "2026-12-04",
-      "relevant": false,
+      "relevant": true,
+      "title_zh": "用 REA 分析自寫的 3 個 JS 檔，4.4 秒解析出模組關係",
+      "summary": "作者把自己寫的 3 個 JS 檔交給 REA 測試，4.4 秒完成。main 對 search/store 的 4 個匯入都解析正確，searchNotes 定位到 search.js 第 1–10 行，也找出儲存鍵 owned-notes-v1；但仍留下 140 個 unknowns，搜尋的過濾與排序規則沒有說清。",
+      "target": "作者自寫的 3 個 JS 檔（筆記搜尋與儲存）",
+      "metric": "4.4 秒；4 個匯入全解析正確，但留有 140 個 unknowns",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 2,
       "scored": "2026-12-06",
-      "scored_by": "jev"
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/hudsonbrendon/status/2128116131026362724",
@@ -1098,16 +1479,17 @@
         "views": 67
       },
       "lang": "en",
-      "found": "2026-12-04"
-    },
-    {
-      "url": "https://x.com/btctrek/status/2127890884784161096",
-      "title": "Currently working on a clone of the classic (2014–2017 era) https://gitter.im because I think it was cool, and a corpora",
-      "source": "X",
       "found": "2026-12-04",
-      "relevant": false,
+      "relevant": true,
+      "title_zh": "用 REA 逆向 Game Gear 卡匣韌體，並做出 Gear Menu 新系統",
+      "summary": "作者讓 Claude 對 1990 年 Game Gear 卡匣韌體做逆向工程，並據此做出名為 Gear Menu 的新系統。節錄內容很短，沒有提供程式碼、截圖或測試，成果細節只有作者自述。",
+      "target": "Game Gear 卡匣韌體（1990）",
+      "metric": "做出 Gear Menu 系統（作者自述，節錄無證據）",
+      "category": "韌體 / 硬體",
+      "status": "reported",
+      "wow": 3,
       "scored": "2026-12-06",
-      "scored_by": "jev"
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/alexeulabs/dsh-red",
@@ -1118,7 +1500,17 @@
       "kind": "專案",
       "score": 5,
       "lang": "zh",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "title_zh": "DSH Special：內建 REA 逆向引擎的滲透測試版 DeepSeek Harness",
+      "summary": "這是 DeepSeek Harness 的滲透測試發行版，整合終端、SSH、紅隊事實庫與外掛市集，並內建 REA MCP（Ghidra、IDA、JADX、apktool、WABT、tshark）。REA 只是其中一項整合功能，節錄沒有顯示用 REA 逆向了具體目標。",
+      "target": "DeepSeek Harness（整合 REA MCP 的滲透測試發行版）",
+      "metric": "內建 REA MCP 與 Ghidra、IDA、JADX 等 6 類逆向工具",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://www.feruzbuilds.com/guides/rea",
@@ -1171,6 +1563,24 @@
       "wow": 1,
       "category": "報導 / 評論",
       "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/zecpplus/status/2128486080848801823",
+      "title": "Fazia tempo que eu não sentia euforia com tecnologia, aquela gargalhada vendo algo funcionar. Comprei $20 de créditos na",
+      "source": "X",
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/btctrek/status/2127890884784161096",
+      "title": "Currently working on a clone of the classic (2014–2017 era) https://gitter.im because I think it was cool, and a corpora",
+      "source": "X",
+      "found": "2026-12-04",
+      "relevant": false,
       "scored": "2026-12-06",
       "scored_by": "jev"
     },
@@ -1296,7 +1706,17 @@
         "views": 50
       },
       "lang": "en",
-      "found": "2026-12-03"
+      "found": "2026-12-03",
+      "relevant": true,
+      "title_zh": "用 AI 搭配 REA 嘗試解決智慧空氣清淨機無法連 WiFi 的問題",
+      "summary": "作者的智慧空氣清淨機兩年多無法連上 WiFi，嘗試讓模型透過 App 連線。節錄內容不完整，沒有說明做法與結果。",
+      "target": "智慧空氣清淨機及其 App",
+      "metric": "無明確結果（內容不完整）",
+      "category": "IoT / 藍牙",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/GaoXiaoxiao2022/status/2128280243266101416",
@@ -1311,7 +1731,17 @@
         "views": 1221
       },
       "lang": "zh",
-      "found": "2026-12-03"
+      "found": "2026-12-03",
+      "relevant": true,
+      "title_zh": "用 REA 逆向 Antigravity 的 Go 二進制，修改地區檢測判斷",
+      "summary": "目標是 Google Antigravity 的帳號國家地區限制。作者指出該校驗寫在客戶端本地，用 REA 逆向 Go 二進制後修改判斷程式碼即可繞過。內容僅為貼文自述，未附程式碼、截圖或可重現步驟。",
+      "target": "Google Antigravity（Go 二進制客戶端）",
+      "metric": "地區校驗在客戶端本地，改動 Go 二進制判斷碼即可繞過",
+      "category": "Native / 資安",
+      "status": "reported",
+      "wow": 3,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/XiaolanLin808/sango2-ios",
@@ -65045,15 +65475,13 @@
         "x": 11
       },
       "scoring": {
-        "scored": 0,
+        "scored": 43,
         "jev": {
-          "low": 9,
-          "irrelevant": 4,
+          "low": 0,
+          "irrelevant": 0,
           "errors": 0,
           "toClaude": 43
-        },
-        "failed": 43,
-        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+        }
       }
     },
     {

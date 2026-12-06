@@ -13,6 +13,16 @@ export GITHUB_TOKEN="$(gh auth token)" CLAUDE_MODEL=sonnet
 command -v grok >/dev/null && export ENABLE_GROK=1 || true
 echo "== $(date '+%F %T') start"
 git pull --rebase --autostash --quiet
+# One tiny call up front. If Claude is signed out or out of quota, the run still
+# collects and publishes, the reason lands in this log, and the task ends with
+# exit 1 so Task Scheduler / launchd show it failed. Scores and briefs missed
+# meanwhile are filled in by the first run after Claude works again.
+claude_ok=1
+if ! node -e 'import("./scripts/claude.mjs").then((m) => process.exit(m.claudeAvailable() ? 0 : 1))'; then
+  claude_ok=0
+  echo "!! Claude unavailable: scoring and the daily brief are skipped this run."
+  echo "!! Fix: open a terminal on this machine, run 'claude', and sign in (/login)."
+fi
 node scripts/collect.mjs all
 node scripts/translate.mjs
 node scripts/daily.mjs
@@ -37,3 +47,4 @@ else
   echo "radar skipped"
 fi
 echo "== $(date '+%F %T') done"
+[ "$claude_ok" = 1 ] || { echo "== finished WITHOUT Claude (see the reason above)"; exit 1; }

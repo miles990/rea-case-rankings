@@ -7,7 +7,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { pathToFileURL } from "node:url";
 import { allRecords } from "./records.mjs";
-import { askClaudeJSONAsync, claudeAvailable, clean } from "./claude.mjs";
+import { askClaudeJSONAsync, claudeAvailable, claudeProblem, clean } from "./claude.mjs";
 
 const ROOT = new URL("..", import.meta.url);
 const HISTORY = new URL("data/history.json", ROOT);
@@ -89,16 +89,31 @@ ${recent.map((d) => `[${d.date}] 星數 ${d.stars ?? "?"}，新增 ${d.new.lengt
   return { updated: TODAY, from: recent[0]?.date, to: recent.at(-1)?.date, text, rising: ok(out.rising), fading: ok(out.fading), tally };
 }
 
-// Days whose brief failed keep their snapshot; this writes only the missing text.
-async function fill(history, records) {
+// Days whose brief failed keep their snapshot; this writes only the missing text,
+// for days from `since` on. Each normal run calls it, so a day lost to a Claude
+// outage is filled on the first run after Claude works again. The day's list is
+// rebuilt first: entries unscored at the time may have been scored since.
+async function heal(history, records, since = "2026-10-01") {
   const byId = new Map(records.map((r) => [r.id, r]));
+  let filled = 0;
   for (const d of history.days) {
-    if (d.text || !d.new.length) continue;
+    if (d.text || d.date < since || d.date >= TODAY) continue;
+    if (!d.backfilled) {
+      const ids = records.filter((r) => r.added === d.date && !(r.wow != null && r.wow < 2)).map((r) => r.id);
+      if (ids.length) Object.assign(d, { new: ids, stats: summarize(ids.map((id) => byId.get(id))) });
+    }
+    if (!d.new.length) continue;
     const items = d.new.map((id) => byId.get(id)).filter(Boolean);
     const prev = history.days.filter((x) => x.date < d.date && x.stars).at(-1)?.stars;
-    try { Object.assign(d, await brief(d.date, items, d.stars, prev)); console.log(`${d.date}: ${d.text["zh-TW"].headline}`); }
-    catch (e) { console.error(`${d.date}: brief failed: ${e.message.slice(0, 120)}`); }
+    try { Object.assign(d, await brief(d.date, items, d.stars, prev)); filled++; console.log(`${d.date}: filled · ${d.text["zh-TW"].headline}`); }
+    catch (e) { console.error(`${d.date}: brief failed: ${e.message.slice(0, 200)}`); }
   }
+  return filled;
+}
+
+async function fill(history, records) {
+  if (!claudeAvailable()) { console.error(`fill skipped: ${claudeProblem()}`); process.exitCode = 1; return; }
+  await heal(history, records);
   history.trend = await weekTrend(history.days);
   console.log(`trend: ${history.trend.text["zh-TW"].headline}`);
   await writeFile(HISTORY, JSON.stringify(history, null, 2) + "\n");
@@ -127,6 +142,7 @@ async function main() {
 
   const sorted = [...days.keys()].sort();
   const useClaude = claudeAvailable();
+  if (!useClaude) console.error(`daily: no briefs this run (${claudeProblem() || "SKIP_CLAUDE"}); the next run where Claude works fills them in`);
   for (const date of sorted) {
     const items = days.get(date);
     const stars = date === TODAY ? cases.repo?.stars : KNOWN_STARS[date] ?? byDate.get(date)?.stars ?? null;
@@ -134,7 +150,7 @@ async function main() {
     const entry = { date, stars, stars_delta: stars && prev ? stars - prev : null, new: items.map((r) => r.id), stats: summarize(items), backfilled: backfill || undefined };
     const old = byDate.get(date);
     if (items.length && useClaude) {
-      try { Object.assign(entry, await brief(date, items, stars, prev)); } catch (e) { console.error(`${date}: brief failed: ${e.message.slice(0, 120)}`); if (old?.text) Object.assign(entry, { text: old.text, signals: old.signals, highlights: old.highlights }); }
+      try { Object.assign(entry, await brief(date, items, stars, prev)); } catch (e) { console.error(`${date}: brief failed: ${e.message.slice(0, 200)}`); if (old?.text) Object.assign(entry, { text: old.text, signals: old.signals, highlights: old.highlights }); }
     } else if (old?.text) Object.assign(entry, { text: old.text, signals: old.signals, highlights: old.highlights });
     byDate.set(date, entry);
     console.log(`${date}: ${items.length} entries${entry.text ? " · " + entry.text["zh-TW"].headline : ""}`);
@@ -143,6 +159,8 @@ async function main() {
   if (!backfill && byDate.has(TODAY)) byDate.get(TODAY).rank = records.map((r) => r.id);
   history.days = [...byDate.values()].sort((a, b) => a.date.localeCompare(b.date));
   history.signals = SIGNALS;
+  // Missing briefs from the past two weeks, e.g. after Claude was signed out.
+  if (useClaude && !backfill) await heal(history, records, new Date(Date.now() - 14 * 864e5).toISOString().slice(0, 10));
   if (useClaude) {
     try { history.trend = await weekTrend(history.days); console.log(`trend: ${history.trend.text["zh-TW"].headline}`); }
     catch (e) { console.error(`trend failed: ${e.message.slice(0, 120)}`); }

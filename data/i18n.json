@@ -24988,5 +24988,500 @@
       "target": "DeepSeek Harness 与 REA MCP 集成",
       "metric": "桥接约 274 个 mcp__rea__* 工具,并附 rea_status 自检"
     }
+  },
+  "d-a07621e0c8": {
+    "hash": "499605624216",
+    "en": {
+      "title": "Using REA and a local LLM to analyze an Android app and control XR glasses without the official app",
+      "summary": "In a note article, the author uses REA with a local LLM to analyze an Android app, aiming to control XR glasses without the official app. The X post contains only the title and a link; the article body was not provided, so no specific findings or evidence are visible.",
+      "target": "Official Android app for XR glasses",
+      "metric": "Article title claims XR glasses can be controlled without the official app (content not seen)"
+    },
+    "zh-CN": {
+      "title": "用 REA 与本地 LLM 解析 Android 应用，脱离官方 App 控制 XR 眼镜",
+      "summary": "作者在 note 文章中使用 REA 搭配本地 LLM 分析 Android 应用，目标是脱离官方 App 控制 XR 眼镜。X 帖子只有标题和链接，文章内容未提供，看不到具体发现或证据。",
+      "target": "XR 眼镜官方 Android App",
+      "metric": "文章标题宣称可脱离官方 App 控制 XR 眼镜（内容未见）"
+    }
+  },
+  "d-0806ff6f85": {
+    "hash": "42165d4d57b3",
+    "en": {
+      "title": "Adding REA and Scrapling reverse-engineering/scraping bridges to an authorized security assessment workbench",
+      "summary": "dsh-peel is a white-hat security assessment toolkit built around scope gating and hash-chained audit logs. Its REA bridge exposes reverse-engineering capabilities such as open, xrefs, and triage over the MCP protocol. REA is just one of many modules, and the content does not show REA being used to analyze a specific target.",
+      "target": "Authorized-scope web and infrastructure security assessments",
+      "metric": "188 tests passing, including the REA (MCP) reverse-engineering bridge module"
+    },
+    "zh-CN": {
+      "title": "在授权安全评估工作台中加入 REA 与 Scrapling 逆向/抓取桥接",
+      "summary": "dsh-peel 是以作用域闸门与哈希链审计为核心的白帽安全评估工具箱，其中 REA 桥通过 MCP 协议提供 open、xrefs、triage 等逆向能力。REA 只是众多模块之一，内容没有展示用 REA 分析具体目标。",
+      "target": "授权范围内的 Web 与基础设施安全评估",
+      "metric": "188 个测试通过，含 REA（MCP）逆向桥模块"
+    }
+  },
+  "d-6265d86aa0": {
+    "hash": "30ea25d5045e",
+    "en": {
+      "title": "Using AI with REA to try to fix a smart air purifier that won't connect to WiFi",
+      "summary": "The author's smart air purifier has been unable to connect to WiFi for over two years, and they try to have a model connect to it through the app. The excerpt is incomplete and does not explain the approach or the outcome.",
+      "target": "Smart air purifier and its app",
+      "metric": "No clear result (content incomplete)"
+    },
+    "zh-CN": {
+      "title": "用 AI 搭配 REA 尝试解决智能空气净化器无法连接 WiFi 的问题",
+      "summary": "作者的智能空气净化器两年多无法连上 WiFi，尝试让模型通过 App 连接。节选内容不完整，没有说明做法与结果。",
+      "target": "智能空气净化器及其 App",
+      "metric": "无明确结果（内容不完整）"
+    }
+  },
+  "d-abb5920c6a": {
+    "hash": "e4c02d9c3feb",
+    "en": {
+      "title": "Testing REA with Groq on a CTF-style challenge: only 1 of 3 solved on the 7th attempt",
+      "summary": "The author tried to complete a reverse-engineering challenge with REA and Groq. The first 6 attempts failed; the 7th took 771 seconds, 15 rounds, 11 tool calls and 56,142 tokens, and cracked the unlock code R3Aq76, while the other two targets remained unsolved. The author also notes that on their machine only open_binary and objdump were available; strings and function listing require Ghidra or Hopper first.",
+      "target": "Reverse-engineering challenge (three targets, REA + Groq)",
+      "metric": "7th attempt: 1 of 3 solved in 771 seconds, unlock code R3Aq76"
+    },
+    "zh-CN": {
+      "title": "实测 REA 搭配 Groq 做 CTF 式挑战，第 7 次仅解出 1/3",
+      "summary": "作者尝试用 REA 与 Groq 完成逆向挑战，前 6 次失败，第 7 次耗时 771 秒、15 轮、11 次工具调用、56,142 tokens，破解解锁码 R3Aq76，另外两项未解。作者还指出，在其机器上只有 open_binary 与 objdump 可用，字符串与函数列表需先有 Ghidra 或 Hopper。",
+      "target": "逆向挑战（三项目标，REA + Groq）",
+      "metric": "第 7 次 771 秒解出 1/3，解锁码 R3Aq76"
+    }
+  },
+  "d-57b8a0f134": {
+    "hash": "59354a3002f8",
+    "en": {
+      "title": "Reverse-engineering Antigravity's Go binary with REA to patch the region check",
+      "summary": "The target is the account country/region restriction in Google Antigravity. The author notes that the check lives locally in the client, and that reverse-engineering the Go binary with REA and modifying the check logic bypasses it. This is the author's own account only; no code, screenshots, or reproducible steps are included.",
+      "target": "Google Antigravity (Go binary client)",
+      "metric": "Region check runs locally in the client; patching the Go binary's check logic bypasses it"
+    },
+    "zh-CN": {
+      "title": "用 REA 逆向 Antigravity 的 Go 二进制,修改地区检测判断",
+      "summary": "目标是 Google Antigravity 的账号国家/地区限制。作者指出该校验写在客户端本地,用 REA 逆向 Go 二进制后修改判断代码即可绕过。内容仅为帖子自述,未附代码、截图或可复现步骤。",
+      "target": "Google Antigravity(Go 二进制客户端)",
+      "metric": "地区校验在客户端本地,改动 Go 二进制判断码即可绕过"
+    }
+  },
+  "d-a2152ffeca": {
+    "hash": "6c20c00052df",
+    "en": {
+      "title": "Reverse-engineering Ollama with REA, Ghidra, and a local LLM, then rewriting it in Rust",
+      "summary": "The author used REA with Ghidra and a local LLM to reverse-engineer a compiled Ollama build, rewrote it in Rust based solely on the recovered APIs, then compared against the Ollama source to fill in untested APIs. The author says the result is a faster Rust Ollama, but the post includes no repo, tests, or performance numbers.",
+      "target": "Ollama (compiled build)",
+      "metric": "Self-reported Rust rewrite that is faster than the original (no supporting data)"
+    },
+    "zh-CN": {
+      "title": "用 REA、Ghidra 与本地 LLM 逆向 Ollama 并以 Rust 重写",
+      "summary": "作者以 REA 搭配 Ghidra 和本地 LLM 逆向已编译的 Ollama,仅依据逆向出的 API 用 Rust 重写,再与 Ollama 源码比对以补全未测试的 API。作者自述结果是更快的 Rust 版 Ollama,但帖子未附 repo、测试或性能数据。",
+      "target": "Ollama(已编译版本)",
+      "metric": "自述以 Rust 重写且比原版更快(无数据佐证)"
+    }
+  },
+  "d-2dc989b09c": {
+    "hash": "1a7c1e843fb1",
+    "en": {
+      "title": "Analyzing Uber's price estimator with REA: 300 requests logged in 26 seconds, one GraphQL query found",
+      "summary": "The author pointed REA at Uber's price estimator to find the API behind the ride list. They claim 300 requests were recorded in 26 seconds and that a single GraphQL query generating the ride list was identified. This is the author's account only, with no code or reproducible steps.",
+      "target": "Uber price estimator",
+      "metric": "300 requests recorded in 26 seconds; one GraphQL query identified"
+    },
+    "zh-CN": {
+      "title": "用 REA 分析 Uber 价格估算器,26 秒记录 300 条请求并找出 GraphQL 查询",
+      "summary": "作者用 REA 对准 Uber 的价格估算器,目标是找出乘车列表背后的 API。据称 26 秒内记录了 300 条请求,并定位出生成乘车列表的单个 GraphQL 查询。内容仅为作者自述,没有附代码或可复现步骤。",
+      "target": "Uber 价格估算器",
+      "metric": "26 秒记录 300 条请求,找出一个 GraphQL 查询"
+    }
+  },
+  "d-07ed918d4d": {
+    "hash": "a9a53a2b3eb5",
+    "en": {
+      "title": "Reverse-engineering Game Gear cartridge firmware with REA to build a new system, Gear Menu",
+      "summary": "The author had Claude reverse-engineer 1990 Game Gear cartridge firmware and used the results to build a new system called Gear Menu. The excerpt is very short and provides no code, screenshots, or tests; details of the result come only from the author.",
+      "target": "Game Gear cartridge firmware (1990)",
+      "metric": "Built the Gear Menu system (author's claim; no evidence in the excerpt)"
+    },
+    "zh-CN": {
+      "title": "用 REA 逆向 Game Gear 卡带固件,并做出 Gear Menu 新系统",
+      "summary": "作者让 Claude 对 1990 年 Game Gear 卡带固件进行逆向工程,并据此做出名为 Gear Menu 的新系统。节选内容很短,没有提供代码、截图或测试,成果细节只有作者自述。",
+      "target": "Game Gear 卡带固件(1990)",
+      "metric": "做出 Gear Menu 系统(作者自述,节选无证据)"
+    }
+  },
+  "d-581678d596": {
+    "hash": "201026c88ba8",
+    "en": {
+      "title": "Reverse-engineering the GBA Aladdin ROM with REA to find gravity and movement speed, and building a browser mini-game",
+      "summary": "The goal was to recover the protagonist's physics parameters from a 3,987,712-byte GBA ROM. The author used REA to drive Ghidra and located the input handling, the per-frame gravity function (0x08010024), two gravity values (0x38 and 0x80), and the horizontal speed caps (0x180, 0x200), then built a browser mini-game from them. The jump parameters themselves were not found, and the write-up marks which values are inferred.",
+      "target": "ROM of the GBA game Aladdin (Capcom, European release)",
+      "metric": "Located the gravity function and speed caps among 1,732 functions; jump parameters not found"
+    },
+    "zh-CN": {
+      "title": "用 REA 逆向 GBA 版 Aladdin ROM,找出重力与移动速度并做出浏览器小游戏",
+      "summary": "目标是从 3,987,712 字节的 GBA ROM 中还原主角的物理参数。作者通过 REA 驱动 Ghidra,找到了输入处理、每帧重力函数(0x08010024)、两个重力值(0x38 与 0x80)以及水平速度上限(0x180、0x200),并据此做出了浏览器小游戏。但跳跃本身的参数没有找到,文中也标注了哪些是推测。",
+      "target": "GBA 游戏 Aladdin(Capcom,欧版)ROM",
+      "metric": "在 1,732 个函数中定位到重力函数与速度上限,但未找到跳跃参数"
+    }
+  },
+  "d-9ddaf30427": {
+    "hash": "2df9248b8273",
+    "en": {
+      "title": "Video demo: using REA with Claude Code to take apart a Windows app and rebuild its core",
+      "summary": "The author hands an installed Windows app to REA and Claude Code: REA analyzes the structure, then Claude Code rebuilds the core functionality. The excerpt is only the video description, with no specific target name, code, or verification results.",
+      "target": "A Windows desktop app (unnamed)",
+      "metric": "Video has 3.6K views (no concrete results provided)"
+    },
+    "zh-CN": {
+      "title": "视频演示用 REA 搭配 Claude Code 拆解 Windows 应用并重建核心",
+      "summary": "作者将已安装的 Windows 应用交给 REA 与 Claude Code,由 REA 分析出结构后再由 Claude Code 重建核心功能。节选只有视频简介,没有具体目标名称、代码或验证结果。",
+      "target": "某 Windows 桌面应用(未具名)",
+      "metric": "视频 3.6K 次观看(未提供具体成果数据)"
+    }
+  },
+  "d-15185a095a": {
+    "hash": "d7df4fe5068e",
+    "en": {
+      "title": "DSH Special: a penetration-testing build of DeepSeek Harness with a built-in REA reverse-engineering engine",
+      "summary": "This is a penetration-testing distribution of DeepSeek Harness that bundles a terminal, SSH, a red-team fact base, and a plugin marketplace, along with a built-in REA MCP (Ghidra, IDA, JADX, apktool, WABT, tshark). REA is just one of the integrated features; the excerpt does not show it being used to reverse-engineer any specific target.",
+      "target": "DeepSeek Harness (a penetration-testing distribution with integrated REA MCP)",
+      "metric": "Built-in REA MCP with 6 categories of reverse-engineering tools, including Ghidra, IDA, and JADX"
+    },
+    "zh-CN": {
+      "title": "DSH Special:内置 REA 逆向引擎的渗透测试版 DeepSeek Harness",
+      "summary": "这是 DeepSeek Harness 的渗透测试发行版,集成了终端、SSH、红队事实库与插件市场,并内置 REA MCP(Ghidra、IDA、JADX、apktool、WABT、tshark)。REA 只是其中一项集成功能,节选没有显示用 REA 逆向了具体目标。",
+      "target": "DeepSeek Harness(集成 REA MCP 的渗透测试发行版)",
+      "metric": "内置 REA MCP 与 Ghidra、IDA、JADX 等 6 类逆向工具"
+    }
+  },
+  "d-4cbb97530b": {
+    "hash": "ddf448500c97",
+    "en": {
+      "title": "Video test: using REA with Claude Code to analyze a .NET DLL and a Windows app",
+      "summary": "The author gives a .NET DLL and a Windows app, both without source code, to Claude Code and REA, then examines which results hold up. The excerpt is only a description and lists no specific targets, findings, or test results.",
+      "target": "A .NET DLL and a Windows app (unnamed)",
+      "metric": "Video has 459 views (no concrete findings provided)"
+    },
+    "zh-CN": {
+      "title": "视频实测 REA 搭配 Claude Code 分析 .NET DLL 与 Windows 应用",
+      "summary": "作者把一个 .NET DLL 与一个 Windows 应用在无源代码的情况下交给 Claude Code 与 REA,并检验哪些结果站得住脚。节选仅有简介,未列出具体目标、发现或测试结果。",
+      "target": ".NET DLL 与 Windows 应用(未具名)",
+      "metric": "视频 459 次观看(未提供具体发现)"
+    }
+  },
+  "d-f1943e0338": {
+    "hash": "d0571a257ecc",
+    "en": {
+      "title": "Rebuilding DX-Ball's audio panning with REA: all 3,205 original cases match, plus a toolchain for game reconstruction",
+      "summary": "The post walks through a workflow for taking apart and rebuilding games with REA and 10 free tools. The headline result is a reconstruction of DX-Ball's stereo left/right (pan) logic using REA, matching all 3,205 original cases. The rest is mostly a tool list and promotion; details of the result are in the linked repo.",
+      "target": "DX-Ball (audio pan logic)",
+      "metric": "3,205/3,205 original cases matched"
+    },
+    "zh-CN": {
+      "title": "用 REA 重建 DX-Ball 音效声道，3,205 条原版用例全部吻合，并整理游戏重建工具链",
+      "summary": "该帖介绍了用 REA 搭配 10 款免费工具拆解并重建游戏的流程。其中引用的成果是用 REA 重建 DX-Ball 的左右声道（pan）逻辑，与原版 3,205 条用例完全一致。其余内容主要是工具清单和推广，成果细节见所链接的 repo。",
+      "target": "DX-Ball（音效 pan 逻辑）",
+      "metric": "3,205/3,205 条原版用例吻合"
+    }
+  },
+  "d-ddcbe7afd5": {
+    "hash": "8b3717ab7832",
+    "en": {
+      "title": "Porting three classic games to native Linux with Claude Code, REA and Ghidra",
+      "summary": "Using Claude Code together with REA and Ghidra, the author ported Crash Bandicoot, Warcraft 3 and Sid Meier's Alpha Centauri to native Linux within hours, and confirmed that no emulator or Wine/Proton is embedded. The Crash Bandicoot port drew on a public decompilation project, while Warcraft 3 came from files on an old disc. The author includes a video demo and says they fixed the black-texture issue after Alt+Tab under Proton.",
+      "target": "Crash Bandicoot, Warcraft 3, Sid Meier's Alpha Centauri",
+      "metric": "Three games ported to native Linux within hours, with video demo"
+    },
+    "zh-CN": {
+      "title": "用 Claude Code 搭配 REA 与 Ghidra 将三款老游戏移植到原生 Linux",
+      "summary": "作者借助 Claude Code，结合 REA 与 Ghidra，在数小时内将 Crash Bandicoot、Warcraft 3 和 Sid Meier's Alpha Centauri 移植为原生 Linux 版，并确认未内嵌模拟器或 Wine/Proton。Crash Bandicoot 部分参考了公开的反编译项目，Warcraft 3 则来自旧版光盘文件；作者附有视频演示，并称修复了 Proton 下 Alt+Tab 后贴图变黑的问题。",
+      "target": "Crash Bandicoot、Warcraft 3、Sid Meier's Alpha Centauri",
+      "metric": "数小时内完成三款游戏的原生 Linux 移植，附视频演示"
+    }
+  },
+  "d-4143e0171c": {
+    "hash": "77318c30fb31",
+    "en": {
+      "title": "Reverse engineering an Android app with REA and a local LLM to build a custom XR glasses controller",
+      "summary": "The goal was to break free of the XR glasses' official app so that the feature that automatically turns off the lens shade when you look down works outside it. The author used the REA CLI to analyze the APK's USB control logic, then connected a real device and observed it over adb, producing an experimental app that controls the shade via a button and gyroscope thresholds. They also found commands for OLED screen-off, brightness and volume, and confirmed in testing that looking down makes the lenses fully transparent so the keyboard is visible.",
+      "target": "Official Android app for XR glasses (USB control protocol)",
+      "metric": "Custom experimental app auto-controls the shade on looking down on a real device, and a command to turn off the OLED display was also found"
+    },
+    "zh-CN": {
+      "title": "用 REA 搭配本地 LLM 逆向 Android 官方 App，自制 XR 眼镜控制 App",
+      "summary": "目标是摆脱 XR 眼镜官方 App 的限制，让低头时自动关闭镜片遮光罩的功能能在 App 之外使用。作者用 REA CLI 分析 APK 的 USB 控制部分，再接上真机用 adb 观察，并做出实验 App，可通过按钮和陀螺仪阈值自动控制遮光罩。最后还找出了 OLED 熄屏、亮度、音量等指令，实测做到低头时完全透光、能看到键盘。",
+      "target": "XR 眼镜官方 Android App（USB 控制协议）",
+      "metric": "自制实验 App 在真机上实现低头自动控制遮光罩，并额外找出关闭 OLED 显示的指令"
+    }
+  },
+  "d-59c5433604": {
+    "hash": "bd6bffff359e",
+    "en": {
+      "title": "REA Launcher SDK: a Rust framework for building modern launchers for old games with AI-assisted reverse engineering",
+      "summary": "akitaonrails built a reusable Rust SDK for making Windows and Linux launchers for old PC games, covering version detection, patching, gamepad support, save management and release workflow. Several game projects already use it, alongside reverse engineering tools such as REA and AI coding agents. This post is a third-party introduction and clarifies that it is a development toolkit, not a general-purpose launcher.",
+      "target": "Old PC games (Colin McRae Rally, Screamer, OutRun 2006, etc.)",
+      "metric": "5 game projects already use the SDK"
+    },
+    "zh-CN": {
+      "title": "REA Launcher SDK：借助 AI 辅助逆向为老游戏制作现代启动器的 Rust 框架",
+      "summary": "akitaonrails 开发了一套可复用的 Rust SDK，用于为老 PC 游戏制作 Windows 和 Linux 启动器，涵盖版本识别、补丁、手柄支持、存档管理和发布流程。目前已有多个游戏项目采用，并搭配 REA 等逆向工具与 AI coding agent。该帖为第三方介绍，并说明这是开发工具，而非通用启动器。",
+      "target": "老 PC 游戏（Colin McRae Rally、Screamer、OutRun 2006 等）",
+      "metric": "已有 5 个游戏项目使用该 SDK"
+    }
+  },
+  "d-9a1d98323f": {
+    "hash": "e269b8b0be1d",
+    "en": {
+      "title": "Adapting REA to the iOS ish environment, with radare2 and Frida powering a reverse-engineering MCP service",
+      "summary": "The goal was to get REA running inside the ish (Alpine aarch64) environment on Minis Root. At build time it pulls the upstream tag and applies patches, replaces Ghidra/Hopper/IDA with radare2, connects dynamic analysis to Frida 16.1.4, and automatically hides tools that are bound to fail. The result is built with GitHub Actions and published as a Release.",
+      "target": "The ish (Alpine aarch64) environment on Minis Root",
+      "metric": "Published the rea-v7.0.0-ish.1 Release, replacing Ghidra with radare2 + Frida 16.1.4"
+    },
+    "zh-CN": {
+      "title": "将 REA 适配到 iOS 的 ish 环境,用 radare2 与 Frida 提供逆向 MCP 服务",
+      "summary": "目标是让 REA 能在 Minis Root 的 ish(Alpine aarch64)环境中运行。做法是在构建时拉取上游 tag 并打补丁,用 radare2 取代 Ghidra/Hopper/IDA,动态分析接入 Frida 16.1.4,并自动隐藏必然会失败的工具。成果通过 GitHub Actions 构建并发布 Release。",
+      "target": "Minis Root 的 ish(Alpine aarch64)环境",
+      "metric": "发布 rea-v7.0.0-ish.1 Release,以 radare2 + Frida 16.1.4 取代 Ghidra"
+    }
+  },
+  "d-064cd3ba2d": {
+    "hash": "cf04e1621903",
+    "en": {
+      "title": "Static JavaScript analysis of ScreenBench with REA, done in 24 seconds",
+      "summary": "After installing the REA CLI (36 seconds), the author ran analyze-javascript-application on ScreenBench's mcp.js, server.js, and project.js, with no Ghidra or IDA needed. The run parsed 13,247 AST nodes with 0 parse failures and traced one feature's path from keypress to database.",
+      "target": "ScreenBench (JavaScript application)",
+      "metric": "24 seconds, 13,247 AST nodes, 0 parse failures"
+    },
+    "zh-CN": {
+      "title": "用 REA 对 ScreenBench 做 JavaScript 静态分析,24 秒完成",
+      "summary": "作者安装 REA CLI 后(36 秒),对 ScreenBench 的 mcp.js、server.js、project.js 执行 analyze-javascript-application,无需 Ghidra 或 IDA。结果解析了 13,247 个 AST 节点,0 个解析失败,并追踪出一个功能从按键到数据库的路径。",
+      "target": "ScreenBench(JavaScript 应用)",
+      "metric": "24 秒、13,247 个 AST 节点、0 解析失败"
+    }
+  },
+  "d-15016f7285": {
+    "hash": "73c035f4b500",
+    "en": {
+      "title": "Analyzing 3 self-written JS files with REA: module relationships resolved in 4.4 seconds",
+      "summary": "The author tested REA on 3 JS files they wrote themselves, finishing in 4.4 seconds. All 4 imports from main to search/store resolved correctly, searchNotes was located at lines 1–10 of search.js, and the storage key owned-notes-v1 was found. However, 140 unknowns remained, and the search filtering and sorting rules were not clearly explained.",
+      "target": "The author's own 3 JS files (note search and storage)",
+      "metric": "4.4 seconds; all 4 imports resolved correctly, but 140 unknowns remained"
+    },
+    "zh-CN": {
+      "title": "用 REA 分析自写的 3 个 JS 文件,4.4 秒解析出模块关系",
+      "summary": "作者把自己写的 3 个 JS 文件交给 REA 测试,4.4 秒完成。main 对 search/store 的 4 个导入都解析正确,searchNotes 定位到 search.js 第 1–10 行,也找出了存储键 owned-notes-v1;但仍留下 140 个 unknowns,搜索的过滤与排序规则没有说清楚。",
+      "target": "作者自写的 3 个 JS 文件(笔记搜索与存储)",
+      "metric": "4.4 秒;4 个导入全部解析正确,但留有 140 个 unknowns"
+    }
+  },
+  "d-00e4524924": {
+    "hash": "99088730e7c9",
+    "en": {
+      "title": "Tracing a feature in an unfamiliar app with REA, from keypress to database in 24 seconds",
+      "summary": "The author pointed REA at an app they had never read and traced a single feature's path from keypress to database in 24 seconds. They also note that setup installs only the CLI, not the engine: analyzing binaries requires bringing your own engine, while JavaScript does not.",
+      "target": "ScreenBench (JavaScript application)",
+      "metric": "Traced a single feature from keypress to database in 24 seconds"
+    },
+    "zh-CN": {
+      "title": "用 REA 在 24 秒内追踪一个陌生应用的功能,从按键到数据库",
+      "summary": "作者把 REA 对准一个从未读过的应用,24 秒内追踪出单一功能从按键到数据库的路径。同时指出 setup 只安装 CLI,不包含引擎,分析二进制文件需自备引擎,而 JS 则不需要。",
+      "target": "ScreenBench(JavaScript 应用)",
+      "metric": "24 秒追踪单一功能从按键到数据库"
+    }
+  },
+  "d-4805050290": {
+    "hash": "2aac0a53a9e4",
+    "en": {
+      "title": "Reverse-engineering the Chrome Dino game's speed-up rules with REA and Codex, and building a web version with adjustable speed",
+      "summary": "A reposted step-by-step tutorial: connect REA to Codex and a debug-mode Chrome, analyze why the Dino game's obstacles keep getting faster, then have Codex build a new web game with a speed slider. The steps were tested on a Mac with REA 6.4.0, covering browser page discovery and code reading, and include a workflow for verifying the results.",
+      "target": "Chrome Dino game (t-rex-runner)",
+      "metric": "Recovered the speed-up rules and built a web game with a draggable speed slider"
+    },
+    "zh-CN": {
+      "title": "用 REA 与 Codex 逆向 Chrome 恐龙游戏加速规则，并做出可调速网页版",
+      "summary": "这是一篇转载的分步教程：用 REA 连接 Codex 和调试模式的 Chrome，分析恐龙游戏中障碍物为何越来越快，再让 Codex 做出带速度滑块的新网页游戏。文中步骤在 Mac 上以 REA 6.4.0 实测了浏览器页面发现与代码读取，并包含核对结果的流程。",
+      "target": "Chrome 恐龙小游戏（t-rex-runner）",
+      "metric": "还原加速规则，并做出可拖动滑块调速的网页游戏"
+    }
+  },
+  "d-662673b03f": {
+    "hash": "6b348f08fc6e",
+    "en": {
+      "title": "A Skill and prompt template for reverse-engineering 3D websites with REA and rebuilding them locally",
+      "summary": "The goal is to let an AI coding agent use REA to reverse-engineer a 3D website and then rebuild a runnable version locally. The author packaged this as the rea-clone-website skill, but the excerpt contains only a table of contents and usage notes, with no specific target or results shown.",
+      "target": "3D website (unnamed)",
+      "metric": "Provides the rea-clone-website skill; no concrete results shown"
+    },
+    "zh-CN": {
+      "title": "提供用 REA 逆向 3D 网站并在本地重建的 Skill 与提示模板",
+      "summary": "目标是让 AI coding agent 使用 REA 对 3D 网站进行逆向，再在本地重建可运行的版本。作者将其整理为 rea-clone-website skill，但节选内容仅有目录和使用说明，没有展示具体目标或成果。",
+      "target": "3D 网站（未具名）",
+      "metric": "提供 rea-clone-website skill，无具体成果展示"
+    }
+  },
+  "d-07ce930ea2": {
+    "hash": "9a37986fdf60",
+    "en": {
+      "title": "Releasing a standalone guide: a 38-chapter REA tutorial in Chinese with 64 commands",
+      "summary": "A free tutorial site for Traditional and Simplified Chinese users of REA, covering installation, Codex/Claude/Cursor integration, evidence chains, analysis methods for different kinds of targets, and 12 case studies. It uses the author's own Mini App example to demonstrate analyzing and testing discount rules. It is a tutorial and write-up, not a reverse-engineering result on a real product.",
+      "target": "REA tool tutorial (with the author's own JavaScript examples)",
+      "metric": "38 chapters, 64 copy-ready commands, 12 case studies"
+    },
+    "zh-CN": {
+      "title": "发布 38 章 REA 中文教程与 64 条命令的独立指南",
+      "summary": "面向繁简中文用户制作的 REA 免费教程网站，涵盖安装、Codex／Claude／Cursor 接入、证据链、各类目标的分析方法以及 12 组案例。内容以自有 Mini App 示例演示折扣规则的分析与测试，属于教程与整理，并非对实际产品的逆向成果。",
+      "target": "REA 工具教程（含自有 JavaScript 示例）",
+      "metric": "38 章教程、64 条可复制命令、12 组案例"
+    }
+  },
+  "d-0932180739": {
+    "hash": "2dd25c7b79d6",
+    "en": {
+      "title": "A Windows AI coding desktop app with a built-in REA reverse-engineering workspace",
+      "summary": "KingAgent is an Electron desktop app where an AI agent plans, implements, and runs tests, with REA built in, providing 270+ analysis tools and a tool console. The content focuses on integration and product features; it does not show results from reverse-engineering a specific target with REA.",
+      "target": "KingAgent desktop app (REA integrated)",
+      "metric": "Built-in REA provides 270+ analysis tools; 93 tests pass"
+    },
+    "zh-CN": {
+      "title": "在 Windows AI 编程桌面应用中内置 REA 逆向工作区",
+      "summary": "KingAgent 是一款 Electron 桌面应用，让 AI agent 规划、实现并运行测试，同时内置 REA，提供 270 多个分析工具和工具控制台。内容侧重集成与产品功能，没有展示用 REA 逆向特定目标的成果。",
+      "target": "KingAgent 桌面应用（集成 REA）",
+      "metric": "内置 REA 提供 270+ 分析工具，93 个测试通过"
+    }
+  },
+  "d-f782180b4a": {
+    "hash": "0e4187788fe2",
+    "en": {
+      "title": "Packaging REA (with Ghidra 12.2) and multiple MCP servers for a NixOS homelab",
+      "summary": "This repo packages KiCad, REA, and REA's dependency Ghidra 12.2 (including ARCompact) as Nix packages, built in CI and pushed to a cache. REA has a weekly upstream version check with automated update PRs. This is packaging maintenance and integration work, with no reverse engineering findings.",
+      "target": "Nix packages (REA, Ghidra, KiCad, and MCP servers)",
+      "metric": "REA and Ghidra 12.2 packaged in a Nix flake, with weekly upstream-update CI"
+    },
+    "zh-CN": {
+      "title": "为 NixOS 家庭实验室打包 REA（含 Ghidra 12.2）与多个 MCP 服务器",
+      "summary": "此 repo 将 KiCad、REA 及其依赖的 Ghidra 12.2（含 ARCompact）等软件做成 Nix 包，通过 CI 构建并推送到缓存。REA 设有每周上游版本检查和自动更新 PR，属于包维护与集成，没有逆向分析成果。",
+      "target": "Nix 包（REA、Ghidra、KiCad 与 MCP 服务器）",
+      "metric": "REA 与 Ghidra 12.2 已打包进 Nix flake，并有每周上游更新 CI"
+    }
+  },
+  "d-e37773d7df": {
+    "hash": "b9c8a838ef57",
+    "en": {
+      "title": "Publishing the REA 7.0.0 technical reference report (bilingual English/French PDF)",
+      "summary": "Covers the architecture, installation and setup, usage, security analysis, limitations, and glossary of rea-agents 7.0.0 (commit 7c53f21), with Graphviz diagrams and a PDF build script. This is documentation work, with no reverse engineering results for any specific target.",
+      "target": "rea-agents 7.0.0 package documentation",
+      "metric": "Analyzes commit 7c53f21; provides PDF reports in English and French"
+    },
+    "zh-CN": {
+      "title": "发布 REA 7.0.0 技术参考报告（英法双语 PDF）",
+      "summary": "针对 rea-agents 7.0.0（commit 7c53f21）整理了架构、安装配置、使用方式、安全分析、局限与术语表等内容，并附 Graphviz 图和 PDF 构建脚本。属于文档整理，没有针对特定目标的逆向成果。",
+      "target": "rea-agents 7.0.0 软件包文档",
+      "metric": "分析 commit 7c53f21，提供英文和法文 PDF 报告"
+    }
+  },
+  "d-d19733fe46": {
+    "hash": "5cf11fb363fc",
+    "en": {
+      "title": "Publishing a Skill for REA and multi-domain reverse engineering guides",
+      "summary": "Provides a SKILL.md that can be dropped into agents such as Claude Code, Cursor, and Codex, plus reference docs on native code, Android, JavaScript/Electron, runtime observation, evidence workflows, and connection repair. The content is usage guidance and CLI fallback commands, with no analysis results for any specific target.",
+      "target": "REA agent Skill and reference docs",
+      "metric": "SKILL.md version 42, documenting about 207 tools"
+    },
+    "zh-CN": {
+      "title": "发布 REA 的 Skill 与多领域逆向指南",
+      "summary": "提供可放入 Claude Code、Cursor、Codex 等代理的 SKILL.md，以及原生程序、Android、JavaScript/Electron、运行时观察、证据流程和连接修复等参考文档。内容为使用指引与 CLI 备用命令，没有针对特定目标的分析成果。",
+      "target": "REA 代理 Skill 与参考文档",
+      "metric": "SKILL.md 第 42 版，记录约 207 个工具"
+    }
+  },
+  "d-24f61d8574": {
+    "hash": "42e3696221cf",
+    "en": {
+      "title": "A REA plugin for DeepSeek Harness: mounts the REA MCP, with an offline index and diagnostics",
+      "summary": "This plugin mounts the upstream REA MCP server as native rea_* tools in DeepSeek Harness. It also provides an offline Chinese-language index of 97 reverse engineering repos and a doctor diagnostic that explains what is missing. The plugin itself has no analysis capability; analysis is still handled by upstream REA.",
+      "target": "DeepSeek Harness and REA MCP integration",
+      "metric": "8 rea_kit_* tools, offline index of 97 repos"
+    },
+    "zh-CN": {
+      "title": "为 DeepSeek Harness 打造 REA 插件，挂载 REA MCP 并附离线索引与诊断",
+      "summary": "该插件将上游 REA MCP 服务器挂载为 DeepSeek Harness 的原生 rea_* 工具，另提供 97 个逆向 repo 的离线中文索引，以及说明缺失原因的 doctor 诊断。插件本身不含分析能力，分析仍由上游 REA 负责。",
+      "target": "DeepSeek Harness 与 REA MCP 集成",
+      "metric": "8 个 rea_kit_* 工具、97 个 repo 的离线索引"
+    }
+  },
+  "d-f55112df59": {
+    "hash": "c7e4330585c7",
+    "en": {
+      "title": "A reverse-engineering workbench integrating REA and Craft Anything, with a unified evidence ledger and Chinese-language reports",
+      "summary": "TraceBlade chains REA's deep static analysis with Craft Anything's clean-room reconstruction into a single pipeline. Evidence is written to a unified ledger with sha256 hashes, and the tool produces Chinese-language reports and a local dashboard. The content is mostly about tool and workflow design; the excerpt contains no analysis results for a specific target.",
+      "target": "Integrated workflow for REA and Craft Anything",
+      "metric": "Unified evidence ledger with a sha256 for every entry; integrates 274 REA tools"
+    },
+    "zh-CN": {
+      "title": "整合 REA 与 Craft Anything 的逆向工作台，统一证据账本并生成中文报告",
+      "summary": "溯刃 TraceBlade 将 REA 的深度静态分析与 Craft Anything 的净室重建串成流水线，把证据写入带 sha256 的统一账本，并生成中文报告和本地面板。内容主要是工具与流程设计，节选中没有针对具体目标的分析成果。",
+      "target": "REA 与 Craft Anything 的整合工作流",
+      "metric": "统一证据账本，每条证据附 sha256；整合 274 个 REA 工具"
+    }
+  },
+  "d-5bc5880767": {
+    "hash": "6a73b1786978",
+    "en": {
+      "title": "Using REA to diff two app versions and auto-generate evidence-backed competitor teardown briefs",
+      "summary": "This CLI and MCP server calls REA to analyze two versions of a JavaScript app and diff their structure, then has an LLM produce a brief and an HTML report grounded in the evidence. The project ships with tests and sample data, but the excerpt contains no analysis of a real product.",
+      "target": "Competitor release teardown across app versions",
+      "metric": "Provides 4 teardown_* MCP tools and pytest tests"
+    },
+    "zh-CN": {
+      "title": "用 REA 比对 App 两个版本，自动生成有证据依据的竞品拆解简报",
+      "summary": "该 CLI 与 MCP 服务器调用 REA 分析 JavaScript 应用的两个版本，进行结构差异比对，再由 LLM 依据证据生成简报和 HTML 报告。项目附带测试与示例数据，但节选中没有针对真实产品的分析成果。",
+      "target": "App 版本间的竞品发版拆解",
+      "metric": "提供 4 个 teardown_* MCP 工具及 pytest 测试"
+    }
+  },
+  "d-666b949198": {
+    "hash": "6eb18603f520",
+    "en": {
+      "title": "Studying the Strong fitness app with REA so an AI agent can write an iPhone workout-tracking app",
+      "summary": "The goal is to have an AI agent use REA to observe the behavior of the Strong fitness app, then independently write an open-source iPhone workout tracker with the same features. It is currently pre-alpha: the repo contains only the build pipeline (CI, IPA packaging, install scripts) and placeholder screens, with research notes in docs/research/strong.",
+      "target": "Strong fitness app (iOS)",
+      "metric": "Pre-alpha: build pipeline and placeholder screens only, no working reimplementation yet"
+    },
+    "zh-CN": {
+      "title": "用 REA 研究 Strong 健身 App，由 AI 代理编写 iPhone 力量训练记录 App",
+      "summary": "目标是让 AI 代理用 REA 观察 Strong 健身 App 的行为，再自行编写功能相同的开源 iPhone 力量训练记录 App。目前处于 pre-alpha 阶段，仓库中只有构建流程（CI、IPA 打包、安装脚本）和占位界面，研究笔记位于 docs/research/strong。",
+      "target": "Strong 健身 App（iOS）",
+      "metric": "pre-alpha：仅有构建流程与占位界面，尚无可用的复刻功能"
+    }
+  },
+  "d-ba90c728f6": {
+    "hash": "731f7abca3dc",
+    "en": {
+      "title": "Using OpenCode with REA to analyze a self-made .NET game DLL and produce a patched version",
+      "summary": "The video demonstrates installing REA and connecting it to OpenCode so an AI agent can analyze the author's own .NET game, RGRunner.dll. The agent produces a patched DLL and tests the modified behavior in an authorized lab environment. The content is a hands-on demo and tutorial.",
+      "target": "Self-made .NET game RGRunner.dll",
+      "metric": "Produced a patched DLL; testing confirmed unlimited tokens"
+    },
+    "zh-CN": {
+      "title": "用 OpenCode 加 REA 分析自制 .NET 游戏 DLL 并生成补丁版",
+      "summary": "视频演示了安装 REA、接入 OpenCode，让 AI 代理分析作者自己的 .NET 游戏 RGRunner.dll。代理生成了打过补丁的 DLL，并在授权的实验环境中测试修改后的行为。内容偏操作演示与教学。",
+      "target": "自制 .NET 游戏 RGRunner.dll",
+      "metric": "生成补丁版 DLL，测试实现无限代币"
+    }
+  },
+  "d-f6e10b0b41": {
+    "hash": "bf4292ffb4e3",
+    "en": {
+      "title": "REA MCP Setup Guide: Configuring Claude Code, Cursor, and Codex with rea-agents",
+      "summary": "A setup guide for REA 6.7.0. It covers the Node.js version requirement, running npx rea-agents setup, targeting specific agents, checking rea providers and capabilities, running a first analysis, and troubleshooting. This is a tool usage tutorial and does not present results against a specific reverse engineering target.",
+      "target": "REA (rea-agents) installation and setup",
+      "metric": "A single command, npx rea-agents@latest setup, configures MCP and skills for multiple agents"
+    },
+    "zh-CN": {
+      "title": "REA MCP 安装教程:用 rea-agents 配置 Claude Code、Cursor 与 Codex",
+      "summary": "这是 REA 6.7.0 的安装配置指南,介绍 Node.js 版本要求、运行 npx rea-agents setup、指定不同 agent、查看 rea providers 与 capabilities,以及首次分析和故障排查。内容为工具使用教程,没有针对具体逆向目标的成果。",
+      "target": "REA(rea-agents)安装与配置",
+      "metric": "一行命令 npx rea-agents@latest setup 即可完成多个 agent 的 MCP 与技能配置"
+    }
   }
 }

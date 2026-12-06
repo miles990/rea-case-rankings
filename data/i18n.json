@@ -25693,5 +25693,50 @@
       "target": "Codex.app 26.611.62324（Electron）",
       "metric": "清点出 8 个 asar 完整性哈希矛盾的原生模块，并发现 Work Louder 键盘的硬件通信栈"
     }
+  },
+  "d-70dc41559a": {
+    "hash": "1374151dbb29",
+    "en": {
+      "title": "An introduction to reverse engineering with REA, Ghidra, and a local LLM",
+      "summary": "Issue 86 of 《黑客工具談》 focuses on AI-assisted reverse engineering that combines REA, Ghidra, and a local large language model. The excerpt contains only the title, so the actual analysis target and results are unknown.",
+      "target": "REA + Ghidra + local LLM toolchain",
+      "metric": "Local LLM paired with REA and Ghidra (title only)"
+    },
+    "zh-CN": {
+      "title": "介绍用 REA、Ghidra 与本地 LLM 做逆向工程",
+      "summary": "《黑客工具談》第 86 期的主题是结合 REA、Ghidra 与本地大语言模型进行 AI 辅助逆向工程。节选只有标题，看不到实际分析目标或成果。",
+      "target": "REA + Ghidra + 本地 LLM 工具组合",
+      "metric": "以本地 LLM 搭配 REA 与 Ghidra（仅见标题）"
+    }
+  },
+  "d-b18668000e": {
+    "hash": "4711e337b890",
+    "en": {
+      "title": "Tutorial: Set up REA for free with OpenCode and Ghidra",
+      "summary": "The video walks through installing and configuring REA for binary analysis with OpenCode, free templates, and Ghidra. It is a beginner tutorial, and the excerpt shows no concrete reverse engineering results.",
+      "target": "REA + OpenCode + Ghidra environment setup",
+      "metric": "About 120K video views"
+    },
+    "zh-CN": {
+      "title": "教程：用 OpenCode 与 Ghidra 免费搭建 REA",
+      "summary": "视频逐步演示如何安装和配置 REA，搭配 OpenCode、免费模板与 Ghidra 做二进制分析。内容属于入门教程，节选中没有展示具体的逆向成果。",
+      "target": "REA + OpenCode + Ghidra 环境配置",
+      "metric": "视频约 12 万次观看"
+    }
+  },
+  "d-57d7d9240e": {
+    "hash": "5f1648d1acc0",
+    "en": {
+      "title": "Experiment: Having Claude Code rebuild Codex in Python with REA",
+      "summary": "The author gave Claude Code only the files OpenAI Codex installs on a computer, with no source code, and asked it to rebuild Codex in Python, with plans to use REA. The result is judged by hidden tests the author wrote in advance, but the excerpt does not disclose the outcome.",
+      "target": "OpenAI Codex",
+      "metric": "Rebuild checked against pre-written hidden tests (results not given in excerpt)"
+    },
+    "zh-CN": {
+      "title": "实验：让 Claude Code 借助 REA 用 Python 重建 Codex",
+      "summary": "作者只提供 OpenAI Codex 安装到电脑上的文件，不给源代码，要求 Claude Code 用 Python 重建，并计划使用 REA。成果由作者事先写好的隐藏测试评判，但节选中未披露测试结果。",
+      "target": "OpenAI Codex",
+      "metric": "以事先写好的隐藏测试验收重建版本（节选未公布结果）"
+    }
   }
 }

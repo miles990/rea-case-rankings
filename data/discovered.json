@@ -362,6 +362,31 @@
       "scored_by": "sonnet"
     },
     {
+      "url": "https://x.com/multimax_ai/status/2129276516303573193",
+      "title": "Chinese Special Edition: 黑客工具谈，第 86 期 利用 REA + Ghidra + 本地大语言模型（LLM）进行 AI 辅助逆向工程",
+      "author": "@multimax_ai",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 79
+      },
+      "lang": "zh",
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "介紹以 REA、Ghidra 與本地 LLM 做逆向工程",
+      "summary": "《黑客工具談》第 86 期的主題是結合 REA、Ghidra 與本地大型語言模型進行 AI 輔助逆向工程。節錄只有標題，看不到實際分析目標或成果。",
+      "target": "REA + Ghidra + 本地 LLM 工具組合",
+      "metric": "以本地 LLM 搭配 REA 與 Ghidra（僅見標題）",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://note.com/rcat999/n/nf58e67514c06",
       "title": "REA x ローカルLLMでリバースエンジニアリングしてみた ～Androidアプリを解析して公式アプリから解放 XRグラス制御～｜Rcat999",
       "author": "Rcat999",
@@ -378,6 +403,31 @@
       "category": "Android",
       "status": "shipped",
       "wow": 4,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/CesarR70/status/2128709728876498996",
+      "title": "Initial Thoughts of Qwen 4 35B:  This would've been a game changer if it had it's original early October release date. Skipping the benchmar",
+      "author": "@CesarR70",
+      "date": "2026-12-04",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 95
+      },
+      "lang": "en",
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "分享用 Qwen 4 35B 跑 REA 任務的初步感想",
+      "summary": "作者以 REA 等實際任務試用 Qwen 4 35B，認為每秒 token 數不錯，但完成任務的實際耗時長得可疑。貼文是模型心得，沒有說明逆向目標或成果。",
+      "target": "Qwen 4 35B 模型",
+      "metric": "TPS 表現不錯，但任務完成總耗時偏長",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
       "scored": "2026-12-06",
       "scored_by": "sonnet"
     },
@@ -498,6 +548,31 @@
       "category": "Native / 遊戲",
       "status": "reported",
       "wow": 4,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://www.reddit.com/r/OpenaiCodex/comments/1xfh13t/noticed_that_rea_is_not_working_correctly_anymore/",
+      "title": "Noticed that REA is not working correctly anymore : r/OpenaiCodex",
+      "author": "Ok_Shoulder6866",
+      "date": "2026-10-25",
+      "source": "Reddit r/OpenaiCodex",
+      "kind": "討論",
+      "score": 5,
+      "pop": {
+        "upvotes": 5,
+        "comments": 4
+      },
+      "lang": "en",
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "回報 REA 近期更新後讓模型容易偏離任務",
+      "summary": "作者表示最近的修補版本後，使用 REA 時模型會鑽進無用的枝節。留言中有人稱 Claude 上也有同樣情況，另有人以每 10 分鐘的排程提醒讓長時間任務維持方向。內容屬使用心得，沒有附重現步驟或證據。",
+      "target": "REA 在 Codex 與 Claude 上的使用體驗",
+      "metric": "留言提出暫時解法：每 10 分鐘排程提醒代理維持任務方向",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
       "scored": "2026-12-06",
       "scored_by": "sonnet"
     },
@@ -954,6 +1029,46 @@
       "category": "Electron",
       "status": "tested",
       "wow": 3,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://youtu.be/CwduM1DsJHk",
+      "title": "How to Use REA with Ghidra and OpenCode 100% Free, Reverse Engineering Anything! Tutorial.",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": null,
+      "lang": "en",
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "教學：用 OpenCode 與 Ghidra 免費架設 REA",
+      "summary": "影片逐步示範安裝與設定 REA，搭配 OpenCode、免費範本與 Ghidra 做二進位分析。性質為入門教學，節錄中沒有呈現具體的逆向成果。",
+      "target": "REA + OpenCode + Ghidra 環境設定",
+      "metric": "影片約 12 萬次觀看",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-06",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://youtu.be/pX8Sy8Rd44U",
+      "title": "I Used REA to Clone OpenAI's Codex",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": null,
+      "lang": "en",
+      "found": "2026-12-06",
+      "relevant": true,
+      "title_zh": "實驗讓 Claude Code 以 REA 用 Python 重建 Codex",
+      "summary": "作者只提供 OpenAI Codex 安裝到電腦上的檔案、不給原始碼，要求 Claude Code 用 Python 重建，並預定使用 REA。成果由作者事先寫好的隱藏測試評判，但節錄中未揭露測試結果。",
+      "target": "OpenAI Codex",
+      "metric": "以事先寫好的隱藏測試驗收重建版本（節錄未公布結果）",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
       "scored": "2026-12-06",
       "scored_by": "sonnet"
     },
@@ -65779,6 +65894,35 @@
   "runs": [
     {
       "date": "2026-12-06",
+      "added": 5,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 257,
+        "githubCode": 46,
+        "hackerNews": 28,
+        "qiita": 53,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 162,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 10
+      },
+      "scoring": {
+        "scored": 5,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-06",
       "added": 0,
       "stats": {
         "githubShowAndTell": 19,
@@ -66649,36 +66793,7 @@
           "toClaude": 4
         }
       }
-    },
-    {
-      "date": "2026-11-23",
-      "added": 18,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 227,
-        "githubCode": 44,
-        "hackerNews": 25,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 3,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 21
-      },
-      "scoring": {
-        "scored": 14,
-        "jev": {
-          "low": 3,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 14
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-06T16:25:07.430Z"
+  "updatedAt": "2026-12-06T20:37:18.222Z"
 }

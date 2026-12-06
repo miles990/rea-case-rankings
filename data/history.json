@@ -116927,8 +116927,8 @@
     },
     {
       "date": "2026-12-06",
-      "stars": 491137,
-      "stars_delta": 1423,
+      "stars": 491312,
+      "stars_delta": 1598,
       "new": [
         "d-ddcbe7afd5",
         "d-a9ee2d1bb4",
@@ -116946,6 +116946,7 @@
         "d-9c5c9d4004",
         "d-9ddaf30427",
         "d-4cbb97530b",
+        "d-70dc41559a",
         "d-a07621e0c8",
         "d-0806ff6f85",
         "d-abb5920c6a",
@@ -116960,41 +116961,43 @@
         "d-0932180739",
         "d-f782180b4a",
         "d-53ffd114f4",
+        "d-b18668000e",
+        "d-57d7d9240e",
         "d-ba90c728f6",
         "d-52bcff8cbd",
         "d-f6e10b0b41"
       ],
       "stats": {
-        "count": 33,
+        "count": 36,
         "wow": {
-          "2": 19,
+          "2": 22,
           "3": 5,
           "4": 9
         },
         "type": {
           "case": 20,
           "news": 2,
-          "app": 5,
-          "learn": 6
+          "learn": 8,
+          "app": 6
         },
         "status": {
-          "reported": 15,
+          "reported": 18,
           "tested": 7,
           "shipped": 11
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "老遊戲逆向重建集中出現，REA 星數創新高達 491137",
-          "summary": "REA 的 GitHub 星數升到 491137，比前一個紀錄多 1423。當天最受矚目的是一則 X 貼文，作者稱用 Claude Code 搭配 REA 與 Ghidra，數小時內把三款老遊戲移植到原生 Linux。網頁上也有多篇重建案例，包括 1984 年 DOS 遊戲、魂斗羅第一關、Genesis 遊戲與 GBA 版 Aladdin 的物理參數。其中幾篇附上逐幀比對或回歸測試，也有作者如實標出尚未完成的部分，顯示重點正從「做得出來」轉向「怎麼驗證」。"
+          "headline": "老遊戲移植與重建成焦點，驗證深淺不一",
+          "summary": "當天 36 個項目中，排名前列的案例有多個是用 REA 搭配 AI agent 移植或重建老遊戲，例如有作者自述在數小時內把三款老遊戲移植成原生 Linux 版，類似做法也延伸到效率軟體復刻與裝置控制。各案例的驗證程度差很多：有人做回歸測試或逐幀比對，也有人只提供自述成果，或仍有功能缺漏，閱讀時宜分辨。REA 的 GitHub 星數達 491,312，比前一個紀錄增加 1,598。"
         },
         "en": {
-          "headline": "Retro-game reverse-engineering cases cluster as REA hits 491,137 stars",
-          "summary": "REA's GitHub stars rose to 491,137, up 1,423 from the previous record of 489,714. The most prominent item was an X post in which the author says they used Claude Code with REA and Ghidra to port three old games to native Linux within hours. Several other cases rebuilt legacy games, including a 1984 DOS title, the first stage of Contra, a Genesis game, and the physics parameters of the GBA Aladdin. A few of these included frame-by-frame comparison or regression tests, and some authors stated plainly what was unfinished, which suggests the focus is shifting from whether a rebuild is possible to how it is verified."
+          "headline": "Old-game ports lead, with uneven verification",
+          "summary": "Among the day's 36 items, several top-ranked cases use REA with AI agents to port or rebuild old games, including one author's report of moving three titles to native Linux within hours; similar methods also appear in cloning a productivity app and controlling personal hardware. Verification varies widely: some authors wrote regression tests or compared frames side by side, while others offer only their own account or still have missing features, so claims deserve different levels of trust. REA's GitHub stars reached 491,312, up 1,598 from the previous record."
         },
         "zh-CN": {
-          "headline": "老游戏逆向重建集中出现，REA 星数创新高达 491137",
-          "summary": "REA 的 GitHub 星数升到 491137，比之前的纪录多 1423。当天最受关注的是一则 X 帖子，作者称用 Claude Code 搭配 REA 与 Ghidra，数小时内把三款老游戏移植到原生 Linux。网页上也有多篇重建案例，包括 1984 年 DOS 游戏、魂斗罗第一关、Genesis 游戏与 GBA 版 Aladdin 的物理参数。其中几篇附上逐帧比对或回归测试，也有作者如实标出尚未完成的部分，显示重点正从“做得出来”转向“如何验证”。"
+          "headline": "老游戏移植与重建成焦点，验证深浅不一",
+          "summary": "当天 36 个项目中，排名靠前的案例有多个是用 REA 搭配 AI agent 移植或重建老游戏，例如有作者自述在数小时内把三款老游戏移植成原生 Linux 版，类似做法也延伸到效率软件复刻与设备控制。各案例的验证程度差别很大：有人做回归测试或逐帧比对，也有人只提供自述成果，或仍有功能缺漏，阅读时宜加以区分。REA 的 GitHub 星数达 491,312，比前一个纪录增加 1,598。"
         }
       },
       "signals": [
@@ -117005,7 +117008,7 @@
       "highlights": [
         "d-ddcbe7afd5",
         "d-10a537a214",
-        "d-7dd3197c2c"
+        "d-f058d66ed1"
       ],
       "rank": [
         "dx-ball-sound-pan",
@@ -117874,6 +117877,7 @@
         "d-15c389453c",
         "d-fad55735f3",
         "d-0e1b6a93d6",
+        "d-70dc41559a",
         "d-3c89fc3673",
         "d-64891f9c87",
         "d-4d35917a24",
@@ -118465,6 +118469,8 @@
         "d-1c53830679",
         "d-beb2070b7b",
         "d-53ffd114f4",
+        "d-b18668000e",
+        "d-57d7d9240e",
         "d-5876c3d485",
         "d-76b4858aaa",
         "d-6767dbfb4d",
@@ -118837,6 +118843,7 @@
         "d-e45e7fde23",
         "d-d384d183f5",
         "d-eb2597d4bd",
+        "d-9d81a4c06d",
         "d-3d59749598",
         "d-ac60694698",
         "d-c60240fe69",
@@ -119180,6 +119187,7 @@
         "d-1d5883af5b",
         "d-1480a7cf0c",
         "d-29abea9769",
+        "d-5be0813596",
         "d-9863d7db54",
         "d-46ff90bb4b",
         "d-b8e81b2f82",
@@ -120036,30 +120044,29 @@
     "to": "2026-12-06",
     "text": {
       "zh-TW": {
-        "headline": "老軟體重建升溫，驗證證據成為 REA 生態的真正門檻",
-        "summary": "本週 REA 星數從 483,602 升到 491,137，每天約增加 1,000 到 1,400。週初的亮點多是展示型成果，例如 Saturn《Bug Too!》移植與 V100 驅動逆向。12 月 1 日與 4 日則出現大量整合、桌面前端與技能包，工具生態擴張，但真正的分析成果很少。後半週的重心轉向可驗證的老軟體重建，例如 DX-Ball 音效 3,205 筆案例全數吻合，以及 12 月 6 日附逐幀比對或回歸測試的多款老遊戲。12 月 2 日的成本對照（REA 加技能 3.36 美元得 75/75，無外掛 2.21 美元得 67/75，不用 REA 的 Claude 也有四項成功）顯示 REA 的優勢有限，因此驗證與誠實評分成為最常出現的主題（6 天）。",
-        "watch": "接下來可留意老遊戲重建案例是否繼續附上逐幀比對與回歸測試，因為能提供可重現證據的工具、測試框架與啟動器（如 Rust 的 REA Launcher SDK）目前仍有空間。nvdriver 的授權與「clean room」說法矛盾也值得追蹤。評估 REA 相關工具時，可參考 12 月 2 日那組成本與分數對照，不要只看自述。"
+        "headline": "REA 熱度續升，勝負關鍵轉向可驗證成果",
+        "summary": "週初焦點是 Saturn 遊戲移植與大量周邊整合，顯示 REA 正從單一工具擴展為可嵌入其他工具鏈的元件，但真正的分析成果仍少。週中起出現較扎實的檢驗，例如 nvdriver 清點與成本對照；其中一組無外掛得 67/75，REA MCP 加技能得 75/75 但花費較高，可見優勢要看任務與成本。後半週老遊戲移植與軟體復刻升溫，DX-Ball 音效重建以 3,205 筆案例與原版全數吻合，樹立了較清楚的證據標準。同時 IDM 與效率軟體的復刻顯示客戶端功能更容易被仿製，但各案例驗證深淺差很多，不宜把自述當成果。",
+        "watch": "可優先嘗試做驗證層：把差分測試、位元組或逐幀比對、未解項目（unknowns）清單包成可重用的報告工具。老遊戲移植值得追蹤是否公開可重現步驟與回歸測試；若要採用 REA，先拿自己的小型任務比較有無外掛的正確率與花費。復刻或移植前也應確認授權，nvdriver 的授權與「clean room」說法矛盾就是警訊。"
       },
       "en": {
-        "headline": "Legacy software rebuilds rise; verifiable evidence is now the real bar for the REA ecosystem",
-        "summary": "REA's stars climbed from 483,602 to 491,137 this week, roughly 1,000–1,400 per day. Early highlights were showcase results such as the Saturn Bug Too! port and the V100 driver reverse engineering. On Dec 1 and Dec 4 a wave of integrations, desktop front ends and skill packs appeared, so the ecosystem widened while real analysis results stayed scarce. The second half of the week shifted toward verifiable legacy rebuilds: the DX-Ball audio rebuild matched all 3,205 cases, and on Dec 6 several old-game rebuilds came with frame-by-frame comparisons or regression tests. The Dec 2 cost comparisons (REA with skills $3.36 for 75/75 vs. $2.21 for 67/75 without plugins, and a Claude run without REA succeeding on four items) show REA's edge is limited, which is why verification and honest grading was the most frequent theme (6 days).",
-        "watch": "Watch whether old-game rebuilds keep shipping with frame-by-frame comparisons and regression tests. Tooling that supplies reproducible evidence, such as test harnesses and launchers like the Rust REA Launcher SDK, still looks like open ground. The contradiction between nvdriver's licensing and its 'clean room' claim is also worth tracking. When evaluating REA-related tools, use the Dec 2 cost and score comparisons as a yardstick rather than relying on self-reported claims."
+        "headline": "REA keeps growing; proof is now what sets work apart",
+        "summary": "The week opened with a Saturn game port and a wave of add-ons, showing REA expanding from a single tool into a component embedded in other toolchains, while real analysis results stayed scarce. Midweek brought harder scrutiny, including an nvdriver audit and cost comparisons: in one, a no-plugin run scored 67/75, while REA MCP plus skills scored 75/75 at a higher cost, so the benefit depends on the task and budget. Later, legacy game ports and software rebuilds gained momentum, and the DX-Ball audio reconstruction set a clearer evidence bar by matching the original on all 3,205 cases. Clones of IDM and productivity software also suggest client-side features are getting easier to copy, though verification depth varies widely and self-reports should not be treated as results.",
+        "watch": "A promising opening is a verification layer: reusable reports combining differential tests, byte or frame comparisons, and a list of remaining unknowns. Watch whether legacy game ports publish reproducible steps and regression tests, and before adopting REA, compare accuracy and cost with and without it on a small task of your own. Check licensing before cloning or porting, since the conflict between nvdriver's licensing and its \"clean room\" claim is a warning sign."
       },
       "zh-CN": {
-        "headline": "老软件重建升温，验证证据成为 REA 生态的真正门槛",
-        "summary": "本周 REA 星数从 483,602 升到 491,137，每天约增加 1,000 到 1,400。周初的亮点多是展示型成果，例如 Saturn《Bug Too!》移植与 V100 驱动逆向。12 月 1 日与 4 日则出现大量集成、桌面前端与技能包，工具生态扩张，但真正的分析成果很少。后半周的重心转向可验证的老软件重建，例如 DX-Ball 音效 3,205 个案例全部吻合，以及 12 月 6 日附逐帧比对或回归测试的多款老游戏。12 月 2 日的成本对照（REA 加技能 3.36 美元得 75/75，无插件 2.21 美元得 67/75，不用 REA 的 Claude 也有四项成功）显示 REA 的优势有限，因此验证与诚实评分成为最常出现的主题（6 天）。",
-        "watch": "接下来可留意老游戏重建案例是否继续附上逐帧比对与回归测试，因为能提供可复现证据的工具、测试框架与启动器（如 Rust 的 REA Launcher SDK）目前仍有空间。nvdriver 的授权与「clean room」说法矛盾也值得跟踪。评估 REA 相关工具时，可参考 12 月 2 日那组成本与分数对照，不要只看自述。"
+        "headline": "REA 热度续升，胜负关键转向可验证成果",
+        "summary": "周初焦点是 Saturn 游戏移植与大量周边集成，显示 REA 正从单一工具扩展为可嵌入其他工具链的组件，但真正的分析成果仍少。周中起出现更扎实的检验，例如 nvdriver 清点与成本对照；其中一组无插件得 67/75，REA MCP 加技能得 75/75 但花费更高，可见优势要看任务与成本。后半周老游戏移植与软件复刻升温，DX-Ball 音效重建以 3,205 个用例与原版全部吻合，树立了更清晰的证据标准。同时 IDM 与效率软件的复刻显示客户端功能更容易被仿制，但各案例验证深浅差别很大，不宜把自述当成果。",
+        "watch": "可优先尝试做验证层：把差分测试、字节或逐帧比对、未解项目（unknowns）清单打包成可复用的报告工具。老游戏移植值得关注是否公开可复现步骤与回归测试；若要采用 REA，先拿自己的小型任务比较有无插件的正确率与花费。复刻或移植前也应确认授权，nvdriver 的授权与“clean room”说法矛盾就是警讯。"
       }
     },
     "rising": [
-      "C",
       "B",
+      "C",
       "A"
     ],
     "fading": [
       "D",
-      "F",
-      "E"
+      "F"
     ],
     "tally": {
       "A": 3,

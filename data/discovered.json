@@ -1,6 +1,303 @@
 {
-  "updated": "2026-12-05",
+  "updated": "2026-12-06",
   "items": [
+    {
+      "url": "https://github.com/doimty/minis-ish",
+      "title": "doimty/minis-ish: ish (Alpine aarch64) add-ons for Minis Root: AOJIT images, Frida client, REA",
+      "author": "doimty",
+      "date": "2026-12-05",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/MOT1209/KINGAGENTCODE",
+      "title": "MOT1209/KINGAGENTCODE: KingAgent — AI coding desktop by Alking.ai, with REA reverse engineering built in",
+      "author": "MOT1209",
+      "date": "2026-12-05",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/suncat54/dsh-peel",
+      "title": "suncat54/dsh-peel: White-hat authorized-assessment workbench: fail-closed scope guard, hash-chained audit ledger, evidence-backed probes, scan, built-in RE, origin/WAF/cluster, Scrapling & REA bridges.",
+      "author": "suncat54",
+      "date": "2026-12-05",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 2,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/Altirix/nix-packages",
+      "title": "Altirix/nix-packages: Nix packages for the homelab: KiCad, REA and MCP servers",
+      "author": "Altirix",
+      "date": "2026-12-05",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://bsky.app/profile/openpicking.bsky.social/post/3n3xj3ap3jq2e",
+      "title": "🎉 morluto/rea just passed 490k stars.",
+      "author": "openpicking.bsky.social",
+      "date": "2026-12-05",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AIVibecode/status/2129205296341844079",
+      "title": "من باب التعلم قررت أجرب أسوي له هندسة عكسية. فيه مكتبة اسمها REA (Reverse Engineer Anything) تساعد الـ AI Agent على فحص المواقع من الداخل. ا",
+      "author": "@AIVibecode",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 144,
+      "pop": {
+        "likes": 144,
+        "views": 8624
+      },
+      "lang": "ar",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://x.com/multimax_ai/status/2129109511579549979",
+      "title": "Reversing stock compiled Ollama with REA + #Ghidra + a local Ai LLM. Using local LLM, then coded Ollama in Rust without source code and just",
+      "author": "@multimax_ai",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 101
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://x.com/Rcat999/status/2129092011353665848",
+      "title": "遅ればせながら、#REA 試しました。 REA x ローカルLLMでリバースエンジニアリングしてみた ～Androidアプリを解析して公式アプリから解放 XRグラス制御～｜Rcat999 @Rcat999 https://note.com/rcat999/n/nf58e67514",
+      "author": "@Rcat999",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 138
+      },
+      "lang": "ja",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://x.com/alroy_zhang/status/2129082404795277657",
+      "title": "Method: REA (morluto/rea) — npx rea-agents setup took 36s, then analyze-javascript-application on ScreenBench src/mcp.js + server.js + proje",
+      "author": "@alroy_zhang",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 6
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://x.com/alroy_zhang/status/2129081732276408514",
+      "title": "A 489k-star agent claims to reverse-engineer anything. I pointed it at an app I'd never read. In 24s it traced one feature, keypress to data",
+      "author": "@alroy_zhang",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 16
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://x.com/fourj_x/status/2129076495146795289",
+      "title": "REA finally finished a run on attempt 7: 1/3. A 488K-star reverse engineering MCP with 274 tools. On my machine only open_binary and objdump",
+      "author": "@fourj_x",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 38
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://note.com/rcat999/n/nf58e67514c06",
+      "title": "REA x ローカルLLMでリバースエンジニアリングしてみた ～Androidアプリを解析して公式アプリから解放 XRグラス制御～｜Rcat999",
+      "author": "Rcat999",
+      "date": "2026-12-04",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ja",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://www.d9bl.com/article/i-let-ai-reverse-engineer-a-gba-rom-it-found-the-gravity-not-the-jump-4ilo",
+      "title": "我让 AI 逆向 GBA ROM，它找到了重力却没找到跳跃 - d9bl",
+      "author": "🧑‍💻 zhirenhun 一个热爱技术的程序员，喜欢分享前沿AI知识和开发经验。",
+      "date": "2026-11-09",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeCode/comments/1xbwtzl/so_i_tested_the_rea_repo_its_very_mid/",
+      "title": "So i tested the REA repo: ITS VERY MID : r/ClaudeCode",
+      "author": "ExamImmediate8956",
+      "date": "2026-10-21",
+      "source": "Reddit r/ClaudeCode",
+      "kind": "討論",
+      "score": 2,
+      "pop": {
+        "upvotes": 2,
+        "comments": 13
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://reamcp.dev/ja/cases/this-ai-agent-reverse-engineered-my-game-in-minutes-cda5e1",
+      "title": "このAIエージェントが私のゲームを数分でリバースエンジニアリングした！ — REA 活用事例｜ゲームMod・相互運用 · REA MCP",
+      "author": "RGSecurityTeam",
+      "date": "2026-10-20",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ja",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://note.com/jimu_ai_lab/n/n095dd1167209",
+      "title": "「REA」このツールは世の中を変えてしまうんじゃないだろうか。｜コメダ｜海外AIを先取りして届ける人",
+      "author": "コメダ｜海外AIを先取りして届ける人",
+      "date": "2026-10-18",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ja",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://jishuzhan.net/article/2111404105185124354",
+      "title": "我用 REA 逆向了付费颜色 APP，结果很意外！ - 技术栈",
+      "author": "jishuzhan.net",
+      "date": "2026-10-17",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://www.reddit.com/r/SATNA_PROJECT/comments/1x7ijrf/claude_rea_a_specfirst_workflow_for_rebuilding/",
+      "title": "Claude + REA: a spec-first workflow for rebuilding software features without copying the original code : r/SATNA_PROJECT",
+      "author": "ZookeepergameMost817",
+      "date": "2026-10-16",
+      "source": "Reddit r/SATNA_PROJECT",
+      "kind": "討論",
+      "score": 1,
+      "pop": {
+        "upvotes": 1,
+        "comments": 0
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://blog.zhoujun.dev/article/rea-reverse-engineer-anything/",
+      "title": "一周 15 万 Star 的 REA：让 Agent 逆向一切的开源 MCP Server | 尘世栈帧",
+      "author": "Stack Frame",
+      "date": "2026-10-15",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://rea-reverse.com/getting-started-rea-mcp/",
+      "title": "REA MCP Setup: Install rea-agents for Claude Code, Cursor and Codex | rea-reverse",
+      "author": "rea-reverse.com",
+      "date": "2026-10-13",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/Wanfeng1028/muse",
+      "title": "Wanfeng1028/muse: A dedicated workspace for Muse to build and ship projects.",
+      "source": "GitHub",
+      "found": "2026-12-06",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/1ZgBBtqwTkM",
+      "title": "El Secreto para Clonar Software Exitoso 👨‍💻 | Reverse Engineer Anything (REA)",
+      "author": "Alvaro Sicilia",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 2942,
+      "lang": "es",
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://www.waytoagi.com/kb/ai-coding/rea-codex-dino-tutorial",
+      "title": "REA 保姆级上手教程：Codex 逆向恐龙游戏实操案例 · 通往 AGI 之路",
+      "author": "waytoagi.com",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://aipmandy.github.io/rea-guide-cn/",
+      "title": "REA 逆向万物·保姆级攻略｜AI 酋长 Andy",
+      "author": "AI 酋长 Andy",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-06"
+    },
     {
       "url": "https://github.com/thierryg/REA-engineering-reverse",
       "title": "thierryg/REA-engineering-reverse: PRésentation of the univers rea engineering reverse tool",
@@ -319,15 +616,6 @@
       "scored_by": "jev"
     },
     {
-      "url": "https://x.com/RoundtableSpace/status/2126953056864759977",
-      "title": "Someone built a tool that reverse-engineers a game, rebuilds it in any engine, and proves the copy plays exactly the sam",
-      "source": "X",
-      "found": "2026-12-05",
-      "relevant": false,
-      "scored": "2026-12-05",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/HermesAgentTips/status/2126526538434920565",
       "title": "HAND HERMES A SOFTWARE. LET IT REVERSE ENGINEER IT FOR YOU. The Hermes plugin REA plugs 207 reverse engineering tools into your agent. What ",
       "author": "@HermesAgentTips",
@@ -357,6 +645,15 @@
       "kind": "文章",
       "lang": "zh",
       "found": "2026-12-05"
+    },
+    {
+      "url": "https://x.com/RoundtableSpace/status/2126953056864759977",
+      "title": "Someone built a tool that reverse-engineers a game, rebuilds it in any engine, and proves the copy plays exactly the sam",
+      "source": "X",
+      "found": "2026-12-05",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/gilgoldstein/status/2128744612571259182",
@@ -869,15 +1166,6 @@
       "found": "2026-12-03"
     },
     {
-      "url": "https://x.com/mathiasonea/status/2128307947377918082",
-      "title": "So yesterday I started implementing the first one with Laravel Rust: A small little CRM with quotation and invoicing bak",
-      "source": "X",
-      "found": "2026-12-03",
-      "relevant": false,
-      "scored": "2026-12-05",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/GaoXiaoxiao2022/status/2128280243266101416",
       "title": "原来世界顶级大厂 Google，骨子里也是个草台班子。  最近有人扒了一下 Google Antigravity 的启动逻辑，直接看笑了：它确实会严格检测账号所属的国家地区，但这个核心校验，竟然是直接写在客户端本地的。  拿 REA 简单逆向一下，把 Go 二进制里的判断代码一改",
       "author": "@GaoXiaoxiao2022",
@@ -1203,15 +1491,6 @@
       "scored_by": "jev"
     },
     {
-      "url": "https://x.com/AkitaOnRails/status/2127882363153645710",
-      "title": "Andei brincando bastante de launchers, decomp/recomp de games e finalmente documentei o que aprendi até agora:  \"Como fa",
-      "source": "X",
-      "found": "2026-12-03",
-      "relevant": false,
-      "scored": "2026-12-05",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/QuixiAI/status/2126428149378388330",
       "title": "QuixiAI/nvdriver Trying to use V100s and discovered I can't use the open nvidia drivers. that set off alarm bells. Why would they restrict i",
       "author": "@QuixiAI",
@@ -1300,6 +1579,24 @@
       "wow": 2,
       "scored": "2026-12-03",
       "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/mathiasonea/status/2128307947377918082",
+      "title": "So yesterday I started implementing the first one with Laravel Rust: A small little CRM with quotation and invoicing bak",
+      "source": "X",
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AkitaOnRails/status/2127882363153645710",
+      "title": "Andei brincando bastante de launchers, decomp/recomp de games e finalmente documentei o que aprendi até agora:  \"Como fa",
+      "source": "X",
+      "found": "2026-12-03",
+      "relevant": false,
+      "scored": "2026-12-05",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/nencheppanpoo/status/2128333340134809994",
@@ -64596,6 +64893,37 @@
   ],
   "runs": [
     {
+      "date": "2026-12-06",
+      "added": 24,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 248,
+        "githubCode": 46,
+        "hackerNews": 28,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 162,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 7
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 2,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 48
+        },
+        "failed": 48,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
       "date": "2026-12-05",
       "added": 1,
       "stats": {
@@ -65465,36 +65793,7 @@
           "toClaude": 9
         }
       }
-    },
-    {
-      "date": "2026-11-21",
-      "added": 31,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 238,
-        "githubCode": 45,
-        "hackerNews": 29,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 3,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 162,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 30
-      },
-      "scoring": {
-        "scored": 19,
-        "jev": {
-          "low": 10,
-          "irrelevant": 2,
-          "errors": 0,
-          "toClaude": 19
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-05T04:38:41.294Z"
+  "updatedAt": "2026-12-06T00:24:21.543Z"
 }

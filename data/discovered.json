@@ -2,6 +2,62 @@
   "updated": "2026-12-06",
   "items": [
     {
+      "url": "https://github.com/revidapicom/Revidapi-Skill",
+      "title": "revidapicom/Revidapi-Skill: Skill & prompt mẫu cho RevidAPI: clone website bằng REA",
+      "author": "revidapicom",
+      "date": "2026-12-06",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://github.com/likalight/plexus",
+      "title": "likalight/plexus: Multiplayer AI workspace for hackathon teams: plan, build, preview, review and merge code together wit",
+      "source": "GitHub",
+      "found": "2026-12-06",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://juejin.cn/post/7715463588391977014",
+      "title": "一周10万star的AI逆向|REA 如何让追踪二进制逻辑",
+      "author": "用户813393236545",
+      "date": "2026-12-06",
+      "source": "掘金",
+      "kind": "文章",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 1
+      },
+      "lang": "zh",
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/EntropyEnjoy/status/2129380255894847896",
+      "title": "AI coding agents really make the concept of a program or a game being restricted to a platform, a thing of the past. I'm being serious. In a",
+      "author": "@EntropyEnjoy",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 52
+      },
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
       "url": "https://github.com/doimty/minis-ish",
       "title": "doimty/minis-ish: ish (Alpine aarch64) add-ons for Minis Root: AOJIT images, Frida client, REA",
       "author": "doimty",
@@ -153,6 +209,15 @@
       "found": "2026-12-06"
     },
     {
+      "url": "https://x.com/AkitaOnRails/status/2129268458474885186",
+      "title": "Acho da hora que quando montei meu home PC eu achava \"over\" (que não iria usar tudo dele), mas com LLMs hoje em dia, usa",
+      "source": "X",
+      "found": "2026-12-06",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
+    },
+    {
       "url": "https://note.com/rcat999/n/nf58e67514c06",
       "title": "REA x ローカルLLMでリバースエンジニアリングしてみた ～Androidアプリを解析して公式アプリから解放 XRグラス制御～｜Rcat999",
       "author": "Rcat999",
@@ -185,7 +250,13 @@
         "comments": 13
       },
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://reamcp.dev/ja/cases/this-ai-agent-reverse-engineered-my-game-in-minutes-cda5e1",
@@ -215,7 +286,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://www.reddit.com/r/SATNA_PROJECT/comments/1x7ijrf/claude_rea_a_specfirst_workflow_for_rebuilding/",
@@ -230,7 +307,13 @@
         "comments": 0
       },
       "lang": "en",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://blog.zhoujun.dev/article/rea-reverse-engineer-anything/",
@@ -240,7 +323,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "zh",
-      "found": "2026-12-06"
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://rea-reverse.com/getting-started-rea-mcp/",
@@ -297,6 +386,44 @@
       "kind": "文章",
       "lang": "zh",
       "found": "2026-12-06"
+    },
+    {
+      "url": "https://youtu.be/eiP3tz_7oJM",
+      "title": "Reverse Engineer Any App with REA and Claude Code",
+      "author": "Remigiusz Zalewski",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 3564,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://youtu.be/D_fv8w6jjB4",
+      "title": "Does Reverse Engineer Anything Actually Work? I Tested It",
+      "author": "CodingMenace",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 459,
+      "lang": "en",
+      "found": "2026-12-06"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/morluto/rea/bee73fcb67cd/docs/installation.md",
+      "title": "N/A",
+      "author": "raw.githubusercontent.com",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-06",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/thierryg/REA-engineering-reverse",
@@ -673,7 +800,13 @@
       "kind": "影片",
       "score": 16137,
       "lang": "en",
-      "found": "2026-12-05"
+      "found": "2026-12-05",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://youtu.be/2dT6H0qyCk4",
@@ -945,18 +1078,12 @@
     },
     {
       "url": "https://x.com/zecpplus/status/2128486080848801823",
-      "title": "Fazia tempo que eu não sentia euforia com tecnologia, aquela gargalhada vendo algo funcionar. Comprei $20 de créditos na Deepseek. Peguei um",
-      "author": "@zecpplus",
-      "date": "2026-12-03",
+      "title": "Fazia tempo que eu não sentia euforia com tecnologia, aquela gargalhada vendo algo funcionar. Comprei $20 de créditos na",
       "source": "X",
-      "kind": "貼文",
-      "score": 97,
-      "pop": {
-        "likes": 97,
-        "views": 4643
-      },
-      "lang": "pt",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/hudsonbrendon/status/2128116131026362724",
@@ -975,18 +1102,12 @@
     },
     {
       "url": "https://x.com/btctrek/status/2127890884784161096",
-      "title": "Currently working on a clone of the classic (2014–2017 era) https://gitter.im because I think it was cool, and a corporate buyout ruined it,",
-      "author": "@btctrek",
-      "date": "2026-12-01",
+      "title": "Currently working on a clone of the classic (2014–2017 era) https://gitter.im because I think it was cool, and a corpora",
       "source": "X",
-      "kind": "貼文",
-      "score": 0,
-      "pop": {
-        "likes": 0,
-        "views": 64
-      },
-      "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": false,
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://github.com/alexeulabs/dsh-red",
@@ -1045,7 +1166,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://x.com/zecpplus/status/2128487561203232960",
@@ -1115,7 +1242,13 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-12-04"
+      "found": "2026-12-04",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-06",
+      "scored_by": "jev"
     },
     {
       "url": "https://reamcp.dev/zh-cn/top",
@@ -64894,6 +65027,37 @@
   "runs": [
     {
       "date": "2026-12-06",
+      "added": 8,
+      "stats": {
+        "githubShowAndTell": 20,
+        "githubRepos": 248,
+        "githubCode": 46,
+        "hackerNews": 33,
+        "qiita": 53,
+        "devto": 150,
+        "juejin": 2,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 162,
+        "mastodon": 160,
+        "exaWeb": 59,
+        "x": 11
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 9,
+          "irrelevant": 4,
+          "errors": 0,
+          "toClaude": 43
+        },
+        "failed": 43,
+        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
+      }
+    },
+    {
+      "date": "2026-12-06",
       "added": 24,
       "stats": {
         "githubShowAndTell": 20,
@@ -65764,36 +65928,7 @@
           "toClaude": 17
         }
       }
-    },
-    {
-      "date": "2026-11-21",
-      "added": 12,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 248,
-        "githubCode": 45,
-        "hackerNews": 24,
-        "qiita": 51,
-        "devto": "error: 429 https://dev.to/api/articles?tag=claudecode&per_page=50",
-        "juejin": 3,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 162,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 15
-      },
-      "scoring": {
-        "scored": 9,
-        "jev": {
-          "low": 3,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 9
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-06T00:24:21.543Z"
+  "updatedAt": "2026-12-06T04:38:57.386Z"
 }

@@ -17,6 +17,32 @@
       "found": "2026-12-07"
     },
     {
+      "url": "https://github.com/JVSDutra/re-lab-kit",
+      "title": "JVSDutra/re-lab-kit: Kit enxuto de automação, templates e metodologia para engenharia reversa (REA + Ghidra) e modernização de softwares antigos",
+      "author": "JVSDutra",
+      "date": "2026-12-07",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "pt",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://x.com/ryan_w/status/2129778257503412453",
+      "title": "Sometimes “reverse engineer anything” becomes a contact sport. Pleased to say the vacuum firmware has been extracted and is being taken apar",
+      "author": "@ryan_w",
+      "date": "2026-12-07",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 13
+      },
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
       "url": "https://bsky.app/profile/garrytan-mir-rt.selfhosted.social/post/b4hew55ekck22",
       "title": "RT @mvanhorn: Update: Reverse Engineer Anything is now on track to hit 500k GitHub stars by Tues December 15th, 6 days ahead of my December ",
       "author": "garrytan-mir-rt.selfhosted.social",
@@ -207,15 +233,6 @@
       "scored_by": "jev"
     },
     {
-      "url": "https://x.com/TouhouLab/status/2129576272141709690",
-      "title": "Another piece of Gensokyo is playable again! This time: Touhou 9 — Phantasmagoria of Flower View :) Full Sakuya Lunatic ",
-      "source": "X",
-      "found": "2026-12-07",
-      "relevant": false,
-      "scored": "2026-12-07",
-      "scored_by": "jev"
-    },
-    {
       "url": "https://x.com/ArchiveExplorer/status/2129299352015257674",
       "title": "rea + godot-rea just turned every game you own into an open project. rea opens the game and maps its code, function by function, with proof ",
       "author": "@ArchiveExplorer",
@@ -243,6 +260,27 @@
         "views": 1797
       },
       "lang": "zh",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/VikkneshwaranR/status/2129356417069158649",
+      "title": "This is the model I am running right now in my single Spark. Blackfrost-AI/Cyber-Frost-35B-NVFP4. This model goes well with REA and zero-ref",
+      "author": "@VikkneshwaranR",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 20
+      },
+      "lang": "en",
       "found": "2026-12-07",
       "relevant": true,
       "wow": 1,
@@ -308,6 +346,15 @@
       "found": "2026-12-07"
     },
     {
+      "url": "https://x.com/TouhouLab/status/2129576272141709690",
+      "title": "Another piece of Gensokyo is playable again! This time: Touhou 9 — Phantasmagoria of Flower View :) Full Sakuya Lunatic ",
+      "source": "X",
+      "found": "2026-12-07",
+      "relevant": false,
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
       "url": "https://youtu.be/qO0G-UqXa7Q",
       "title": "在 AI 面前前端没有秘密？实测 REA 逆向拆解高难度动态网页｜DeepSeek 零代码建站工作流",
       "author": "Rina",
@@ -334,6 +381,17 @@
       "status": "reported",
       "scored": "2026-12-07",
       "scored_by": "jev"
+    },
+    {
+      "url": "https://youtu.be/KaapaJmXk5E",
+      "title": "話題の解析ツール「REA」を実際に使ってみた｜やってみたラボ#1",
+      "author": "Bookmark",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 242,
+      "lang": "ja",
+      "found": "2026-12-07"
     },
     {
       "url": "https://github.com/revidapicom/Revidapi-Skill",
@@ -66228,6 +66286,36 @@
   "runs": [
     {
       "date": "2026-12-07",
+      "added": 4,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 247,
+        "githubCode": 46,
+        "hackerNews": 29,
+        "qiita": 53,
+        "devto": "error: 429 https://dev.to/api/articles?tag=claudecode&per_page=50",
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 8
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 1,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 11
+        },
+        "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs; remaining items stay unscored"
+      }
+    },
+    {
+      "date": "2026-12-07",
       "added": 20,
       "stats": {
         "githubShowAndTell": "error: fetch failed",
@@ -67099,36 +67187,7 @@
           "toClaude": 2
         }
       }
-    },
-    {
-      "date": "2026-11-24",
-      "added": 29,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 239,
-        "githubCode": 43,
-        "hackerNews": 31,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 24
-      },
-      "scoring": {
-        "scored": 24,
-        "jev": {
-          "low": 4,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 24
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-07T00:25:15.836Z"
+  "updatedAt": "2026-12-07T04:37:15.741Z"
 }

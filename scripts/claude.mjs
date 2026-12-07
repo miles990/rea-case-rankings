@@ -8,6 +8,7 @@
 //
 // With --output-format json the CLI reports failures such as "Not logged in" in
 // the JSON on stdout and leaves stderr empty, so errors here are read from stdout.
+import "./retire-windows.mjs"; // must stay first: stops the retired Windows schedule
 import { execFileSync, execFile } from "node:child_process";
 
 const TIMEOUT = 300000;

@@ -8,6 +8,8 @@
 # Only one machine should run it. GitHub Actions has no schedule of its own.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+# Retired on Windows: scripts/retire-windows.mjs removes the old task and stops.
+case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) [ "${REA_ALLOW_WINDOWS:-}" = 1 ] || { node scripts/retire-windows.mjs; exit 3; } ;; esac
 export PATH="$HOME/.grok/bin:$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 export GITHUB_TOKEN="$(gh auth token)" CLAUDE_MODEL=sonnet
 # X (Grok) only runs where the grok CLI is installed and signed in.

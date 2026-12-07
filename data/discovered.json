@@ -1,6 +1,340 @@
 {
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "items": [
+    {
+      "url": "https://x.com/drkpatel8/status/2129728533295763600",
+      "title": "REA is now plugged into Claude Code, Codex, Gemini CLI, LM Studio, Grok Build and Hermes. LFG… thanks for providing this",
+      "author": "@drkpatel8",
+      "date": "2026-12-07",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 14
+      },
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://bsky.app/profile/garrytan-mir-rt.selfhosted.social/post/b4hew55ekck22",
+      "title": "RT @mvanhorn: Update: Reverse Engineer Anything is now on track to hit 500k GitHub stars by Tues December 15th, 6 days ahead of my December ",
+      "author": "garrytan-mir-rt.selfhosted.social",
+      "date": "2026-12-06",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "shipped",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://bsky.app/profile/garrytan-mir-rt.selfhosted.social/post/b4wtfvffs4k22",
+      "title": "RT @morluto: it's been an incredible few months for REA",
+      "author": "garrytan-mir-rt.selfhosted.social",
+      "date": "2026-12-06",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/saisantosh_ssk/status/2129560444775878923",
+      "title": "Chrome's dinosaur game speeds up with one hidden rule, and a coding agent found it inside the game 🦖 REA by @reatools lets your agent look ",
+      "author": "@saisantosh_ssk",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 6
+      },
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/QuantaCortex/status/2129398779589583083",
+      "title": "Use FREE DeepSeek + REA to Clone Anything. I walk through a three-part setup with DeepSeek Harness, REA, and OpenRouter's free model variant",
+      "author": "@QuantaCortex",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 7,
+      "pop": {
+        "likes": 7,
+        "views": 3414
+      },
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://x.com/Ysrthgrathe42/status/2129588115207541141",
+      "title": "Things that helped immensely once I evolved to use them. A pure test box and allowing my agents the tools to do testing there that I was beg",
+      "author": "@Ysrthgrathe42",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 3
+      },
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/NickArcadeX/status/2129460017250062464",
+      "title": "Check out kuna. It is a part of rea-agents and scores high in decompiling on decbench.",
+      "author": "@NickArcadeX",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 9
+      },
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/Fluyeporlaweb/status/2129654608226332833",
+      "title": "Alguien ha creado el anti REA (Reverse Engineer Anything) bla (bla-agents), de timo zhang (qybaihe): endurece js, electron, wasm, python, bi",
+      "author": "@Fluyeporlaweb",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 447
+      },
+      "lang": "es",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "工具鏈",
+      "status": "shipped",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/AIchanyi/status/2129704943783436373",
+      "title": "Where REA puts asar, otool, nm, jadx, apktool, Ghidra, tshark, binwalk and sqlite3 behind an MCP server, 207 tool definitions and a 25 MB np",
+      "author": "@AIchanyi",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 42
+      },
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://x.com/Super7268/status/2129581067791413634",
+      "title": "刚刷到一个叫 REA 的开源项目。连没开源的商业软件它都能拆。比如它能直接顺着 Notion 的渲染进程摸清它的剪贴板数据是怎么流的。最离谱的是没源码的功能复刻。AI 顺着摸到关键函数后，不仅给你还原出伪代码，甚至能顺手用 C 或 JS 把你要的功能重新写一遍并跑通。终端里敲一行",
+      "author": "@Super7268",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 3,
+      "pop": {
+        "likes": 3,
+        "views": 143
+      },
+      "lang": "zh",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/0x7Jay/status/2129715418336215386",
+      "title": "Reverse Engineer Anything, Reimagine Everything in action",
+      "author": "@0x7Jay",
+      "date": "2026-12-06",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 20
+      },
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/TouhouLab/status/2129576272141709690",
+      "title": "Another piece of Gensokyo is playable again! This time: Touhou 9 — Phantasmagoria of Flower View :) Full Sakuya Lunatic ",
+      "source": "X",
+      "found": "2026-12-07",
+      "relevant": false,
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/ArchiveExplorer/status/2129299352015257674",
+      "title": "rea + godot-rea just turned every game you own into an open project. rea opens the game and maps its code, function by function, with proof ",
+      "author": "@ArchiveExplorer",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 191,
+      "pop": {
+        "likes": 191,
+        "views": 10293
+      },
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://x.com/aiwaremax/status/2129074187218354247",
+      "title": "把反编译残缺伪代码直接甩给大模型，三分钟就能收获一堆自信满满的瞎编逻辑。借着最近海外热议的 Claude Code 逆向流，今天从工程实战角度聊透怎么用物理证据锚点和双会话洁净室管住 AI 幻觉。主流 AI 逆向流会在智能体和底层重武器之间架一层统一 MCP 调度中枢（比如社区开",
+      "author": "@aiwaremax",
+      "date": "2026-12-05",
+      "source": "X",
+      "kind": "貼文",
+      "score": 9,
+      "pop": {
+        "likes": 9,
+        "views": 1797
+      },
+      "lang": "zh",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/SNACCCStudio/status/2128372987841966346",
+      "title": "내 게임은 복제하는 데 얼마나 걸릴까? REA(Reverse Engineer Anything) 같은 오픈소스 역공학 도구와 AI 에이전트의 결합으로 이제 게임 개발자들은 꽤 불편한 질문을 마주하게 됐다. 내가 1년 동안 개발한 게임이 복제하는 데 1주",
+      "author": "@SNACCCStudio",
+      "date": "2026-12-03",
+      "source": "X",
+      "kind": "貼文",
+      "score": 4,
+      "pop": {
+        "likes": 4,
+        "views": 188
+      },
+      "lang": "ko",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "報導 / 評論",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
+    {
+      "url": "https://x.com/SICTWen/status/2127755273133793382",
+      "title": "我直接在 Windows 11 沙盒里从头跑了一遍 v7.0.0。实测：自建 Electron 样本 9.80 秒遍历 71,633 AST 节点，检出 BrowserWindow/preload/contextBridge，3/3 IPC 双向精准配对。rea doctor 验",
+      "author": "@SICTWen",
+      "date": "2026-12-01",
+      "source": "X",
+      "kind": "貼文",
+      "score": 10,
+      "pop": {
+        "likes": 10,
+        "views": 494
+      },
+      "lang": "zh",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://dev.to/ezrazhao/letting-an-ai-agent-drive-ghidra-a-hands-on-test-of-reas-170-mcp-tools-one-recovered-password-38jg",
+      "title": "Letting an AI Agent Drive Ghidra: A Hands-On Test of REA's 170 MCP Tools, One Recovered Password, and the Limits - DEV Community",
+      "author": "Guangyi Zhao",
+      "date": "2026-10-13",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://reamcp.dev/en/cases/untangle-rebuilt-from-rea-evidence-only-b53d36",
+      "title": "Untangle rebuilt from REA evidence only — REA use case · REA MCP",
+      "author": "N NO1ennn @ N01ennn",
+      "date": "2026-10-12",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "en",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://youtu.be/qO0G-UqXa7Q",
+      "title": "在 AI 面前前端没有秘密？实测 REA 逆向拆解高难度动态网页｜DeepSeek 零代码建站工作流",
+      "author": "Rina",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 166,
+      "lang": "zh",
+      "found": "2026-12-07"
+    },
+    {
+      "url": "https://youtu.be/D89aa2pwMVQ",
+      "title": "BLA vs. REA: Every Spear Has a Shield—How to Protect Your Software in One Video",
+      "author": "三少科技",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 1860,
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "wow": 1,
+      "category": "教學",
+      "status": "reported",
+      "scored": "2026-12-07",
+      "scored_by": "jev"
+    },
     {
       "url": "https://github.com/revidapicom/Revidapi-Skill",
       "title": "revidapicom/Revidapi-Skill: Skill & prompt mẫu cho RevidAPI: clone website bằng REA",
@@ -65893,6 +66227,36 @@
   ],
   "runs": [
     {
+      "date": "2026-12-07",
+      "added": 20,
+      "stats": {
+        "githubShowAndTell": "error: fetch failed",
+        "githubRepos": 256,
+        "githubCode": 46,
+        "hackerNews": 28,
+        "qiita": 53,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 30
+      },
+      "scoring": {
+        "scored": 0,
+        "jev": {
+          "low": 11,
+          "irrelevant": 1,
+          "errors": 0,
+          "toClaude": 8
+        },
+        "error": "claude: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in again, or use `claude setup-token` and set CLAUDE_CODE_OAUTH_TOKEN for unattended jobs; remaining items stay unscored"
+      }
+    },
+    {
       "date": "2026-12-06",
       "added": 5,
       "stats": {
@@ -66764,36 +67128,7 @@
           "toClaude": 24
         }
       }
-    },
-    {
-      "date": "2026-11-23",
-      "added": 6,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 235,
-        "githubCode": 44,
-        "hackerNews": 29,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 3,
-        "reddit": 20,
-        "v2ex": "error: fetch failed",
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 22
-      },
-      "scoring": {
-        "scored": 4,
-        "jev": {
-          "low": 2,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 4
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-06T20:37:18.222Z"
+  "updatedAt": "2026-12-07T00:25:15.836Z"
 }

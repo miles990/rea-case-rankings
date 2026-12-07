@@ -120030,33 +120030,65 @@
     },
     {
       "date": "2026-12-07",
-      "stars": 491619,
-      "stars_delta": 307,
+      "stars": 491621,
+      "stars_delta": 309,
       "new": [
+        "d-1a84956ead",
+        "d-dcb9cf64f4",
+        "d-920ae977f8",
+        "d-46656e204a",
         "d-fa99003504",
         "d-eb088246f5",
-        "d-dcb9cf64f4",
+        "d-e02962b018",
         "d-a65e165d9a",
         "d-79d02193e3",
-        "d-920ae977f8",
+        "d-b314ba8bd8",
         "d-1acb089d89",
         "d-d347647bd4",
-        "d-432774f73b",
-        "d-46656e204a",
-        "d-1a84956ead"
+        "d-432774f73b"
       ],
       "stats": {
-        "count": 11,
+        "count": 13,
         "wow": {
-          "none": 11
+          "2": 9,
+          "3": 3,
+          "4": 1
         },
         "type": {
-          "case": 11
+          "case": 5,
+          "app": 3,
+          "learn": 5
         },
         "status": {
-          "none": 11
+          "tested": 4,
+          "reported": 8,
+          "shipped": 1
         }
       },
+      "text": {
+        "zh-TW": {
+          "headline": "只分析執行檔重建遊戲，54 項對 52 項",
+          "summary": "當天最扎實的案例中，agent 只分析開源益智遊戲 Untangle 的 Windows 執行檔就重建出網頁版，事後對照原始碼，54 項主張有 52 項正確。成本也受到檢視：一項實測發現 REA 預設 MCP 會載入 274 個工具、約 11.4 萬 Token；精簡替代方案 leanrea 耗時與成本較低，得分 74/75（REA 為 75/75），但僅測單一模型與機器。其他項目有不少是免費模型教學與工具串接；REA GitHub 星數達 491,621，比前一個紀錄增加 309。"
+        },
+        "en": {
+          "headline": "Game rebuilt from its binary: 52 of 54 claims correct",
+          "summary": "In the day's strongest case, an agent analyzed only the Windows executable of the open-source puzzle game Untangle and rebuilt it for the web; checked against the real source, 52 of its 54 claims were correct. Cost also came under scrutiny: one test found REA's default MCP setup loads 274 tools (about 114,000 tokens), while the slimmer alternative leanrea was faster and cheaper, scoring 74/75 to REA's 75/75, though only on one model and machine. Other items include several free-model tutorials and tool integrations, and REA's GitHub stars reached 491,621, up 309 from the previous record."
+        },
+        "zh-CN": {
+          "headline": "只分析可执行文件重建游戏，54 项对 52 项",
+          "summary": "当天最扎实的案例中，agent 只分析开源益智游戏 Untangle 的 Windows 可执行文件就重建出网页版，事后对照源代码，54 项主张有 52 项正确。成本也受到审视：一项实测发现 REA 默认 MCP 会加载 274 个工具、约 11.4 万 Token；精简替代方案 leanrea 耗时与成本较低，得分 74/75（REA 为 75/75），但仅测试了单一模型和机器。其他项目有不少是免费模型教程和工具接入；REA GitHub 星标数达 491,621，比前一个记录增加 309。"
+        }
+      },
+      "signals": [
+        "B",
+        "F",
+        "G"
+      ],
+      "highlights": [
+        "d-1a84956ead",
+        "d-dcb9cf64f4",
+        "d-920ae977f8"
+      ],
       "rank": [
         "dx-ball-sound-pan",
         "obsidian-quick-switcher",
@@ -120265,6 +120297,7 @@
         "d-db67128156",
         "d-b8d8ee95a7",
         "d-4a84673948",
+        "d-1a84956ead",
         "d-45164a9283",
         "d-831a3c86b4",
         "d-6417fa2b6c",
@@ -120416,6 +120449,7 @@
         "d-81aad91a9f",
         "d-5302fb22b6",
         "d-ee78e9d70f",
+        "d-dcb9cf64f4",
         "d-0a25be356c",
         "d-57b8a0f134",
         "d-c639837ee3",
@@ -120527,6 +120561,7 @@
         "d-d8074be2be",
         "d-0f20d25d0e",
         "d-3f323fbc13",
+        "d-920ae977f8",
         "d-bab0e7cbdd",
         "d-7fc0a62fae",
         "d-a42d638ebb",
@@ -120614,6 +120649,7 @@
         "d-17de8d6954",
         "d-95915c11e6",
         "d-0bddbf7d64",
+        "d-46656e204a",
         "d-560ebab578",
         "d-b6c3fa8751",
         "notion-clipboard",
@@ -120721,6 +120757,7 @@
         "d-a62efe5ad8",
         "d-eb98db1222",
         "d-b301933b41",
+        "d-fa99003504",
         "d-34f861a96b",
         "d-005e2b7890",
         "d-f77977d25e",
@@ -120765,6 +120802,7 @@
         "d-4d94219023",
         "d-19ff7d8929",
         "d-4b543f1953",
+        "d-eb088246f5",
         "d-d8702b1435",
         "d-0867acc2f2",
         "d-0f8dcc7223",
@@ -120802,6 +120840,7 @@
         "d-a6d91c0f62",
         "d-2bafea56f0",
         "d-ee865bf8b8",
+        "d-e02962b018",
         "d-b7c9b4d7fe",
         "d-009200c732",
         "d-c5c2ce03c0",
@@ -120943,6 +120982,7 @@
         "d-401348f3a4",
         "d-29f3025565",
         "d-e8ddfd6636",
+        "d-a65e165d9a",
         "d-a07621e0c8",
         "d-f544f2b3ba",
         "d-f946e2d686",
@@ -120983,6 +121023,7 @@
         "d-94a05a4cd7",
         "d-88e3eb4684",
         "d-135476cbb2",
+        "d-79d02193e3",
         "d-6265d86aa0",
         "d-82540816ed",
         "d-6f075571bb",
@@ -121114,6 +121155,7 @@
         "d-885d463fa0",
         "d-643f986b06",
         "d-a4f6371ffb",
+        "d-b314ba8bd8",
         "d-e90b7574c3",
         "d-c2693bfc36",
         "d-19b1434059",
@@ -121147,6 +121189,7 @@
         "d-fa40d24345",
         "d-5df65cb299",
         "d-20641caf85",
+        "d-1acb089d89",
         "d-00e4524924",
         "d-baf3b188ea",
         "d-398792e684",
@@ -121175,6 +121218,7 @@
         "d-aaea2e8725",
         "d-d2077e5514",
         "d-712c5535cc",
+        "d-d347647bd4",
         "d-0b62b50eef",
         "d-47a63b2f85",
         "d-373903e153",
@@ -121234,6 +121278,7 @@
         "d-40c0474406",
         "d-49c3fe3859",
         "heartland-side-effects",
+        "d-432774f73b",
         "d-662673b03f",
         "d-a0ebf24cfd",
         "d-07ce930ea2",
@@ -123084,18 +123129,7 @@
         "d-a6e2b9dbd3",
         "d-8a15203586",
         "d-3db45b5ca0",
-        "d-9c31b3d5b4",
-        "d-fa99003504",
-        "d-eb088246f5",
-        "d-dcb9cf64f4",
-        "d-a65e165d9a",
-        "d-79d02193e3",
-        "d-920ae977f8",
-        "d-1acb089d89",
-        "d-d347647bd4",
-        "d-432774f73b",
-        "d-46656e204a",
-        "d-1a84956ead"
+        "d-9c31b3d5b4"
       ]
     }
   ],
@@ -123109,43 +123143,39 @@
     "G": "Ecosystem expansion (new architectures, formats, integrations, ports)"
   },
   "trend": {
-    "updated": "2026-12-06",
-    "from": "2026-11-30",
-    "to": "2026-12-06",
+    "updated": "2026-12-07",
+    "from": "2026-12-01",
+    "to": "2026-12-07",
     "text": {
       "zh-TW": {
-        "headline": "REA 熱度續升，勝負關鍵轉向可驗證成果",
-        "summary": "週初焦點是 Saturn 遊戲移植與大量周邊整合，顯示 REA 正從單一工具擴展為可嵌入其他工具鏈的元件，但真正的分析成果仍少。週中起出現較扎實的檢驗，例如 nvdriver 清點與成本對照；其中一組無外掛得 67/75，REA MCP 加技能得 75/75 但花費較高，可見優勢要看任務與成本。後半週老遊戲移植與軟體復刻升溫，DX-Ball 音效重建以 3,205 筆案例與原版全數吻合，樹立了較清楚的證據標準。同時 IDM 與效率軟體的復刻顯示客戶端功能更容易被仿製，但各案例驗證深淺差很多，不宜把自述當成果。",
-        "watch": "可優先嘗試做驗證層：把差分測試、位元組或逐幀比對、未解項目（unknowns）清單包成可重用的報告工具。老遊戲移植值得追蹤是否公開可重現步驟與回歸測試；若要採用 REA，先拿自己的小型任務比較有無外掛的正確率與花費。復刻或移植前也應確認授權，nvdriver 的授權與「clean room」說法矛盾就是警訊。"
+        "headline": "焦點漸從工具串接移向可驗證的老軟體重建",
+        "summary": "週初與週中的討論有大量周邊工具與整合，具體成果偏少；後段較受注目的則是老遊戲移植與重建，例如 DX-Ball 左右聲道邏輯的 3,205 筆案例與原版全數一致。驗證是本週最穩定的主題，但深淺差很多：有位元組比對、逐幀比對與事後對照原始碼（Untangle 重建的 54 項主張有 52 項正確），也仍有不少只靠作者自述。REA 的價值與成本也開始受檢驗：一組實測中，REA 得 75/75、花費 3.36 美元，精簡版 leanrea 得 74/75、2.17 美元，無外掛得 67/75、2.21 美元；這類比較樣本有限，不宜直接推廣。",
+        "watch": "可優先嘗試的方向是為重建與移植成果做驗收工具，例如差異測試、逐幀比對，以及清楚標示「已驗證、自述、未知」的報告格式。接下來幾天可留意老遊戲案例能否附上可重現的證據，以及精簡工具集在更多模型與機器上是否仍划算（REA 預設 MCP 實測載入 274 個工具、約 11.4 萬 Token）。硬體案例如音箱救援、V100 驅動雖未形成持續訊號，仍值得追蹤，但要一併檢查授權與「clean room」說法是否一致。"
       },
       "en": {
-        "headline": "REA keeps growing; proof is now what sets work apart",
-        "summary": "The week opened with a Saturn game port and a wave of add-ons, showing REA expanding from a single tool into a component embedded in other toolchains, while real analysis results stayed scarce. Midweek brought harder scrutiny, including an nvdriver audit and cost comparisons: in one, a no-plugin run scored 67/75, while REA MCP plus skills scored 75/75 at a higher cost, so the benefit depends on the task and budget. Later, legacy game ports and software rebuilds gained momentum, and the DX-Ball audio reconstruction set a clearer evidence bar by matching the original on all 3,205 cases. Clones of IDM and productivity software also suggest client-side features are getting easier to copy, though verification depth varies widely and self-reports should not be treated as results.",
-        "watch": "A promising opening is a verification layer: reusable reports combining differential tests, byte or frame comparisons, and a list of remaining unknowns. Watch whether legacy game ports publish reproducible steps and regression tests, and before adopting REA, compare accuracy and cost with and without it on a small task of your own. Check licensing before cloning or porting, since the conflict between nvdriver's licensing and its \"clean room\" claim is a warning sign."
+        "headline": "Focus is shifting from integrations to verifiable rebuilds",
+        "summary": "Early and mid-week brought many add-ons and integrations but relatively few concrete results; later, attention moved to porting and rebuilding old games, such as DX-Ball stereo logic matching the original in all 3,205 cases. Verification was the most persistent theme, but its depth varied widely: some projects used byte comparisons, frame-by-frame checks or after-the-fact source comparison (52 of 54 claims correct in the Untangle rebuild), while many still rested on authors' own accounts. REA's value and cost also came under scrutiny: in one test, REA scored 75/75 at $3.36, the slimmer leanrea 74/75 at $2.17, and no plugin 67/75 at $2.21, though such comparisons are too limited to generalize.",
+        "watch": "A promising place to act is acceptance tooling for rebuilds and ports: differential tests, frame-by-frame comparison, and reports that clearly separate verified, self-reported and unknown claims. Over the next few days, check whether old-game cases ship reproducible evidence, and whether slim tool sets still pay off across more models and machines (REA's default MCP loaded 274 tools, about 114k tokens, in one test). Hardware cases such as the speaker rescue and the V100 driver have not become a sustained signal but are worth tracking, along with whether their licensing and \"clean room\" claims "
       },
       "zh-CN": {
-        "headline": "REA 热度续升，胜负关键转向可验证成果",
-        "summary": "周初焦点是 Saturn 游戏移植与大量周边集成，显示 REA 正从单一工具扩展为可嵌入其他工具链的组件，但真正的分析成果仍少。周中起出现更扎实的检验，例如 nvdriver 清点与成本对照；其中一组无插件得 67/75，REA MCP 加技能得 75/75 但花费更高，可见优势要看任务与成本。后半周老游戏移植与软件复刻升温，DX-Ball 音效重建以 3,205 个用例与原版全部吻合，树立了更清晰的证据标准。同时 IDM 与效率软件的复刻显示客户端功能更容易被仿制，但各案例验证深浅差别很大，不宜把自述当成果。",
-        "watch": "可优先尝试做验证层：把差分测试、字节或逐帧比对、未解项目（unknowns）清单打包成可复用的报告工具。老游戏移植值得关注是否公开可复现步骤与回归测试；若要采用 REA，先拿自己的小型任务比较有无插件的正确率与花费。复刻或移植前也应确认授权，nvdriver 的授权与“clean room”说法矛盾就是警讯。"
+        "headline": "焦点渐从工具对接转向可验证的老软件重建",
+        "summary": "周初与周中的讨论有大量周边工具与集成，具体成果偏少；后段较受关注的则是老游戏移植与重建，例如 DX-Ball 左右声道逻辑的 3,205 条用例与原版全部一致。验证是本周最稳定的主题，但深浅差别很大：有字节比对、逐帧比对和事后对照源代码（Untangle 重建的 54 项主张有 52 项正确），也仍有不少只靠作者自述。REA 的价值与成本也开始受到检验：一组实测中，REA 得 75/75、花费 3.36 美元，精简版 leanrea 得 74/75、2.17 美元，无插件得 67/75、2.21 美元；这类比较样本有限，不宜直接推广。",
+        "watch": "可优先尝试的方向是为重建与移植成果做验收工具，例如差异测试、逐帧比对，以及清楚标注“已验证、自述、未知”的报告格式。接下来几天可留意老游戏案例能否附上可复现的证据，以及精简工具集在更多模型和机器上是否仍然划算（REA 默认 MCP 实测加载 274 个工具、约 11.4 万 Token）。硬件案例如音箱修复、V100 驱动虽未形成持续信号，仍值得跟踪，但要一并检查授权与“clean room”说法是否一致。"
       }
     },
     "rising": [
       "B",
-      "C",
-      "A"
+      "C"
     ],
-    "fading": [
-      "D",
-      "F"
-    ],
+    "fading": [],
     "tally": {
       "A": 3,
       "B": 6,
-      "C": 4,
-      "D": 1,
+      "C": 3,
+      "D": 0,
       "E": 0,
-      "F": 1,
-      "G": 3
+      "F": 2,
+      "G": 4
     }
   }
 }

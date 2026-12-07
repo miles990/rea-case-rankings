@@ -14,7 +14,17 @@
         "views": 14
       },
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "將 REA 接入六款 AI 編碼工具與用戶端",
+      "summary": "作者表示已把 REA 接入 Claude Code、Codex、Gemini CLI、LM Studio、Grok Build 和 Hermes。貼文沒有提到分析目標或逆向成果。",
+      "target": "AI 編碼工具的 REA 整合",
+      "metric": "接入 6 款工具",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/JVSDutra/re-lab-kit",
@@ -25,7 +35,17 @@
       "kind": "專案",
       "score": 0,
       "lang": "pt",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "打造 REA 加 Ghidra 的精簡逆向工程工具包",
+      "summary": "圍繞 REA、Ghidra、DIE 與 Sysinternals 整理自動化腳本、專案範本和方法論，用於舊軟體的逆向與現代化。依使用情境分成多種安裝路線，並公開於 GitHub。",
+      "target": "舊版軟體逆向與現代化流程",
+      "metric": "依情境提供選擇性安裝路線，僅初步分流工具約 90 MB 下載",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/ryan_w/status/2129778257503412453",
@@ -40,7 +60,42 @@
         "views": 13
       },
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "提取吸塵器韌體並交由 AI agent 拆解分析",
+      "summary": "作者表示已成功提取吸塵器韌體，當晚正由多個 agent 進行分析。貼文尚未公布具體發現或分析成果。",
+      "target": "吸塵器韌體",
+      "metric": "韌體已提取，分析仍在進行",
+      "category": "韌體 / 硬體",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/fschuindt/status/2129732145199661259",
+      "title": "Having a good time with the Pi coding harness, running REA on an i386 binary using DeepSeek-V4.1-Flash, abliterated by Oathbreaker",
+      "author": "@fschuindt",
+      "date": "2026-12-07",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 41
+      },
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "在 Pi 編碼框架中用 REA 分析 i386 執行檔",
+      "summary": "作者以 Pi coding harness 搭配經 Oathbreaker 去除限制的 DeepSeek-V4.1-Flash 模型，對一個 i386 執行檔執行 REA。貼文只表示使用體驗不錯，未說明分析目標、發現或產出。",
+      "target": "未具名的 i386 執行檔",
+      "metric": "以 DeepSeek-V4.1-Flash 驅動 REA 分析 i386 執行檔（未公布分析結果）",
+      "category": "Native",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://bsky.app/profile/garrytan-mir-rt.selfhosted.social/post/b4hew55ekck22",
@@ -110,7 +165,17 @@
         "views": 3414
       },
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "教學：用免費 DeepSeek 模型搭配 REA 做應用原型",
+      "summary": "影片示範串接 DeepSeek Harness、REA 與 OpenRouter 免費模型，並設定模型備援。接著建置工作區協作與聊天兩款本機原型，貼文附上建置提示詞。",
+      "target": "工作區協作與聊天應用原型",
+      "metric": "示範建置 2 款應用原型",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/Ysrthgrathe42/status/2129588115207541141",
@@ -188,7 +253,17 @@
         "views": 42
       },
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "以 8 KB 技能檔 leanrea 對比 REA 實測",
+      "summary": "leanrea 用一份 SKILL.md 引導模型直接呼叫命令列工具，取代 REA 的 MCP 伺服器，並以 4 項任務各跑 3 次比較。結果耗時與成本較低，得分 74/75，REA 為 75/75；作者也註明僅測單一模型與機器，且未安裝 Ghidra、Hopper、jadx。",
+      "target": "REA 與純 CLI 技能檔的逆向任務效能",
+      "metric": "總耗時 388 秒對 627 秒，成本 2.17 美元對 3.36 美元",
+      "category": "工具鏈",
+      "status": "tested",
+      "wow": 3,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/Super7268/status/2129581067791413634",
@@ -245,7 +320,17 @@
         "views": 10293
       },
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "推廣用 REA 加 godot-rea 將遊戲重建為 Godot 專案",
+      "summary": "貼文介紹先用 REA 分析遊戲程式，再用 godot-rea 產生 Godot 4.7 專案的流程，並附安裝指令與提示詞。文中引用 DX-Ball 音效聲像重建案例，但未展示作者以此流程完成的新成果。",
+      "target": "遊戲機制分析與 Godot 重建流程",
+      "metric": "引述 DX-Ball 音效聲像 3,205/3,205 筆與原版一致",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/aiwaremax/status/2129074187218354247",
@@ -323,7 +408,17 @@
         "views": 494
       },
       "lang": "zh",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "Windows 11 沙盒實測 REA 7.0.0 拆解 Electron",
+      "summary": "作者在 Windows 11 沙盒用自建 Electron 樣本實測 REA 7.0.0 的靜態分析、doctor 與 MCP 工具清單。分析檢出 BrowserWindow、preload、contextBridge，IPC 全部配對成功；也發現預設 MCP 會載入 274 個工具、約 11.4 萬 Token，且未測原生反編譯。",
+      "target": "自建 Electron 樣本（6 檔 / 250.5 KB）",
+      "metric": "9.80 秒遍歷 71,633 個 AST 節點，IPC 3/3 配對",
+      "category": "Electron",
+      "status": "tested",
+      "wow": 3,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://dev.to/ezrazhao/letting-an-ai-agent-drive-ghidra-a-hands-on-test-of-reas-170-mcp-tools-one-recovered-password-38jg",
@@ -333,7 +428,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "讓 AI agent 透過 REA 驅動 Ghidra 還原密碼",
+      "summary": "作者在 Ubuntu 上用 REA 6.4.0 分析以自己的 C 原始碼編譯的 ELF，走完從安裝到還原密碼的流程。文章說明四層架構與限制，並表示數據皆以當天日誌和 Evidence JSON 核對過。",
+      "target": "自行編寫的 Linux ELF 程式",
+      "metric": "成功還原密碼；MCP tools/list 回傳 170 個工具",
+      "category": "Native",
+      "status": "tested",
+      "wow": 3,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://reamcp.dev/en/cases/untangle-rebuilt-from-rea-evidence-only-b53d36",
@@ -343,7 +448,17 @@
       "source": "Web",
       "kind": "文章",
       "lang": "en",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "僅憑 REA 分析證據將 Untangle 重建為網頁版",
+      "summary": "agent 只分析開源益智遊戲的 Windows 執行檔，先寫下發現並凍結，再重建成網頁版。最後對照真實原始碼評分，54 項主張中有 52 項正確。",
+      "target": "開源益智遊戲 Untangle 的 Windows 執行檔",
+      "metric": "對照原始碼 54 項主張中 52 項正確",
+      "category": "Native / 遊戲",
+      "status": "tested",
+      "wow": 4,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://x.com/TouhouLab/status/2129576272141709690",
@@ -363,7 +478,17 @@
       "kind": "影片",
       "score": 166,
       "lang": "zh",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "用 REA 搭配 DeepSeek 復刻動態互動網站",
+      "summary": "影片示範安裝 REA 並搭配 DeepSeek Harness，拆解並復刻 Propagande Studio 網站。作者自述游標跟隨粒子、懸停回饋與多層視覺聯動都能高度還原。",
+      "target": "Propagande Studio 網站",
+      "metric": "自述可高度復刻游標粒子與懸停等動態互動",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://youtu.be/D89aa2pwMVQ",
@@ -391,7 +516,38 @@
       "kind": "影片",
       "score": 242,
       "lang": "ja",
-      "found": "2026-12-07"
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "日語實測影片：安裝 REA 並解析 JS 範例",
+      "summary": "影片示範在個人電腦安裝 REA、執行 doctor 自我診斷，並解析 JavaScript 範例。作者也說明原生解析與 APK 解析等部分尚未做到。",
+      "target": "JavaScript 範例程式",
+      "metric": "完成安裝、doctor 診斷與 JS 範例解析",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://youtu.be/AAPB02LG_qs",
+      "title": "REA: Reverse Engineering Anything for FREE with FreeBuff AI Agent (No Subscription) | Clone anything",
+      "author": "FixTechDroid",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 1999,
+      "lang": "en",
+      "found": "2026-12-07",
+      "relevant": true,
+      "title_zh": "教學：用免費的 Freebuff agent 執行 REA",
+      "summary": "影片介紹如何以 Freebuff coding agent 執行 REA。作者主張不需 ChatGPT Plus、Claude Pro 或 Cursor 訂閱即可免費使用。",
+      "target": "REA 與 Freebuff 的整合設定",
+      "metric": "自述免付費訂閱即可執行 REA",
+      "category": "教學",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-07",
+      "scored_by": "sonnet"
     },
     {
       "url": "https://github.com/revidapicom/Revidapi-Skill",
@@ -66286,6 +66442,35 @@
   "runs": [
     {
       "date": "2026-12-07",
+      "added": 2,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 248,
+        "githubCode": 46,
+        "hackerNews": 25,
+        "qiita": 53,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 7
+      },
+      "scoring": {
+        "scored": 13,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 13
+        }
+      }
+    },
+    {
+      "date": "2026-12-07",
       "added": 4,
       "stats": {
         "githubShowAndTell": 19,
@@ -67158,36 +67343,7 @@
           "toClaude": 23
         }
       }
-    },
-    {
-      "date": "2026-11-24",
-      "added": 3,
-      "stats": {
-        "githubShowAndTell": 18,
-        "githubRepos": 246,
-        "githubCode": 43,
-        "hackerNews": 31,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 2,
-        "jev": {
-          "low": 1,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 2
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-07T04:37:15.741Z"
+  "updatedAt": "2026-12-07T04:47:08.460Z"
 }

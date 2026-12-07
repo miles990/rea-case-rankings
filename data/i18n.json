@@ -25738,5 +25738,200 @@
       "target": "OpenAI Codex",
       "metric": "以事先写好的隐藏测试验收重建版本（节选未公布结果）"
     }
+  },
+  "d-432774f73b": {
+    "hash": "b2863869301b",
+    "en": {
+      "title": "Building a lean reverse engineering toolkit with REA and Ghidra",
+      "summary": "A collection of automation scripts, project templates, and methodology built around REA, Ghidra, DIE, and Sysinternals for reverse engineering and modernizing legacy software. It offers several installation paths by use case and is publicly available on GitHub.",
+      "target": "Legacy software reverse engineering and modernization workflow",
+      "metric": "Optional installation paths by scenario; the initial triage tools alone are about a 90 MB download"
+    },
+    "zh-CN": {
+      "title": "打造 REA 加 Ghidra 的精简逆向工程工具包",
+      "summary": "围绕 REA、Ghidra、DIE 与 Sysinternals 整理自动化脚本、项目模板和方法论，用于旧软件的逆向与现代化。按使用场景分为多种安装路线，并在 GitHub 上公开。",
+      "target": "旧版软件逆向与现代化流程",
+      "metric": "按场景提供可选安装路线，仅初步分流工具约 90 MB 下载"
+    }
+  },
+  "d-79d02193e3": {
+    "hash": "76931e5dacfa",
+    "en": {
+      "title": "Recreating an animated interactive website with REA and DeepSeek",
+      "summary": "The video walks through installing REA and pairing it with DeepSeek Harness to take apart and recreate the Propagande Studio website. The author reports that cursor-following particles, hover feedback, and multi-layered visual coordination can all be reproduced with high fidelity.",
+      "target": "Propagande Studio website",
+      "metric": "Self-reported high-fidelity recreation of cursor particles, hover effects, and other dynamic interactions"
+    },
+    "zh-CN": {
+      "title": "用 REA 搭配 DeepSeek 复刻动态交互网站",
+      "summary": "视频演示安装 REA 并搭配 DeepSeek Harness，拆解并复刻 Propagande Studio 网站。作者自述光标跟随粒子、悬停反馈与多层视觉联动都能高度还原。",
+      "target": "Propagande Studio 网站",
+      "metric": "自述可高度复刻光标粒子与悬停等动态交互"
+    }
+  },
+  "d-b314ba8bd8": {
+    "hash": "cd5b8c5abbaf",
+    "en": {
+      "title": "Analyzing an i386 executable with REA in the Pi coding harness",
+      "summary": "The author ran REA on an i386 executable using the Pi coding harness with a DeepSeek-V4.1-Flash model whose restrictions had been removed with Oathbreaker. The post only says the experience was good, without describing the analysis goal, findings, or output.",
+      "target": "Unnamed i386 executable",
+      "metric": "DeepSeek-V4.1-Flash driving REA analysis of an i386 executable (no results published)"
+    },
+    "zh-CN": {
+      "title": "在 Pi 编码框架中用 REA 分析 i386 可执行文件",
+      "summary": "作者以 Pi coding harness 搭配经 Oathbreaker 去除限制的 DeepSeek-V4.1-Flash 模型，对一个 i386 可执行文件运行 REA。帖子只表示使用体验不错，未说明分析目标、发现或产出。",
+      "target": "未具名的 i386 可执行文件",
+      "metric": "以 DeepSeek-V4.1-Flash 驱动 REA 分析 i386 可执行文件（未公布分析结果）"
+    }
+  },
+  "d-1acb089d89": {
+    "hash": "b6cbb86ed5b9",
+    "en": {
+      "title": "Connecting REA to six AI coding tools and clients",
+      "summary": "The author says they have connected REA to Claude Code, Codex, Gemini CLI, LM Studio, Grok Build, and Hermes. The post mentions no analysis target or reverse engineering results.",
+      "target": "REA integration with AI coding tools",
+      "metric": "Connected to 6 tools"
+    },
+    "zh-CN": {
+      "title": "将 REA 接入六款 AI 编码工具与客户端",
+      "summary": "作者表示已把 REA 接入 Claude Code、Codex、Gemini CLI、LM Studio、Grok Build 和 Hermes。帖子没有提到分析目标或逆向成果。",
+      "target": "AI 编码工具的 REA 集成",
+      "metric": "接入 6 款工具"
+    }
+  },
+  "d-d347647bd4": {
+    "hash": "17202e5a90fe",
+    "en": {
+      "title": "Extracting vacuum cleaner firmware for AI agents to tear down",
+      "summary": "The author says they successfully extracted the firmware from a vacuum cleaner and had multiple agents analyzing it that evening. The post does not yet report any specific findings or results.",
+      "target": "Vacuum cleaner firmware",
+      "metric": "Firmware extracted; analysis still in progress"
+    },
+    "zh-CN": {
+      "title": "提取吸尘器固件并交由 AI agent 拆解分析",
+      "summary": "作者表示已成功提取吸尘器固件，当晚正由多个 agent 进行分析。帖子尚未公布具体发现或分析成果。",
+      "target": "吸尘器固件",
+      "metric": "固件已提取，分析仍在进行"
+    }
+  },
+  "d-fa99003504": {
+    "hash": "cc037977893c",
+    "en": {
+      "title": "Promoting REA plus godot-rea to rebuild games as Godot projects",
+      "summary": "The post outlines a workflow that first analyzes a game's code with REA, then uses godot-rea to generate a Godot 4.7 project, with install commands and prompts included. It cites a DX-Ball sound panning reconstruction case but shows no new results the author achieved with this workflow.",
+      "target": "Game mechanics analysis and Godot rebuild workflow",
+      "metric": "Cites DX-Ball sound panning matching the original in 3,205/3,205 records"
+    },
+    "zh-CN": {
+      "title": "推广用 REA 加 godot-rea 将游戏重建为 Godot 项目",
+      "summary": "帖子介绍先用 REA 分析游戏程序，再用 godot-rea 生成 Godot 4.7 项目的流程，并附安装命令与提示词。文中引用 DX-Ball 音效声像重建案例，但未展示作者用此流程完成的新成果。",
+      "target": "游戏机制分析与 Godot 重建流程",
+      "metric": "引述 DX-Ball 音效声像 3,205/3,205 条与原版一致"
+    }
+  },
+  "d-eb088246f5": {
+    "hash": "743f22f44054",
+    "en": {
+      "title": "Tutorial: Prototyping apps with free DeepSeek models and REA",
+      "summary": "The video shows how to connect DeepSeek Harness, REA and free OpenRouter models, with model fallback configured. It then builds two local prototypes, one for workspace collaboration and one for chat. The post includes the build prompts.",
+      "target": "Workspace collaboration and chat app prototypes",
+      "metric": "Demonstrates building 2 app prototypes"
+    },
+    "zh-CN": {
+      "title": "教程：用免费 DeepSeek 模型搭配 REA 做应用原型",
+      "summary": "视频演示串接 DeepSeek Harness、REA 与 OpenRouter 免费模型，并设置模型备用方案。随后构建工作区协作和聊天两款本地原型，帖子附有构建提示词。",
+      "target": "工作区协作与聊天应用原型",
+      "metric": "演示构建 2 款应用原型"
+    }
+  },
+  "d-e02962b018": {
+    "hash": "3ef73ebee3d6",
+    "en": {
+      "title": "Tutorial: Running REA with the free Freebuff agent",
+      "summary": "The video explains how to run REA with the Freebuff coding agent. The author claims it can be used for free, with no ChatGPT Plus, Claude Pro or Cursor subscription.",
+      "target": "REA and Freebuff integration setup",
+      "metric": "Author says REA runs without any paid subscription"
+    },
+    "zh-CN": {
+      "title": "教程：用免费的 Freebuff agent 运行 REA",
+      "summary": "视频介绍如何用 Freebuff coding agent 运行 REA。作者称无需订阅 ChatGPT Plus、Claude Pro 或 Cursor 即可免费使用。",
+      "target": "REA 与 Freebuff 的集成配置",
+      "metric": "自述无需付费订阅即可运行 REA"
+    }
+  },
+  "d-a65e165d9a": {
+    "hash": "924a203a4017",
+    "en": {
+      "title": "Japanese hands-on video: Installing REA and analyzing a JS sample",
+      "summary": "The video demonstrates installing REA on a personal computer, running the doctor self-diagnostic and analyzing a JavaScript sample. The author also notes that some parts, such as native and APK analysis, have not been done yet.",
+      "target": "JavaScript sample program",
+      "metric": "Completed installation, doctor diagnostic and JS sample analysis"
+    },
+    "zh-CN": {
+      "title": "日语实测视频：安装 REA 并解析 JS 示例",
+      "summary": "视频演示在个人电脑上安装 REA、运行 doctor 自检，并解析 JavaScript 示例。作者也说明原生解析、APK 解析等部分尚未做到。",
+      "target": "JavaScript 示例程序",
+      "metric": "完成安装、doctor 诊断与 JS 示例解析"
+    }
+  },
+  "d-1a84956ead": {
+    "hash": "644182d70c83",
+    "en": {
+      "title": "Rebuilding Untangle for the web using only REA analysis evidence",
+      "summary": "The agent analyzed only the Windows executable of an open-source puzzle game, wrote down and froze its findings, then rebuilt it as a web version. Graded afterward against the actual source code, 52 of 54 claims were correct.",
+      "target": "Windows executable of the open-source puzzle game Untangle",
+      "metric": "52 of 54 claims correct against source code"
+    },
+    "zh-CN": {
+      "title": "仅凭 REA 分析证据将 Untangle 重建为网页版",
+      "summary": "agent 只分析开源益智游戏的 Windows 可执行文件，先写下发现并冻结，再重建为网页版。最后对照真实源代码评分，54 项论断中有 52 项正确。",
+      "target": "开源益智游戏 Untangle 的 Windows 可执行文件",
+      "metric": "对照源代码，54 项论断中 52 项正确"
+    }
+  },
+  "d-dcb9cf64f4": {
+    "hash": "2be982cdf723",
+    "en": {
+      "title": "Testing REA 7.0.0 on Electron teardown in a Windows 11 sandbox",
+      "summary": "In a Windows 11 sandbox, the author used a self-built Electron sample to test REA 7.0.0's static analysis, doctor, and MCP tool list. The analysis detected BrowserWindow, preload, and contextBridge, and matched all IPC pairs. It also found that the default MCP setup loads 274 tools, about 114,000 tokens. Native decompilation was not tested.",
+      "target": "Self-built Electron sample (6 files / 250.5 KB)",
+      "metric": "71,633 AST nodes traversed in 9.80 seconds; IPC 3/3 matched"
+    },
+    "zh-CN": {
+      "title": "Windows 11 沙盒实测 REA 7.0.0 拆解 Electron",
+      "summary": "作者在 Windows 11 沙盒中用自建 Electron 样本实测 REA 7.0.0 的静态分析、doctor 和 MCP 工具列表。分析检出 BrowserWindow、preload、contextBridge，IPC 全部配对成功；同时发现默认 MCP 会加载 274 个工具、约 11.4 万 Token，且未测试原生反编译。",
+      "target": "自建 Electron 样本（6 个文件 / 250.5 KB）",
+      "metric": "9.80 秒遍历 71,633 个 AST 节点，IPC 3/3 配对"
+    }
+  },
+  "d-920ae977f8": {
+    "hash": "eb00304d18d5",
+    "en": {
+      "title": "Benchmarking leanrea, an 8 KB skill file, against REA",
+      "summary": "leanrea replaces REA's MCP server with a single SKILL.md that guides the model to call command-line tools directly. The two were compared on 4 tasks, run 3 times each. leanrea was faster and cheaper, scoring 74/75 to REA's 75/75. The author notes that only one model and one machine were tested, and Ghidra, Hopper, and jadx were not installed.",
+      "target": "Reverse engineering task performance of REA vs. a CLI-only skill file",
+      "metric": "Total time 388 seconds vs. 627 seconds; cost $2.17 vs. $3.36"
+    },
+    "zh-CN": {
+      "title": "用 8 KB 技能文件 leanrea 与 REA 对比实测",
+      "summary": "leanrea 用一份 SKILL.md 引导模型直接调用命令行工具，取代 REA 的 MCP 服务器，并以 4 项任务各跑 3 次进行比较。结果耗时和成本更低，得分 74/75，REA 为 75/75；作者也注明仅测试了单一模型和机器，且未安装 Ghidra、Hopper、jadx。",
+      "target": "REA 与纯 CLI 技能文件的逆向任务性能",
+      "metric": "总耗时 388 秒对 627 秒，成本 2.17 美元对 3.36 美元"
+    }
+  },
+  "d-46656e204a": {
+    "hash": "2b8e678b17ea",
+    "en": {
+      "title": "Having an AI agent drive Ghidra through REA to recover a password",
+      "summary": "On Ubuntu, the author used REA 6.4.0 to analyze an ELF compiled from their own C source, covering the whole process from installation to password recovery. The article explains the four-layer architecture and its limitations, and states that all figures were checked against that day's logs and Evidence JSON.",
+      "target": "Self-written Linux ELF program",
+      "metric": "Password recovered; MCP tools/list returned 170 tools"
+    },
+    "zh-CN": {
+      "title": "让 AI agent 通过 REA 驱动 Ghidra 还原密码",
+      "summary": "作者在 Ubuntu 上用 REA 6.4.0 分析由自己的 C 源代码编译出的 ELF，走完了从安装到还原密码的全流程。文章说明了四层架构及其限制，并表示数据均已对照当天日志和 Evidence JSON 核实。",
+      "target": "自行编写的 Linux ELF 程序",
+      "metric": "成功还原密码；MCP tools/list 返回 170 个工具"
+    }
   }
 }

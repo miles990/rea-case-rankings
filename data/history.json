@@ -123134,9 +123134,10 @@
     },
     {
       "date": "2026-12-08",
-      "stars": 492520,
-      "stars_delta": 899,
+      "stars": 492716,
+      "stars_delta": 1095,
       "new": [
+        "d-54d65df41d",
         "d-60011805e9",
         "d-408c5b67ed",
         "d-7d498cc0cc",
@@ -123146,48 +123147,51 @@
         "d-d35954c508",
         "d-bcd4ae66cd",
         "d-116c3caa81",
-        "d-2b5a8cc5f8"
+        "d-2b5a8cc5f8",
+        "d-da89d67ad4",
+        "d-d4ffb28dbd"
       ],
       "stats": {
-        "count": 10,
+        "count": 13,
         "wow": {
-          "2": 7,
-          "3": 3
+          "2": 9,
+          "3": 3,
+          "4": 1
         },
         "type": {
-          "case": 3,
-          "app": 6,
+          "case": 4,
+          "app": 8,
           "news": 1
         },
         "status": {
+          "tested": 3,
           "reported": 4,
-          "tested": 2,
-          "shipped": 4
+          "shipped": 6
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "小模型跑長時間逆向仍吃力，REA 整合持續延伸",
-          "summary": "當天排名前列的項目中，有三則談到用 Qwen 4 等小模型搭配 REA 的實驗，心得包括長時間工作容易偏離計畫、需要更多人工看顧，其中一個遊戲移植專案的作者正考慮放棄。另一方面，REA 的用途持續延伸，有人先逆向家電 App，再做出控制家中裝置的 3D Mac App，也有人把含 REA 的工具組搬上免 root 的 Android 手機。這顯示工具接得上更多場景，但成果好壞仍很受模型能力影響；REA GitHub 星數為 492,520，比前一個紀錄增加 899。"
+          "headline": "老遊戲移植網頁，小模型長任務仍吃力",
+          "summary": "這天的亮點是有人用 REA 搭配 Ghidra 分析 2000 年代日本同人動作遊戲並移植成網頁版，也有人逆向燈具與冷氣 App，做出控制家中裝置的 3D Mac 程式。另有實測指出，Qwen 4 35B 等小模型在大型或超長的逆向工作中容易忘記計畫、需要更多看顧，顯示省成本的做法可能仍需較強模型協助把關。其餘多為把 REA 整合進手機工具組、外掛與 Agent 技能的專案；REA GitHub 星數達 492716，較前一紀錄增加 1095。"
         },
         "en": {
-          "headline": "Small models struggle on long jobs as REA spreads further",
-          "summary": "Three of the day's top-ranked items cover experiments pairing REA with small models such as Qwen 4, reporting that they drift from the plan in long sessions and need more supervision; one author porting a game is considering giving up. Meanwhile, REA's uses keep widening: one builder reverse-engineered appliance apps and then made a 3D Mac app to control home devices, and another brought a toolkit that includes REA to non-rooted Android phones. The tooling is reaching more settings, but results still depend heavily on model capability. REA's GitHub stars stand at 492,520, up 899 from the previous record."
+          "headline": "Old game hits the web; small models struggle on long jobs",
+          "summary": "Highlights include a 2000s Japanese doujin action game analyzed with REA and Ghidra and ported to the web, and a 3D Mac app for controlling home devices, built after reverse engineering light and air-conditioner apps. Hands-on reports say small models such as Qwen 4 35B struggle with large or very long reverse-engineering work, losing track of plans and needing more supervision, so cheaper setups may still need a stronger model to keep them on course. Much of the rest folds REA into a phone toolkit, plugins and agent skills, while REA reached 492716 GitHub stars, up 1095 from the previous record."
         },
         "zh-CN": {
-          "headline": "小模型跑长时间逆向仍吃力，REA 集成持续延伸",
-          "summary": "当天排名靠前的项目中，有三则谈到用 Qwen 4 等小模型搭配 REA 的实验，心得包括长时间工作容易偏离计划、需要更多人工看管，其中一个游戏移植项目的作者正考虑放弃。另一方面，REA 的用途持续延伸，有人先逆向家电 App，再做出控制家中设备的 3D Mac App，也有人把包含 REA 的工具组搬上免 root 的 Android 手机。这说明工具能接入更多场景，但成果好坏仍很受模型能力影响；REA GitHub 星标数为 492,520，比前一个记录增加 899。"
+          "headline": "老游戏移植网页，小模型长任务仍吃力",
+          "summary": "这天的亮点是有人用 REA 搭配 Ghidra 分析 2000 年代日本同人动作游戏并移植成网页版，也有人逆向灯具与空调 App，做出控制家中设备的 3D Mac 程序。另有实测指出，Qwen 4 35B 等小模型在大型或超长的逆向工作中容易忘记计划、需要更多看护，说明省成本的做法可能仍需较强模型协助把关。其余多为把 REA 整合进手机工具组、插件与 Agent 技能的项目；REA GitHub 星数达 492716，较前一记录增加 1095。"
         }
       },
       "signals": [
+        "C",
         "F",
-        "G",
-        "D"
+        "G"
       ],
       "highlights": [
-        "d-408c5b67ed",
+        "d-54d65df41d",
         "d-60011805e9",
-        "d-7d498cc0cc"
+        "d-0b487b80ca"
       ],
       "rank": [
         "dx-ball-sound-pan",
@@ -123352,6 +123356,7 @@
         "d-66dda1761e",
         "d-d2698bcb79",
         "d-692e4961f4",
+        "d-54d65df41d",
         "d-03ea80b57b",
         "d-a9ee2d1bb4",
         "d-1abcbbc912",
@@ -124403,9 +124408,11 @@
         "d-bf97a4c16e",
         "d-9f8da597ce",
         "d-42aaa83408",
+        "d-da89d67ad4",
         "d-75916a95eb",
         "d-422eb1e5e1",
         "d-a1d4188484",
+        "d-d4ffb28dbd",
         "d-57d3933517",
         "d-83046c5ed5",
         "d-ffd0582e03",
@@ -125023,6 +125030,7 @@
         "d-94f64f883c",
         "d-afbc1ed456",
         "d-74d051a8ff",
+        "d-6b4ba0a49b",
         "d-68da380c4e",
         "d-841c2e7a5a",
         "d-c799328661",
@@ -125715,6 +125723,7 @@
         "d-5bdf03be73",
         "d-09fb83b804",
         "d-6603fd00ca",
+        "d-05e4df1e34",
         "d-05f38e9dee",
         "d-1e9248d406",
         "d-a2f8904dfa",
@@ -126263,34 +126272,34 @@
     "to": "2026-12-08",
     "text": {
       "zh-TW": {
-        "headline": "焦點從展示轉向驗證，成本與模型能力浮上檯面",
-        "summary": "本週較扎實的案例多附有可核對的證據，例如 DX-Ball 音效重建與原版 3,205 筆案例全數一致，只分析執行檔重建的 Untangle 有 54 項主張中 52 項正確，但多數項目仍停留在自述、教學或工具串接。老遊戲移植與重建在週中成為焦點，驗證深淺不一；到週末，話題轉向工具整合、使用成本與小模型的限制。REA 的實際優勢也受到檢驗：一項實測中，預設 MCP 載入 274 個工具、約 11.4 萬 Token，精簡版 leanrea 成本較低且得分 74/75（REA 為 75/75），但只測了單一模型與機器。硬體方面有 V100 驅動、音箱救援與家電控制等個案，值得留意，但尚不足以看成整體轉向。",
-        "watch": "可行動的切入點是為老軟體重建做差異測試與證據分級工具，以及精簡 MCP 工具面；採用前先在自己的模型和目標上，比較有無 REA 的成本與正確率。接下來幾天留意是否有人在其他模型或機器重現成本結果，以及小模型長時間任務偏離計畫的問題有無解法。引用逆向成果時也要查授權，本週 nvdriver 就被指出授權與「clean room」說法矛盾。"
+        "headline": "驗證成為分水嶺，老遊戲重建最見實證",
+        "summary": "本週前段的焦點是驅動破解、軟體複製與工具鏈整合，但許多項目只有自述或流程展示，可驗證的成果仍是少數。後段較扎實的案例集中在老遊戲與舊軟體重建：DX-Ball 左右聲道邏輯的 3,205 筆案例與原版全數吻合，只分析 Untangle 執行檔的重建則在 54 項主張中答對 52 項，不過各移植案例的驗證深淺差很多。成本與效率也更受檢視，實測指出 REA 預設 MCP 載入 274 個工具、約 11.4 萬 Token，精簡方案 leanrea 較省且得分只少 1 分（僅測單一模型與機器），小模型在超長任務中則容易忘記計畫。同時，REA 持續被接進外掛、技能與手機工具組，星數由 12/2 的 486,294 升至 12/8 的 492,716。",
+        "watch": "可以動手的切入點是把驗證做成可重用的流程，例如差異測試、逐幀比對，以及清楚標示「已證實／自述／未知」的評分格式，並拿一款有權處理的老軟體試做。接下來留意精簡工具集的成本優勢能否在其他模型與機器上重現，以及燈具、冷氣控制這類裝置案例是否增加並附上可重現的證據。"
       },
       "en": {
-        "headline": "Focus shifts from demos to proof, cost and model limits",
-        "summary": "The stronger cases this week mostly came with checkable evidence: a DX-Ball audio rebuild matched the original on all 3,205 cases, and an Untangle rebuild made from the executable alone got 52 of 54 claims right, while most items were still self-reports, tutorials or tool wiring. Legacy game ports and rebuilds took center stage mid-week with uneven verification, and by the end of the week attention had moved to integrations, running costs and the limits of small models. REA's actual edge was also tested: in one benchmark the default MCP loaded 274 tools (about 114k tokens), while the slimmer leanrea cost less and scored 74/75 against REA's 75/75, though only on one model and machine. Hardware cases such as the V100 driver, a revived speaker and home appliance control are worth noting, but do not yet amount to a broad shift.",
-        "watch": "Promising openings are differential testing and evidence grading for legacy rebuilds, and a leaner MCP tool surface; before adopting, compare cost and accuracy with and without REA on your own model and targets. Over the next few days, watch for the cost results being reproduced on other models or machines, and for fixes to small models drifting off plan in long tasks. Check licensing before reusing reverse-engineered work, since nvdriver's license was reported this week to conflict with its \"clean room\" claim."
+        "headline": "Proof now sets cases apart, led by old-game rebuilds",
+        "summary": "Early in the week, attention went to a driver restriction bypass, software clones and toolchain integrations, but many items offered only self-reports or workflow demos, and verifiable results remained the minority. Later, the more solid cases centered on rebuilding old games and software: DX-Ball's left/right audio logic matched the original in all 3,205 cases, and a rebuild from the Untangle executable alone got 52 of 54 claims right, though verification depth varied widely across ports. Cost and efficiency also drew more scrutiny: one test found REA's default MCP loads 274 tools (about 114k tokens), while the slimmer leanrea was cheaper and scored just one point lower (one model and machine only), and small models tended to lose the plan on very long tasks. Meanwhile REA kept being wired into plugins, skills and a mobile toolkit, with stars rising from 486,294 on Dec 2 to 492,716 on Dec 8.",
+        "watch": "A practical opening is to turn verification into a reusable workflow (differential tests, frame-by-frame comparison, and grading that separates proven, self-reported and unknown), then try it on old software you have the right to work on. Watch whether the slim toolset's cost advantage holds on other models and machines, and whether device cases such as lamp and air-conditioner control grow and come with reproducible evidence."
       },
       "zh-CN": {
-        "headline": "焦点从展示转向验证，成本与模型能力浮出水面",
-        "summary": "本周较扎实的案例大多附有可核对的证据，例如 DX-Ball 音效重建与原版 3,205 个用例全部一致，只分析可执行文件重建的 Untangle 有 54 项主张中 52 项正确，但多数项目仍停留在自述、教程或工具对接。老游戏移植与重建在周中成为焦点，验证深浅不一；到周末，话题转向工具集成、使用成本与小模型的限制。REA 的实际优势也受到检验：一项实测中，默认 MCP 加载 274 个工具、约 11.4 万 Token，精简版 leanrea 成本更低且得分 74/75（REA 为 75/75），但只测了单一模型和机器。硬件方面有 V100 驱动、音箱救援与家电控制等个案，值得留意，但还不足以视为整体转向。",
-        "watch": "可行动的切入点是为老软件重建做差异测试与证据分级工具，以及精简 MCP 工具面；采用前先在自己的模型和目标上，对比有无 REA 的成本与正确率。接下来几天留意是否有人在其他模型或机器上复现成本结果，以及小模型在长时间任务中偏离计划的问题有无解法。引用逆向成果时也要核查许可证，本周 nvdriver 就被指出许可证与“clean room”说法矛盾。"
+        "headline": "验证成为分水岭，老游戏重建最见实证",
+        "summary": "本周前段的焦点是驱动破解、软件复制与工具链集成，但许多项目只有自述或流程展示，可验证的成果仍是少数。后段较扎实的案例集中在老游戏与旧软件重建：DX-Ball 左右声道逻辑的 3,205 条用例与原版全部吻合，只分析 Untangle 可执行文件的重建则在 54 项主张中答对 52 项，不过各移植案例的验证深浅差别很大。成本与效率也更受检视，实测指出 REA 默认 MCP 加载 274 个工具、约 11.4 万 Token，精简方案 leanrea 更省且得分只少 1 分（仅测单一模型与机器），小模型在超长任务中则容易忘记计划。同时，REA 持续被接入插件、技能与手机工具包，星标数由 12/2 的 486,294 升至 12/8 的 492,716。",
+        "watch": "可以动手的切入点是把验证做成可复用的流程，例如差异测试、逐帧比对，以及清楚标示“已证实／自述／未知”的评分格式，并拿一款有权处理的旧软件试做。接下来留意精简工具集的成本优势能否在其他模型与机器上复现，以及灯具、空调控制这类设备案例是否增多并附上可复现的证据。"
       }
     },
     "rising": [
+      "C",
       "F",
       "G"
     ],
     "fading": [
-      "A",
-      "C"
+      "A"
     ],
     "tally": {
       "A": 3,
       "B": 5,
-      "C": 3,
-      "D": 1,
+      "C": 4,
+      "D": 0,
       "E": 0,
       "F": 2,
       "G": 4

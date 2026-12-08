@@ -26083,5 +26083,50 @@
       "target": "Qwen 4 等小模型的长时程逆向工作",
       "metric": "小模型在超长会话中会丢失原始计划，需要更多看护"
     }
+  },
+  "d-54d65df41d": {
+    "hash": "9603c0e6136b",
+    "en": {
+      "title": "Reverse engineering a 2000s Japanese doujin action game and porting it to the web",
+      "summary": "Used the REA CLI with Ghidra 12.2 to analyze run.exe, a 135KB DirectDraw game, mapping out its scene structure, memory addresses, and save and replay formats. The game was then ported to HTML5 following the original fixed-step loop and input system, with commands and asset conversion scripts included.",
+      "target": "Doujin game 《건물부수기 / slash the building?》 (kirubiru_kor)",
+      "metric": "Decompiled 553 functions and produced a web port"
+    },
+    "zh-CN": {
+      "title": "逆向 2000 年代日本同人动作游戏并移植网页版",
+      "summary": "用 REA CLI 搭配 Ghidra 12.2 分析 135KB 的 DirectDraw 游戏 run.exe，整理出场景结构、内存地址、存档与回放格式。再按原版固定步长循环与输入系统移植为 HTML5，并附上命令和素材转换脚本。",
+      "target": "同人游戏《건물부수기 / slash the building?》（kirubiru_kor）",
+      "metric": "反编译 553 个函数并产出网页移植版"
+    }
+  },
+  "d-da89d67ad4": {
+    "hash": "ab1c5f43a1dc",
+    "en": {
+      "title": "Building a reverse engineering routing skill that integrates six engines, including REA",
+      "summary": "A single /super-rea entry point dispatches to leanrea, REA, and other engines based on target type, escalating the analysis or chaining multiple engines when needed. The repo provides install, sync, and health check scripts; the excerpt shows no actual reverse engineering case.",
+      "target": "Reverse engineering skill integration for AI agents",
+      "metric": "Integrates 6 engines, with a daily upstream sync workflow"
+    },
+    "zh-CN": {
+      "title": "打造整合 REA 等六种引擎的逆向路由技能",
+      "summary": "以单一 /super-rea 入口，按目标类型分派到 leanrea、REA 等引擎，必要时升级分析或串联多个引擎。repo 提供安装、同步与健康检查脚本，节选中未见实际逆向案例。",
+      "target": "AI agent 逆向工程技能整合",
+      "metric": "整合 6 个引擎，并设有每日上游同步流程"
+    }
+  },
+  "d-d4ffb28dbd": {
+    "hash": "4979d676251c",
+    "en": {
+      "title": "Releasing a multi-AI orchestration bundle that includes REA",
+      "summary": "Has Claude or Codex act as project lead, assigning work to multiple AI agents and reviewing the results, with a model router and a Windows installer also included. REA is one of the bundled components; the excerpt shows no actual reverse engineering results.",
+      "target": "Toolkit for multi-agent collaboration and model routing",
+      "metric": "Self-reported integration of 46 providers and 438 free models"
+    },
+    "zh-CN": {
+      "title": "推出内含 REA 的多 AI 协作调度整合包",
+      "summary": "让 Claude 或 Codex 担任项目主管，将工作分派给多个 AI 代理并验收，另附模型路由器与 Windows 安装程序。REA 是整合包中的组件之一，节选中未见实际逆向成果。",
+      "target": "多代理协作与模型路由工具包",
+      "metric": "自述整合 46 家供应商、438 个免费模型"
+    }
   }
 }

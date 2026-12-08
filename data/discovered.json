@@ -2,6 +2,27 @@
   "updated": "2026-12-08",
   "items": [
     {
+      "url": "https://github.com/caromdreamer/gogohag",
+      "title": "caromdreamer/gogohag: 고고학 — 옛날 게임 리버싱 & 웹 포팅 (REA + Ghidra). 1호: 건물부수기/slash the building",
+      "author": "caromdreamer",
+      "date": "2026-12-08",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "ko",
+      "found": "2026-12-08",
+      "relevant": true,
+      "title_zh": "逆向 2000 年代日本同人動作遊戲並移植網頁版",
+      "summary": "用 REA CLI 搭配 Ghidra 12.2 分析 135KB 的 DirectDraw 遊戲 run.exe，整理出場景結構、記憶體位址、存檔與重播格式。再依原版固定步進迴圈與輸入系統移植為 HTML5，並附指令與素材轉換腳本。",
+      "target": "同人遊戲《건물부수기 / slash the building?》（kirubiru_kor）",
+      "metric": "反編譯 553 個函式並產出網頁移植版",
+      "category": "Native / 遊戲",
+      "status": "tested",
+      "wow": 4,
+      "scored": "2026-12-08",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://github.com/SychPL/artex-mobile",
       "title": "SychPL/artex-mobile: ARTEX Mobile: Dual-UID Isolated Pentest & Reverse Engineering Suite for unrooted Android (PostgreSQL 18, REA MCP, Ghidra 12.1.4 ARM64, APK Studio, Scoped Local ADB)",
       "author": "SychPL",
@@ -316,6 +337,94 @@
       "category": "報導 / 評論",
       "status": "reported",
       "wow": 2,
+      "scored": "2026-12-08",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/DrStrangeVN/super-rea",
+      "title": "DrStrangeVN/super-rea: Unified meta-skill router & auto-synced engine hub for Reverse Engineer Anything (leanrea, rea, reanimate, rea-video, replica-skill, rea-games)",
+      "author": "DrStrangeVN",
+      "date": "2026-11-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-08",
+      "relevant": true,
+      "title_zh": "打造整合 REA 等六種引擎的逆向路由技能",
+      "summary": "以單一 /super-rea 入口，依目標類型分派到 leanrea、REA 等引擎，必要時升級分析或串接多個引擎。repo 提供安裝、同步與健檢腳本，節錄中未見實際逆向案例。",
+      "target": "AI agent 逆向工程技能整合",
+      "metric": "整合 6 個引擎，並設有每日上游同步流程",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-08",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/Labcron-x/orquestador-labcron",
+      "title": "Labcron-x/orquestador-labcron: Orquestador + Labcron Router LLM: varias IAs trabajando para ti, con Claude o Codex como jefe de proyecto. +1.000 millones de tokens gratis al mes de 46 proveedores en un solo /v1, Qwen4 35B local desde 6 GB de GPU, +500 skills y REA. Instalador de Windows en un clic.",
+      "author": "Labcron-x",
+      "date": "2026-11-29",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-08",
+      "relevant": true,
+      "title_zh": "推出內含 REA 的多 AI 協作調度整合包",
+      "summary": "讓 Claude 或 Codex 擔任專案主管，將工作分派給多個 AI 代理並驗收，另附模型路由器與 Windows 安裝程式。REA 是整合包中的元件之一，節錄中未見實際逆向成果。",
+      "target": "多代理協作與模型路由工具包",
+      "metric": "自述整合 46 家供應商、438 個免費模型",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-08",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/useless256/REA",
+      "title": "useless256/REA: Reverse engineer anything with agents, from app behavior down to native binaries.",
+      "author": "useless256",
+      "date": "2026-10-30",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-08",
+      "relevant": true,
+      "title_zh": "轉存 REA 專案本體與說明文件的副本",
+      "summary": "這個 repo 的內容是 REA 官方 README，徽章與連結仍指向 morluto/rea。節錄中沒有作者自己拿 REA 分析任何目標的成果。",
+      "target": "REA 專案本身",
+      "metric": "內容為 REA 官方說明，未見自有案例",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 1,
+      "scored": "2026-12-08",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://www.reddit.com/r/ClaudeAI/comments/1x0pg41/how_does_one_reverse_engineer_software/",
+      "title": "How does one \"reverse engineer\" software? : r/ClaudeAI",
+      "author": "lusciouscactus",
+      "date": "2026-10-08",
+      "source": "Reddit r/ClaudeAI",
+      "kind": "討論",
+      "score": 9,
+      "pop": {
+        "upvotes": 9,
+        "comments": 32
+      },
+      "lang": "en",
+      "found": "2026-12-08",
+      "relevant": true,
+      "title_zh": "Reddit 發問：如何對軟體做逆向工程",
+      "summary": "發文者詢問如何透過逆向工程再重新開發軟體。有留言分享搭配 OpenCode 使用 REA 的提示詞，但節錄中沒有實際分析成果。",
+      "target": "軟體逆向工程入門討論",
+      "metric": "留言分享 REA × OpenCode 提示詞範本",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
       "scored": "2026-12-08",
       "scored_by": "sonnet"
     },
@@ -66781,6 +66890,35 @@
   "runs": [
     {
       "date": "2026-12-08",
+      "added": 5,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 251,
+        "githubCode": 46,
+        "hackerNews": 32,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 15
+      },
+      "scoring": {
+        "scored": 5,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 5
+        }
+      }
+    },
+    {
+      "date": "2026-12-08",
       "added": 15,
       "stats": {
         "githubShowAndTell": 19,
@@ -67653,36 +67791,7 @@
           "toClaude": 2
         }
       }
-    },
-    {
-      "date": "2026-11-25",
-      "added": 3,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 246,
-        "githubCode": 44,
-        "hackerNews": 30,
-        "qiita": "error: terminated",
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 3,
-        "jev": {
-          "low": 0,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 3
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-08T00:24:35.253Z"
+  "updatedAt": "2026-12-08T04:36:27.698Z"
 }

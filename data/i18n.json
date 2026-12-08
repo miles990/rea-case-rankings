@@ -25933,5 +25933,155 @@
       "target": "自行编写的 Linux ELF 程序",
       "metric": "成功还原密码；MCP tools/list 返回 170 个工具"
     }
+  },
+  "d-116c3caa81": {
+    "hash": "26c41dcb1cc9",
+    "en": {
+      "title": "Root-cause debugging Agent skill with REA integration released",
+      "summary": "This skill guides AI coding agents to trace the root causes of functional, concurrency, database, Next.js and other bugs, and verifies fixes with regression tests run before and after. REA and Chrome DevTools MCP are used to inspect bundled code and runtime context. No actual bugs caught with it are listed.",
+      "target": "Debugging workflow for full-stack web applications",
+      "metric": "13-step root-cause debugging workflow"
+    },
+    "zh-CN": {
+      "title": "发布集成 REA 的根因调试 Agent 技能",
+      "summary": "该技能引导 AI coding agent 追查功能、并发、数据库和 Next.js 等错误的根因，并用修复前后的回归测试进行验证。REA 与 Chrome DevTools MCP 用于检查打包后的代码和运行时场景，内容未列出实际发现的案例。",
+      "target": "全栈 Web 应用的调试流程",
+      "metric": "13 步根因调试流程"
+    }
+  },
+  "d-2b5a8cc5f8": {
+    "hash": "7e7af57b542a",
+    "en": {
+      "title": "Full-stack security audit Agent skill with REA integration released",
+      "summary": "This skill lets AI coding agents run evidence-based application security audits following OWASP, STRIDE and CVSS 4.0, alongside scanners such as Semgrep, Trivy and Gitleaks. REA is used to reconstruct and inspect bundled front-end code. No actual audit results are listed.",
+      "target": "Security audits of full-stack, API and LLM applications",
+      "metric": "4-phase audit workflow covering OWASP Top 10, API and LLM Top 10"
+    },
+    "zh-CN": {
+      "title": "发布集成 REA 的全栈安全审计 Agent 技能",
+      "summary": "该技能让 AI coding agent 依据 OWASP、STRIDE、CVSS 4.0 开展以证据为准的应用安全审计，并搭配 Semgrep、Trivy、Gitleaks 等扫描器。REA 用于重建和检查前端打包代码，内容未列出实际审计成果。",
+      "target": "全栈应用、API 与 LLM 应用的安全审计",
+      "metric": "4 阶段审计流程，涵盖 OWASP Top 10、API 与 LLM Top 10"
+    }
+  },
+  "d-594d4b9946": {
+    "hash": "8c568470d3c4",
+    "en": {
+      "title": "Hands-on test: Qwen 4 35B with REA on a reverse engineering project",
+      "summary": "The author tried Qwen 4 35B with REA on a real reverse engineering project and wrote up how it went. According to the author, the project was neither hard nor long, and Opus could solve it in a day; the excerpt does not state the final outcome.",
+      "target": "An unnamed reverse engineering project",
+      "metric": "Author estimates Opus could finish the same project in about 1 day"
+    },
+    "zh-CN": {
+      "title": "实测用 Qwen 4 35B 搭配 REA 做逆向项目",
+      "summary": "作者在一个实际的逆向工程项目上尝试用 Qwen 4 35B 搭配 REA，并撰文记录实际情况。作者称该项目不算难也不长，Opus 一天就能解决；节选未说明最终成果。",
+      "target": "未具名的逆向工程项目",
+      "metric": "作者估计同一项目用 Opus 约 1 天可完成"
+    }
+  },
+  "d-586613e688": {
+    "hash": "6d593f8fd4bd",
+    "en": {
+      "title": "Building an REA reverse analysis workbench for DeepSeek Harness",
+      "summary": "This plugin provides a reverse analysis mode, an analysis panel, an evidence ledger and coverage reports, making the binary analysis workflow reviewable. The repo includes three sets of smoke tests (host, client and preset) plus CI, but shows no analysis results for any specific target.",
+      "target": "Binary reverse analysis workflow in DeepSeek Harness",
+      "metric": "Ships with 16 analysis skills"
+    },
+    "zh-CN": {
+      "title": "为 DeepSeek Harness 打造 REA 逆向分析工作台",
+      "summary": "该插件提供逆向分析模式、分析面板、证据台账和覆盖率报告，让二进制分析流程可以复核。repo 附带 host、client、preset 三组冒烟测试和 CI，未展示对特定目标的分析成果。",
+      "target": "DeepSeek Harness 的二进制逆向分析流程",
+      "metric": "随附 16 个分析技能"
+    }
+  },
+  "d-d35954c508": {
+    "hash": "b722d6f88c2b",
+    "en": {
+      "title": "A curated REA MCP bridge for an Android reversing profile",
+      "summary": "This plugin launches an REA process for DeepSeek Farm's Android reversing profile, exposes only explicitly selected tools and forwards cancellation requests. It still reports capability status when the bridge fails to start, and the test suite launches a real REA 6.8 to check the tool list.",
+      "target": "DeepSeek Farm's Android reverse engineering profile",
+      "metric": "Narrows the REA tool surface to 19 tools"
+    },
+    "zh-CN": {
+      "title": "为 Android 逆向配置档制作精选版 REA MCP 桥接",
+      "summary": "该插件为 DeepSeek Farm 的 Android 逆向配置档启动一个 REA 进程，只开放明确挑选的工具并转发取消请求。桥接无法启动时仍会上报能力状态，测试套件会启动真实的 REA 6.8 检查工具列表。",
+      "target": "DeepSeek Farm 的 Android 逆向工程配置档",
+      "metric": "将 REA 工具面收敛为 19 个"
+    }
+  },
+  "d-bcd4ae66cd": {
+    "hash": "f0df339535af",
+    "en": {
+      "title": "Attempting a web version of the Jibbers demo with REA and Ghidra",
+      "summary": "The author set up a project for a web version of the Jibbers demo, saying they used tools including REA, Ghidra and Kuna, and that the code was vibe coded. The provided material does not say how complete it is, whether it is playable or what testing showed.",
+      "target": "Jibbers game demo",
+      "metric": "Author says the project is very difficult and requires combining REA, Ghidra, Kuna and other tools"
+    },
+    "zh-CN": {
+      "title": "借助 REA 与 Ghidra 尝试制作 Jibbers 试玩版网页版",
+      "summary": "作者建立了 Jibbers 试玩版的网页版项目，自述过程中使用了 REA、Ghidra、Kuna 等工具，且代码以 vibe coding 方式完成。提供的内容没有说明完成度、是否可玩或测试结果。",
+      "target": "Jibbers 游戏试玩版",
+      "metric": "作者自述需并用 REA、Ghidra、Kuna 等工具，项目难度很高"
+    }
+  },
+  "d-60011805e9": {
+    "hash": "85e13519d71f",
+    "en": {
+      "title": "Building a 3D Mac app with REA to control physical devices at home",
+      "summary": "The author first used REA to reverse engineer the lighting and air conditioner apps, then built a Mac app with the Monid API and Opus 5.5 in Claude Code. The finished app controls a HomePod, TV, air quality device, air conditioner and lights from a three.js 3D scene.",
+      "target": "Home smart devices and the lighting and air conditioner apps",
+      "metric": "Controls HomePod, TV, air conditioner, lights and other physical devices from a 3D scene"
+    },
+    "zh-CN": {
+      "title": "用 REA 打造控制家中实体设备的 3D Mac App",
+      "summary": "作者先用 REA 逆向灯具与空调的 App，再搭配 Monid API 和 Claude Code 中的 Opus 5.5 开发 Mac App。成品可在 three.js 3D 场景中控制 HomePod、电视、空气质量设备、空调和灯光。",
+      "target": "家中智能设备及灯具、空调 App",
+      "metric": "在 3D 场景中控制 HomePod、电视、空调、灯光等实体设备"
+    }
+  },
+  "d-408c5b67ed": {
+    "hash": "9ac2d914fbea",
+    "en": {
+      "title": "Testing a small model with REA on porting SoR 2 to Godot",
+      "summary": "The author used Qwen 4 35B for a reverse-engineered port of SoR 2 to Godot, with Opus 5.5 periodically checking and correcting it, and is now considering giving up. The author notes that a similar project was previously finished with Opus 4.8 and Neon in under 2 days (including pauses), and that small models still struggle with large projects.",
+      "target": "SoR 2 (port to Godot)",
+      "metric": "Under 2 days with Opus 4.8 and Neon; Qwen 4 has been running for several days"
+    },
+    "zh-CN": {
+      "title": "用 REA 测试小模型将《SoR 2》移植到 Godot",
+      "summary": "作者用 Qwen 4 35B 做《SoR 2》到 Godot 的逆向移植，并用 Opus 5.5 定期检查纠正，目前正考虑放弃。作者指出，同类项目此前用 Opus 4.8 和 Neon 不到 2 天就完成了（含暂停），小模型面对大型项目仍很吃力。",
+      "target": "《SoR 2》（移植到 Godot）",
+      "metric": "Opus 4.8 与 Neon 不到 2 天完成；Qwen 4 已运行数天"
+    }
+  },
+  "d-7d498cc0cc": {
+    "hash": "169b4b9702b2",
+    "en": {
+      "title": "Bringing a pentest and reversing toolkit with REA to non-rooted phones",
+      "summary": "The author ported ARTEX to non-rooted Android, isolating the control and execution sides with two UIDs, bundling the rea@6.4.0 MCP and offering optional modules such as Ghidra and APK Studio. The project includes an APK release page for installation and a technical report, and the author says it has been verified on a Galaxy S24 Ultra.",
+      "target": "On-device pentest and reversing environment on a non-rooted Android phone (Galaxy S24 Ultra)",
+      "metric": "Ghidra ARM64 module passed 8/8 rea doctor tests; REA MCP provides 170 tools"
+    },
+    "zh-CN": {
+      "title": "把含 REA 的渗透与逆向工具集搬上免 root 手机",
+      "summary": "作者将 ARTEX 移植到未 root 的 Android，用双 UID 隔离控制端与执行端，内置 rea@6.4.0 MCP，并提供 Ghidra、APK Studio 等可选模块。项目附有安装用 APK 发布页和技术报告，作者称已在 Galaxy S24 Ultra 上验证。",
+      "target": "免 root Android 手机上的本机渗透与逆向环境（Galaxy S24 Ultra）",
+      "metric": "Ghidra ARM64 模块在 rea doctor 8/8 测试中通过；REA MCP 提供 170 个工具"
+    }
+  },
+  "d-0b487b80ca": {
+    "hash": "428182a37d10",
+    "en": {
+      "title": "Field notes: small models tend to drift from the plan in long REA sessions",
+      "summary": "In ongoing experiments with Qwen 4, the author found that it and other small models forget the original plan in very long sessions and need more babysitting. The author suggests trying a stronger model as orchestrator, since most of the work is grunt work such as decompiling with REA.",
+      "target": "Long-running reverse engineering with small models such as Qwen 4",
+      "metric": "Small models lose the original plan in very long sessions and need more supervision"
+    },
+    "zh-CN": {
+      "title": "实验心得：小模型在长时间 REA 工作中容易偏离计划",
+      "summary": "作者持续试验 Qwen 4，发现它和其他小模型在超长会话中会忘记原定计划，需要更多人工看护。作者建议可以尝试让更强的模型担任协调者，因为大部分工作是用 REA 反编译之类的体力活。",
+      "target": "Qwen 4 等小模型的长时程逆向工作",
+      "metric": "小模型在超长会话中会丢失原始计划，需要更多看护"
+    }
   }
 }

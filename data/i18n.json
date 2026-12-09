@@ -26128,5 +26128,170 @@
       "target": "多代理协作与模型路由工具包",
       "metric": "自述整合 46 家供应商、438 个免费模型"
     }
+  },
+  "d-939af20eea": {
+    "hash": "76effc1fa7d5",
+    "en": {
+      "title": "Testing How Long Encryption Can Stall REA Reverse Engineering",
+      "summary": "The author tests how well their own encryption protection holds up against REA analysis: information that originally surfaced in about 10 seconds took 8 days after encryption. The author also admits that running REA persistently will still crack it, but considers it suitable for protecting publicly released demos.",
+      "target": "A program protected with the author's own encryption",
+      "metric": "Time to extract information stretched from 10 seconds to 8 days"
+    },
+    "zh-CN": {
+      "title": "实测加密防护能拖延 REA 逆向多久",
+      "summary": "作者测试自己的加密防护对抗 REA 分析的效果，原本约 10 秒就能得出信息，加密后延缓到 8 天。作者也坦言持续用 REA 跑仍会破解，但适合用来保护对外发布的 demo。",
+      "target": "作者自己加密保护的程序",
+      "metric": "得出信息的时间从 10 秒拉长到 8 天"
+    }
+  },
+  "d-4c163fa319": {
+    "hash": "1ad2d7085f60",
+    "en": {
+      "title": "Packaging the REA CLI as an APK That Runs on Android Phones",
+      "summary": "A Node.js runtime is embedded in the APK so that rea-agents 7.0.0 runs directly on the phone. Environment checks and unpacking work in testing, but decompilation features are unavailable because the external engines required for deep analysis cannot run on Android.",
+      "target": "rea-agents 7.0.0 on an Android phone",
+      "metric": "Successfully unpacked a 2.4 MB APK in testing, extracting the manifest, dex, and resource files"
+    },
+    "zh-CN": {
+      "title": "把 REA CLI 打包成可在 Android 手机上运行的 APK",
+      "summary": "在 APK 内嵌 Node.js 运行环境，让 rea-agents 7.0.0 直接在手机上运行。实测可执行环境检查与解包，但由于深度分析所需的外部引擎无法在 Android 上运行，反编译类功能不可用。",
+      "target": "Android 手机上的 rea-agents 7.0.0",
+      "metric": "用 2.4 MB APK 实测解包成功，提取出 manifest、dex 与资源文件"
+    }
+  },
+  "d-f9e5ee4d3d": {
+    "hash": "924413f61f14",
+    "en": {
+      "title": "Building an REA Add-on for Per-File Analysis and Screen Capture on Large Targets",
+      "summary": "A wrapper tool built without modifying REA: it runs JavaScript application analysis file by file, with resume support, result merging, and coverage reports, plus a read-only screen crawler that maps screenshots to Evidence. The author reports that giving each job its own root directory made single-file analysis noticeably faster.",
+      "target": "Large bundled JavaScript applications",
+      "metric": "In a 14,000-file test tree, single-file analysis dropped from about 48 seconds to 2 seconds (author-reported)"
+    },
+    "zh-CN": {
+      "title": "为大型目标打造 REA 逐文件分析与界面截取插件",
+      "summary": "在不修改 REA 的前提下封装一层工具：逐文件执行 JavaScript 应用分析，支持断点续跑、结果合并与覆盖率报告，另有只读界面爬虫将截图对应到 Evidence。作者表示，每个任务改用独立根目录后，单文件分析明显加快。",
+      "target": "大型 JavaScript 打包应用",
+      "metric": "在 14,000 个文件的测试目录树中，单文件分析约从 48 秒降至 2 秒（作者自述）"
+    }
+  },
+  "d-8a21058a2d": {
+    "hash": "cd81b58a3c77",
+    "en": {
+      "title": "Testing a self-made game with REA and building a pre-release protection tool",
+      "summary": "The author developed Game Release Guard, an open-source tool that raises the cost of reverse engineering by stripping debug information, using per-build random seeds, encryption, and symbol protection. By the author's account, REA began spilling internal information after about 10 seconds without protection; with protection in place, 8 days of their own analysis attempts still failed to crack it.",
+      "target": "Self-made small game and game engine builds",
+      "metric": "Information leaked in 10 seconds unprotected; uncracked after 8 days protected (author's claim)"
+    },
+    "zh-CN": {
+      "title": "用 REA 实测自制游戏，并开发出货前防护工具",
+      "summary": "作者开发开源工具 Game Release Guard，通过移除调试信息、逐版随机种子、加密与符号保护来提高逆向成本。作者自述防护前 REA 约 10 秒就开始吐出内部信息，防护后自行尝试解析 8 天仍未解开。",
+      "target": "自制小游戏与游戏引擎构建版本",
+      "metric": "防护前 10 秒泄出信息，防护后 8 天未解开（作者自述）"
+    }
+  },
+  "d-ec7b4f7d74": {
+    "hash": "1336bec123a0",
+    "en": {
+      "title": "Tutorial: Reverse engineering mobile apps with REA in Termux on a phone",
+      "summary": "Part two of a Russian-language video tutorial showing how to reverse engineer mobile apps using REA with Termux. The excerpt does not name the specific app or describe the final results.",
+      "target": "Mobile apps (Termux environment)",
+      "metric": "Tutorial on running the reverse engineering workflow directly on a phone"
+    },
+    "zh-CN": {
+      "title": "教程：在手机 Termux 上用 REA 逆向移动应用",
+      "summary": "俄语视频教程的第二部分，演示用 REA 搭配 Termux 对移动应用进行逆向工程。节选内容未说明具体应用名称与最终成果。",
+      "target": "移动应用（Termux 环境）",
+      "metric": "直接在手机上操作逆向流程的教程"
+    }
+  },
+  "d-f1cb5338e9": {
+    "hash": "5696d011e038",
+    "en": {
+      "title": "Video introducing REA and how to use it to recreate software",
+      "summary": "A Chinese-language video explains what REA, a trending GitHub project, is and promises step-by-step guidance for everyday users on recreating software through reverse engineering. The excerpt provides no specific target or verifiable results.",
+      "target": "Getting started with REA and recreating software",
+      "metric": "Step-by-step beginner tutorial; no concrete results listed"
+    },
+    "zh-CN": {
+      "title": "视频介绍 REA 以及用它复刻软件的方法",
+      "summary": "中文视频讲解 GitHub 热门项目 REA 是什么，并主打手把手教普通用户用逆向方式复刻软件。节选内容未提供具体目标或可验证成果。",
+      "target": "REA 入门与软件复刻",
+      "metric": "手把手入门教程，未列具体成果"
+    }
+  },
+  "d-0a94a9ab66": {
+    "hash": "388f6a003de9",
+    "en": {
+      "title": "Testing a local model on porting a Godot game to macOS with REA",
+      "summary": "The author used “port this Godot game to macOS using REA” as a test task to evaluate the quantized Inkling-2-mini-Derisked model. By the author's account, the model completed it from a single prompt, but no code or evidence was provided.",
+      "target": "macOS port of a Godot game",
+      "metric": "Porting test completed zero-shot in one go (author's claim)"
+    },
+    "zh-CN": {
+      "title": "测试本地模型用 REA 将 Godot 游戏移植到 macOS",
+      "summary": "作者以“用 REA 把这款 Godot 游戏移植到 macOS”作为测试题，评估 Inkling-2-mini-Derisked 量化模型。作者自述模型一次提示即完成，但未附代码或证据。",
+      "target": "Godot 游戏的 macOS 移植",
+      "metric": "零样本一次完成移植测试（作者自述）"
+    }
+  },
+  "d-b5739a2edf": {
+    "hash": "1ce1f9f02fe3",
+    "en": {
+      "title": "Rebuilding OpenAI's capture plugin with REA and open-sourcing it",
+      "summary": "The author used REA with Gemini 4 Neon in Antigravity to rebuild OpenAI's capture plugin. The result works with any coding agent and is fully open source.",
+      "target": "OpenAI's capture plugin",
+      "metric": "Rebuilt in a few hours, 100% open-sourced as open-capture"
+    },
+    "zh-CN": {
+      "title": "用 REA 复刻 OpenAI 截取插件并开源",
+      "summary": "作者用 REA 搭配 Antigravity 中的 Gemini 4 Neon，重建了 OpenAI 的截取插件。成品可供任何 coding agent 使用，并已完全开源。",
+      "target": "OpenAI 的截取（capture）插件",
+      "metric": "数小时完成复刻，100% 开源为 open-capture"
+    }
+  },
+  "d-8fa313fc4d": {
+    "hash": "6bd73bede4e3",
+    "en": {
+      "title": "7-agent swarm reverse-engineers Antigravity with REA and upgrades a cleaner tool",
+      "summary": "The author launched 7 AI agents inside Antigravity and used REA 7.0.0 to tear down the newly released v2.39.0 in real time. The public antigravity-cleaner project was upgraded in parallel with the analysis.",
+      "target": "Antigravity v2.39.0",
+      "metric": "7 agents analyzing in parallel, with results reflected in the public antigravity-cleaner repo"
+    },
+    "zh-CN": {
+      "title": "7 代理群用 REA 逆向 Antigravity 并升级清理工具",
+      "summary": "作者在 Antigravity 内启动 7 个 AI 代理，搭配 REA 7.0.0 实时拆解新发布的 v2.39.0。分析的同时，并行升级了公开的 antigravity-cleaner 项目。",
+      "target": "Antigravity v2.39.0",
+      "metric": "7 个代理并行分析，成果对应公开 repo antigravity-cleaner"
+    }
+  },
+  "d-a6e9e726f2": {
+    "hash": "90872338974e",
+    "en": {
+      "title": "Agent swarm uncovers hidden feature flags in Antigravity",
+      "summary": "The author lists what the agent swarm found in Antigravity, including flags for remote-controlled browser streaming, Chrome cookie import, and Computer Use Hub. It also found a quota reset API, an isolated-workspace Battle Mode, and region and eligibility restrictions; the excerpt includes no supporting evidence.",
+      "target": "Google Antigravity",
+      "metric": "Found the ClaimBankedQuotaReset quota reset API and multiple sets of hidden flags"
+    },
+    "zh-CN": {
+      "title": "用代理群挖出 Antigravity 的隐藏功能开关",
+      "summary": "作者列出了代理群在 Antigravity 中的发现，包括远程控制浏览器串流、Chrome Cookie 导入、Computer Use Hub 等功能开关。此外还找到配额重置 API、隔离工作区的 Battle Mode，以及地区与资格限制机制；节选未附验证证据。",
+      "target": "Google Antigravity",
+      "metric": "发现 ClaimBankedQuotaReset 配额重置 API 与多组隐藏功能开关"
+    }
+  },
+  "d-14facab276": {
+    "hash": "8a20424915ac",
+    "en": {
+      "title": "Dissecting Antigravity with REA and building a hidden-feature unlocker",
+      "summary": "One agent used REA to analyze the 234MB language_server executable and app.asar while other agents wrote code in parallel. The author says they fixed a false positive in asar-doctor and built a reversible Hub feature unlocker.",
+      "target": "language_server and app.asar in Antigravity v2.39.0",
+      "metric": "Reversibly unlocks 13 hidden flags"
+    },
+    "zh-CN": {
+      "title": "用 REA 拆解 Antigravity 并制作隐藏功能解锁器",
+      "summary": "一个代理用 REA 分析 234MB 的 language_server 可执行文件与 app.asar，其他代理同步编写代码。作者表示已修复 asar-doctor 的误判，并做出可还原的 Hub 功能解锁器。",
+      "target": "Antigravity v2.39.0 的 language_server 与 app.asar",
+      "metric": "可还原地解锁 13 个隐藏功能开关"
+    }
   }
 }

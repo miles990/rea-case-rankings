@@ -23,15 +23,6 @@
       "scored_by": "sonnet"
     },
     {
-      "url": "https://github.com/rara-gta/rea-suburb-agent-rankings",
-      "title": "rara-gta/rea-suburb-agent-rankings: ARCHIVED 2026-12-09 - REA Find-an-Agent suburb ranking snapshot pipeline: code, runb",
-      "source": "GitHub",
-      "found": "2026-12-09",
-      "relevant": false,
-      "scored": "2026-12-09",
-      "scored_by": "sonnet"
-    },
-    {
       "url": "https://github.com/purexmalice/rea-harness",
       "title": "purexmalice/rea-harness: Open-source add-ons that wrap REA (rea-agents on npm) for big targets. MIT.",
       "author": "purexmalice",
@@ -53,15 +44,6 @@
       "scored_by": "sonnet"
     },
     {
-      "url": "https://github.com/blsphmicwillow/reverse-toolkit",
-      "title": "blsphmicwillow/reverse-toolkit: Reverse Toolkit (REA): automatic static reverse-engineering app - feed it any app or bin",
-      "source": "GitHub",
-      "found": "2026-12-09",
-      "relevant": false,
-      "scored": "2026-12-09",
-      "scored_by": "sonnet"
-    },
-    {
       "url": "https://github.com/hozin-king/rea-apk",
       "title": "hozin-king/rea-apk: REA reverse-engineering di Android (Node embedded, local-only)",
       "author": "hozin-king",
@@ -79,15 +61,6 @@
       "category": "工具鏈",
       "status": "tested",
       "wow": 2,
-      "scored": "2026-12-09",
-      "scored_by": "sonnet"
-    },
-    {
-      "url": "https://github.com/nizamiceferli57-maker/rea-v2",
-      "title": "nizamiceferli57-maker/rea-v2: REA v2 — AI Agent Skills & Multi-Language Tooling Framework",
-      "source": "GitHub",
-      "found": "2026-12-09",
-      "relevant": false,
       "scored": "2026-12-09",
       "scored_by": "sonnet"
     },
@@ -263,6 +236,244 @@
       "scored_by": "sonnet"
     },
     {
+      "url": "https://bsky.app/profile/garrytan-mir-rt.selfhosted.social/post/2djaz4ms2oi22",
+      "title": "RT @JinjingLiang: REA will possibly be the #1 GitHub repo of all time by end of year",
+      "author": "garrytan-mir-rt.selfhosted.social",
+      "date": "2026-12-08",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "轉推稱 REA 可能成為史上最多星 GitHub 專案",
+      "summary": "這是一則轉推貼文，推測 REA 年底可能成為 GitHub 第一名的專案，並提到舊金山有人把 REA 當動詞用。內容為評論與轉述，沒有實際使用或逆向成果。",
+      "target": "REA 專案的社群聲量",
+      "metric": "無具體成果，僅預測可能成為 GitHub 榜首",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/agentichuman/status/2130423982633648264",
+      "title": "Antigravity rejects using REA at least for non Google employees, so delete your post pls or make it work",
+      "author": "@agentichuman",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 19,
+      "pop": {
+        "likes": 19,
+        "views": 1993
+      },
+      "lang": "en",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "回報 Antigravity 對非 Google 員工拒絕使用 REA",
+      "summary": "作者指出 Antigravity 不允許非 Google 員工使用 REA，並要求原貼文刪除或修正。內容為簡短的使用問題回報，沒有逆向分析或成果。",
+      "target": "Antigravity 與 REA 的相容性",
+      "metric": "回報非 Google 員工無法使用",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/SpiraleZone1/status/2130382934729515451",
+      "title": "Une connerie à ne pas faire ? Ne pas downloader Reverse Engineer Anything sur un ordi portable. Si vous n'avez pas Claude Code, c'est pas la",
+      "author": "@SpiraleZone1",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 61
+      },
+      "lang": "fr",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "抱怨在筆電上安裝 REA 導致 LM Studio 卡住",
+      "summary": "作者以法文表示沒有 Claude Code 就不必在筆電下載 REA，因為 LM Studio 會卡死。內容只是使用心得與抱怨，沒有逆向成果。",
+      "target": "筆電上的 REA 與 LM Studio 使用體驗",
+      "metric": "LM Studio 卡住（作者自述）",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/heresaguyx/status/2130281936039846092",
+      "title": "to viciado no REA com claude, to simplesmente fazendo engenharia reversa de tudo que eu uso e tenho ideias pra melhorar",
+      "author": "@heresaguyx",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 30
+      },
+      "lang": "en",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "用 REA 搭配 Claude 對日常使用的工具做逆向並構思改進",
+      "summary": "作者自述沉迷於用 REA 搭配 Claude，對自己使用的各種東西進行逆向工程並想出改進點。內容沒有具體目標、方法或成果。",
+      "target": "作者日常使用的各種軟體或工具（未具體說明）",
+      "metric": "無具體成果，僅作者自述",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/daiweige98856/status/2130145681838841981",
+      "title": "短板也得说：原生二进制深挖要另外装引擎。本机自检：Ghidra（免费）没装，Hopper/IDA 是付费的。只装 rea 的话，二进制那层是瘸的。",
+      "author": "@daiweige98856",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 8
+      },
+      "lang": "zh",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "自檢指出 REA 原生二進位分析需另外安裝 Ghidra 等引擎",
+      "summary": "作者在本機自檢，發現 Ghidra 未安裝，Hopper 與 IDA 為付費軟體。結論是只裝 REA 的話，原生二進位分析那一層能力不完整。",
+      "target": "REA 的原生二進位分析能力與依賴引擎",
+      "metric": "Ghidra 未安裝，原生二進位層需額外引擎",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/daiweige98856/status/2130145505451933965",
+      "title": "MCP 那头也通了：握手 2.5 秒，server 版本 7.0.0。不用配 key，stdio 直连就能用。",
+      "author": "@daiweige98856",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 7
+      },
+      "lang": "zh",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "實測 REA 的 MCP 連線，stdio 直連握手成功",
+      "summary": "作者測試 REA 的 MCP 端，以 stdio 直接連線，不需設定 key 即可使用。握手耗時 2.5 秒，server 版本為 7.0.0。",
+      "target": "REA 的 MCP server",
+      "metric": "握手 2.5 秒，server 版本 7.0.0",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/daiweige98856/status/2130145343400485159",
+      "title": "它还真找到了东西：一个没被调用过的 secretTax 函数，和藏在里面的 1.13 这个数。连“死代码”都翻出来了。",
+      "author": "@daiweige98856",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 9
+      },
+      "lang": "zh",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "用 REA 在測試應用中找出未被呼叫的 secretTax 死代碼與 1.13 數值",
+      "summary": "作者用 REA 分析自己寫的小應用，找出一個從未被呼叫的 secretTax 函式。函式中藏有 1.13 這個數值，連死代碼也被翻出來。",
+      "target": "作者自製的小型 JS 測試應用",
+      "metric": "找到未被呼叫的 secretTax 函式與其中的 1.13",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 3,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/daiweige98856/status/2130145188958138633",
+      "title": "我实测了 JS 那条路：自己写了个 4 文件小应用，npx 跑分析，5.8 秒出结果。3 个模块、105 个 AST 节点全解析，0 失败。",
+      "author": "@daiweige98856",
+      "date": "2026-12-08",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 8
+      },
+      "lang": "zh",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "實測 REA 的 JS 分析路徑：自製 4 檔小應用以 npx 分析",
+      "summary": "作者自己寫了一個 4 檔案的小應用，以 npx 執行 REA 的 JS 分析。5.8 秒內完成，解析 3 個模組、105 個 AST 節點，沒有失敗。",
+      "target": "作者自製的 4 檔案 JS 小應用",
+      "metric": "5.8 秒完成，3 個模組、105 個 AST 節點全解析，0 失敗",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/Zmang-Tech/dsh-reverse-engine",
+      "title": "Zmang-Tech/dsh-reverse-engine: Reverse-engineering workspace plugin for DeepSeek Harness (DSH): an agent tool bridge over 274 local REA analysis operations, plus a sidebar console with engine status, a runnable tool catalog and one-click MCP registration. · REA 逆向分析工作台",
+      "author": "Zmang-Tech",
+      "date": "2026-12-04",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 1,
+      "lang": "zh",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "為 DeepSeek Harness 開發 REA 逆向分析側邊欄外掛",
+      "summary": "目標是把 REA 引擎整合進 DeepSeek Harness。外掛提供側邊欄控制台、274 個工具目錄與可執行的 JSON 編輯器，並可一鍵為 43 種 agent 客戶端註冊 MCP。成果為整合外掛，未包含對具體目標的逆向結果。",
+      "target": "DeepSeek Harness 與 REA 引擎整合",
+      "metric": "涵蓋 274 個 REA 工具與 43 種客戶端註冊",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/TonyD2F/rea-pro",
+      "title": "TonyD2F/rea-pro: Reverse Engineer Anything / Craft anything Lite Skill. Ubuntu proot compatible ",
+      "author": "TonyD2F",
+      "date": "2026-11-22",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "為 Termux/proot 打造以證據為本的 REA 輕量逆向技能包",
+      "summary": "目標是讓 AI agent 在 Android 上 Ubuntu proot 環境以純 CLI 工具做逆向。作者提供 SKILL.md、doctor.sh 環境檢測與 recon.sh 目標盤點腳本，並加入證據帳本、續查協定與授權閘門。內容為工具與技能包，未呈現對具體目標的逆向成果。",
+      "target": "Termux/proot Ubuntu 環境下的 agent 逆向工作流程",
+      "metric": "SKILL.md 約 12 KB，附 doctor.sh 與 recon.sh 兩支腳本",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://github.com/infinuts/port2browser",
       "title": "infinuts/port2browser: An open-source AI agent skill that helps coding agents port offline games to run in modern web browsers",
       "author": "infinuts",
@@ -285,6 +496,33 @@
       "category": "工具鏈",
       "status": "shipped",
       "wow": 1,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/rara-gta/rea-suburb-agent-rankings",
+      "title": "rara-gta/rea-suburb-agent-rankings: ARCHIVED 2026-12-09 - REA Find-an-Agent suburb ranking snapshot pipeline: code, runb",
+      "source": "GitHub",
+      "found": "2026-12-09",
+      "relevant": false,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/blsphmicwillow/reverse-toolkit",
+      "title": "blsphmicwillow/reverse-toolkit: Reverse Toolkit (REA): automatic static reverse-engineering app - feed it any app or bin",
+      "source": "GitHub",
+      "found": "2026-12-09",
+      "relevant": false,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/nizamiceferli57-maker/rea-v2",
+      "title": "nizamiceferli57-maker/rea-v2: REA v2 — AI Agent Skills & Multi-Language Tooling Framework",
+      "source": "GitHub",
+      "found": "2026-12-09",
+      "relevant": false,
       "scored": "2026-12-09",
       "scored_by": "sonnet"
     },
@@ -348,6 +586,26 @@
       "category": "教學",
       "status": "reported",
       "wow": 2,
+      "scored": "2026-12-09",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://reamcp.dev/zh-cn/categories/formats-protocols",
+      "title": "文件格式与协议：REA 使用案例 · REA MCP",
+      "author": "Jiang-sustech @ Jiang-sustech",
+      "date": null,
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-09",
+      "relevant": true,
+      "title_zh": "用 REA 與 Ghidra 分析 ZWO ASIAIR 韌體並逆向 Drobo 5N 協定",
+      "summary": "REA-ZWO 專案以 REA 配合 Ghidra 分析 ZWO ASIAIR 天文盒子韌體，整理架構、跨代共性、JSON-RPC/INDI 通信協定與流程筆記，且不散布原廠韌體。另有 Drobo 5N 擁有者逆向其遠端控制協定，並發布可握手並列印狀態、系統、網路與磁碟資訊的 Python 腳本。節錄內容為彙整頁面的簡述。",
+      "target": "ZWO ASIAIR 韌體與 Drobo 5N 網路協定",
+      "metric": "發布可執行握手並讀取裝置狀態的 Python 腳本",
+      "category": "韌體 / 硬體",
+      "status": "shipped",
+      "wow": 3,
       "scored": "2026-12-09",
       "scored_by": "sonnet"
     },
@@ -67240,6 +67498,35 @@
   "runs": [
     {
       "date": "2026-12-09",
+      "added": 11,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 250,
+        "githubCode": 46,
+        "hackerNews": 26,
+        "qiita": 50,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 24
+      },
+      "scoring": {
+        "scored": 11,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 11
+        }
+      }
+    },
+    {
+      "date": "2026-12-09",
       "added": 17,
       "stats": {
         "githubShowAndTell": 19,
@@ -68112,36 +68399,7 @@
           "toClaude": 23
         }
       }
-    },
-    {
-      "date": "2026-11-26",
-      "added": 1,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 233,
-        "githubCode": 45,
-        "hackerNews": 29,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 0,
-          "irrelevant": 1,
-          "errors": 0,
-          "toClaude": 0
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-09T00:25:01.804Z"
+  "updatedAt": "2026-12-09T04:37:59.523Z"
 }

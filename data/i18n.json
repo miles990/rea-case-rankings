@@ -26293,5 +26293,110 @@
       "target": "Antigravity v2.39.0 的 language_server 与 app.asar",
       "metric": "可还原地解锁 13 个隐藏功能开关"
     }
+  },
+  "d-764fc9bca1": {
+    "hash": "7cefac47d2c6",
+    "en": {
+      "title": "Testing REA's MCP connection: direct stdio handshake succeeds",
+      "summary": "The author tested REA's MCP endpoint over a direct stdio connection, which works without configuring any key. The handshake took 2.5 seconds, and the server version is 7.0.0.",
+      "target": "REA's MCP server",
+      "metric": "Handshake in 2.5 seconds, server version 7.0.0"
+    },
+    "zh-CN": {
+      "title": "实测 REA 的 MCP 连接：stdio 直连握手成功",
+      "summary": "作者测试了 REA 的 MCP 端，通过 stdio 直接连接，无需配置 key 即可使用。握手耗时 2.5 秒，server 版本为 7.0.0。",
+      "target": "REA 的 MCP server",
+      "metric": "握手 2.5 秒，server 版本 7.0.0"
+    }
+  },
+  "d-b697b9c1bb": {
+    "hash": "28ba92a3c4fa",
+    "en": {
+      "title": "Testing REA's JS analysis path: a self-built 4-file app analyzed via npx",
+      "summary": "The author wrote a small 4-file app and ran REA's JS analysis on it via npx. It finished in 5.8 seconds, parsing 3 modules and 105 AST nodes with no failures.",
+      "target": "A 4-file JS mini app built by the author",
+      "metric": "Finished in 5.8 seconds; 3 modules and 105 AST nodes fully parsed, 0 failures"
+    },
+    "zh-CN": {
+      "title": "实测 REA 的 JS 分析路径：自制 4 文件小应用通过 npx 分析",
+      "summary": "作者自己写了一个 4 文件的小应用，通过 npx 运行 REA 的 JS 分析。5.8 秒内完成，解析 3 个模块、105 个 AST 节点，没有失败。",
+      "target": "作者自制的 4 文件 JS 小应用",
+      "metric": "5.8 秒完成，3 个模块、105 个 AST 节点全部解析，0 失败"
+    }
+  },
+  "d-080edd16b9": {
+    "hash": "2c23e070eec0",
+    "en": {
+      "title": "An evidence-based lightweight REA reverse-engineering skill pack for Termux/proot",
+      "summary": "The goal is to let an AI agent do reverse engineering on Android, inside an Ubuntu proot environment, using CLI tools only. The author provides SKILL.md, a doctor.sh environment check, and a recon.sh target inventory script, plus an evidence ledger, a resume protocol, and an authorization gate. This is a toolkit and skill pack; it does not present reverse-engineering results against a specific target.",
+      "target": "Agent reverse-engineering workflow in a Termux/proot Ubuntu environment",
+      "metric": "SKILL.md of about 12 KB, with two scripts: doctor.sh and recon.sh"
+    },
+    "zh-CN": {
+      "title": "为 Termux/proot 打造以证据为本的 REA 轻量逆向技能包",
+      "summary": "目标是让 AI agent 在 Android 上的 Ubuntu proot 环境中，仅用 CLI 工具进行逆向。作者提供了 SKILL.md、doctor.sh 环境检测脚本和 recon.sh 目标盘点脚本，并加入证据账本、续查协议与授权闸门。内容为工具与技能包，未展示针对具体目标的逆向成果。",
+      "target": "Termux/proot Ubuntu 环境下的 agent 逆向工作流程",
+      "metric": "SKILL.md 约 12 KB，附 doctor.sh 与 recon.sh 两个脚本"
+    }
+  },
+  "d-8c960b352d": {
+    "hash": "9c1394b10ac4",
+    "en": {
+      "title": "Using REA to Find the Uncalled secretTax Dead Code and the 1.13 Value in a Test App",
+      "summary": "The author used REA to analyze a small app they wrote themselves and found a secretTax function that is never called. The function holds a hidden value of 1.13, showing that REA can surface even dead code.",
+      "target": "A small self-made JS test app",
+      "metric": "Found the uncalled secretTax function and the 1.13 inside it"
+    },
+    "zh-CN": {
+      "title": "用 REA 在测试应用中找出未被调用的 secretTax 死代码与 1.13 数值",
+      "summary": "作者用 REA 分析自己编写的小应用,找出一个从未被调用的 secretTax 函数。函数中藏有 1.13 这个数值,连死代码也被翻了出来。",
+      "target": "作者自制的小型 JS 测试应用",
+      "metric": "找到未被调用的 secretTax 函数及其中的 1.13"
+    }
+  },
+  "d-1c482aa7d9": {
+    "hash": "e9c461d27a36",
+    "en": {
+      "title": "Analyzing ZWO ASIAIR Firmware with REA and Ghidra, and Reverse Engineering the Drobo 5N Protocol",
+      "summary": "The REA-ZWO project uses REA together with Ghidra to analyze the firmware of the ZWO ASIAIR astronomy box, documenting its architecture, cross-generation commonalities, the JSON-RPC/INDI communication protocols, and workflow notes, without redistributing the vendor firmware. Separately, a Drobo 5N owner reverse engineered its remote-control protocol and published a Python script that performs the handshake and prints status, system, network, and disk information. The excerpt is a brief summary from an aggregated page.",
+      "target": "ZWO ASIAIR firmware and the Drobo 5N network protocol",
+      "metric": "Published a Python script that performs the handshake and reads device status"
+    },
+    "zh-CN": {
+      "title": "用 REA 与 Ghidra 分析 ZWO ASIAIR 固件并逆向 Drobo 5N 协议",
+      "summary": "REA-ZWO 项目使用 REA 配合 Ghidra 分析 ZWO ASIAIR 天文盒子固件,整理了架构、跨代共性、JSON-RPC/INDI 通信协议与流程笔记,且不分发原厂固件。另有 Drobo 5N 用户逆向了其远程控制协议,并发布了可完成握手并打印状态、系统、网络与磁盘信息的 Python 脚本。节选内容为汇总页面的简述。",
+      "target": "ZWO ASIAIR 固件与 Drobo 5N 网络协议",
+      "metric": "发布可执行握手并读取设备状态的 Python 脚本"
+    }
+  },
+  "d-8aa82fd957": {
+    "hash": "20f9f8f4c60f",
+    "en": {
+      "title": "Building an REA Reverse-Engineering Sidebar Plugin for DeepSeek Harness",
+      "summary": "The goal is to integrate the REA engine into DeepSeek Harness. The plugin provides a sidebar console, a catalog of 274 tools, and an executable JSON editor, and can register MCP for 43 kinds of agent clients in one click. The result is an integration plugin; it does not include reverse-engineering findings on any specific target.",
+      "target": "Integration of DeepSeek Harness and the REA engine",
+      "metric": "Covers 274 REA tools and registration for 43 client types"
+    },
+    "zh-CN": {
+      "title": "为 DeepSeek Harness 开发 REA 逆向分析侧边栏插件",
+      "summary": "目标是把 REA 引擎集成进 DeepSeek Harness。插件提供侧边栏控制台、274 个工具目录和可执行的 JSON 编辑器,并可一键为 43 种 agent 客户端注册 MCP。成果为集成插件,不包含针对具体目标的逆向结果。",
+      "target": "DeepSeek Harness 与 REA 引擎集成",
+      "metric": "涵盖 274 个 REA 工具与 43 种客户端注册"
+    }
+  },
+  "d-9fe3c1d304": {
+    "hash": "9d1789ad9286",
+    "en": {
+      "title": "Self-Check Shows REA's Native Binary Analysis Requires Separately Installed Engines Like Ghidra",
+      "summary": "In a local self-check, the author found that Ghidra was not installed, and that Hopper and IDA are paid software. The conclusion is that with REA alone, the native binary analysis layer is incomplete.",
+      "target": "REA's native binary analysis capability and its engine dependencies",
+      "metric": "Ghidra not installed; the native binary layer needs additional engines"
+    },
+    "zh-CN": {
+      "title": "自检指出 REA 原生二进制分析需另外安装 Ghidra 等引擎",
+      "summary": "作者在本机自检,发现 Ghidra 未安装,Hopper 与 IDA 为付费软件。结论是只装 REA 的话,原生二进制分析这一层能力并不完整。",
+      "target": "REA 的原生二进制分析能力与依赖引擎",
+      "metric": "Ghidra 未安装,原生二进制层需额外引擎"
+    }
   }
 }

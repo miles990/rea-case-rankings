@@ -126258,62 +126258,70 @@
     },
     {
       "date": "2026-12-09",
-      "stars": 493705,
-      "stars_delta": 989,
+      "stars": 493866,
+      "stars_delta": 1150,
       "new": [
         "d-b5739a2edf",
         "d-8fa313fc4d",
         "d-a6e9e726f2",
         "d-14facab276",
+        "d-8c960b352d",
         "d-8a21058a2d",
+        "d-1c482aa7d9",
         "d-ec7b4f7d74",
         "d-f1cb5338e9",
         "d-0a94a9ab66",
         "d-939af20eea",
+        "d-8aa82fd957",
+        "d-9fe3c1d304",
+        "d-764fc9bca1",
+        "d-b697b9c1bb",
         "d-4c163fa319",
-        "d-f9e5ee4d3d"
+        "d-f9e5ee4d3d",
+        "d-080edd16b9"
       ],
       "stats": {
-        "count": 11,
+        "count": 18,
         "wow": {
-          "2": 6,
-          "3": 3,
+          "2": 11,
+          "3": 5,
           "4": 1,
           "5": 1
         },
         "type": {
-          "app": 4,
-          "case": 5,
+          "app": 8,
+          "case": 8,
           "learn": 2
         },
         "status": {
-          "shipped": 4,
-          "reported": 6,
+          "shipped": 7,
+          "reported": 10,
           "tested": 1
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "REA 復刻 OpenAI 擷取外掛並開源",
-          "summary": "當天排名第一的項目，是作者用 REA 搭配 Gemini 4 Neon 重建 OpenAI 的擷取外掛，並完整開源供各種 coding agent 使用。另有多則貼文用代理群拆解 Antigravity，挖出隱藏功能旗標，但部分發現未附驗證證據。防守面也有實測：開發者自述加上防護後，REA 取得內部資訊的時間從約 10 秒拉長到 8 天以上或約 8 天，顯示防護能拖延分析，但不代表無法破解。REA 星數達 493705，比前一個紀錄增加 989。"
+          "headline": "REA 星數增 1150，Antigravity 成為逆向焦點",
+          "summary": "REA GitHub 星數升至 493866，較前一個紀錄 492716 增加 1150。當天熱度最高的是有人用 REA 搭配 Antigravity 復刻 OpenAI 擷取外掛並開源；同時多位作者以代理群拆解 Antigravity 本身，找出隱藏功能旗標並製作解鎖器，但部分節錄未附驗證證據。另有作者實測加密防護能把 REA 的分析從約 10 秒拖到 8 天，也有人指出原生二進位分析需另裝 Ghidra 等引擎，顯示功能複製變快、而防護與驗證成為新的焦點。"
         },
         "en": {
-          "headline": "REA used to rebuild and open-source an OpenAI capture plugin",
-          "summary": "The day's top item rebuilds OpenAI's capture plugin with REA and Gemini 4 Neon, then releases it as open source for any coding agent. Other posts used agent swarms to take apart Antigravity and reported hidden feature flags, though some findings came without verification evidence. On the defensive side, self-reported tests say added protection stretched REA's time to extract internals from about 10 seconds to around 8 days, which delays analysis but does not guarantee it cannot be broken. REA reached 493,705 GitHub stars, up 989 from the previous record."
+          "headline": "REA hits 1,150 new stars as Antigravity becomes a reverse-engineering focus",
+          "summary": "REA's GitHub stars rose to 493,866, up 1,150 from the previous record of 492,716. The hottest item was an open-source rebuild of OpenAI's capture plugin made with REA and Antigravity. Several authors also used agent swarms to take Antigravity itself apart, finding hidden feature flags and building an unlocker, though some excerpts include no verification evidence. One author reported that encryption protection stretched REA's analysis from about 10 seconds to 8 days, and another noted that native binary analysis needs extra engines such as Ghidra. Together these suggest features are being cloned faster while protection and verification are becoming the focus."
         },
         "zh-CN": {
-          "headline": "REA 复刻 OpenAI 截取插件并开源",
-          "summary": "当天排名第一的项目，是作者用 REA 搭配 Gemini 4 Neon 重建 OpenAI 的截取插件，并完整开源供各种 coding agent 使用。另有多条帖子用代理群拆解 Antigravity，挖出隐藏功能开关，但部分发现未附验证证据。防守方面也有实测：开发者自述加上防护后，REA 获取内部信息的时间从约 10 秒拉长到 8 天左右，说明防护能拖延分析，但不代表无法破解。REA 星数达 493705，比前一个记录增加 989。"
+          "headline": "REA 星数增 1150，Antigravity 成为逆向焦点",
+          "summary": "REA GitHub 星数升至 493866,较前一个纪录 492716 增加 1150。当天热度最高的是有人用 REA 搭配 Antigravity 复刻 OpenAI 抓取插件并开源;同时多位作者以代理群拆解 Antigravity 本身,找出隐藏功能旗标并制作解锁器,但部分节选未附验证证据。另有作者实测加密防护能把 REA 的分析从约 10 秒拖到 8 天,也有人指出原生二进制分析需另装 Ghidra 等引擎,显示功能复制变快、而防护与验证成为新的焦点。"
         }
       },
       "signals": [
         "A",
+        "B",
         "G"
       ],
       "highlights": [
         "d-b5739a2edf",
-        "d-8a21058a2d",
-        "d-8fa313fc4d"
+        "d-939af20eea",
+        "d-14facab276"
       ],
       "rank": [
         "d-b5739a2edf",
@@ -126835,6 +126843,7 @@
         "d-e47190a16c",
         "d-a6e9e726f2",
         "d-14facab276",
+        "d-8c960b352d",
         "d-89517b45b0",
         "d-3dc971ce2d",
         "d-7196b2d73c",
@@ -126900,6 +126909,7 @@
         "d-95812085d2",
         "kingy-notes-exporter",
         "d-8a21058a2d",
+        "d-1c482aa7d9",
         "d-431fc0b056",
         "d-11f90c00fe",
         "d-0072a79fc9",
@@ -127319,6 +127329,7 @@
         "d-58c16f12d8",
         "d-586613e688",
         "d-9a1d98323f",
+        "d-8aa82fd957",
         "d-49c9b7ee07",
         "d-dc51d952d0",
         "d-59e75bc93a",
@@ -127460,6 +127471,9 @@
         "d-aaea2e8725",
         "d-d2077e5514",
         "d-712c5535cc",
+        "d-9fe3c1d304",
+        "d-764fc9bca1",
+        "d-b697b9c1bb",
         "d-d347647bd4",
         "d-0b62b50eef",
         "d-47a63b2f85",
@@ -127567,6 +127581,7 @@
         "d-3589c622c8",
         "d-0a296c8a10",
         "d-7c1ae0aee2",
+        "d-080edd16b9",
         "d-3b6126ffce",
         "d-53e9fe54bd",
         "d-a89b79210c",
@@ -128136,6 +128151,7 @@
         "d-e7a32c316d",
         "d-2ec3b33c8d",
         "d-87d4e124df",
+        "d-56b749f27f",
         "d-e39eeb916c",
         "d-16b081278a",
         "d-38b40bc8ce",
@@ -128627,6 +128643,7 @@
         "d-a839ebacae",
         "d-ecb11f25bf",
         "d-aa49193fb4",
+        "d-0ebbf1f508",
         "d-acf14df561",
         "d-2c2353b06c",
         "d-0c36d335f9",
@@ -128683,6 +128700,7 @@
         "d-2e3ebaa6de",
         "d-aeedf9cffd",
         "d-0c184ab02d",
+        "d-1bfa64f1cb",
         "d-3fc2e72817",
         "d-cb6e2e264b",
         "d-0d66e9dae7",
@@ -128963,6 +128981,7 @@
         "d-e776c1c4c1",
         "d-2761852b3d",
         "d-2f09a54a93",
+        "d-9ecb782cc4",
         "d-b6d5653661",
         "d-efe062a08e",
         "d-0c5dfa5ad9",
@@ -129408,31 +129427,33 @@
     "to": "2026-12-09",
     "text": {
       "zh-TW": {
-        "headline": "REA 擴向整合與移植，驗證仍是分水嶺",
-        "summary": "本週前段的亮點是可核對的重建成果，例如 DX-Ball 音效邏輯與原版 3,205 筆案例全數吻合、只分析執行檔重建 Untangle 時 54 項主張有 52 項正確，老遊戲移植也成為焦點，但各案例驗證深淺差很多。同時 REA 持續被接進其他工具、外掛與 Agent 技能，不少整合項目仍只展示流程，缺少對真實目標的成果。後段開始出現成本與模型能力的限制：預設 MCP 約占 11.4 萬 Token，小模型在超長任務中容易忘記計畫。最後兩天的焦點延伸到外掛復刻、家中裝置控制與防分析實測，其中防護拖延分析的效果仍屬開發者自述。",
-        "watch": "可留意精簡工具面的做法（如 leanrea）能否在更多模型與機器上重現，目前它只有單一環境的測試。想找切入點，可從老軟體移植的差異測試與證據報告工具著手，並用自己有權分析的目標實測。另可追蹤裝置控制與防分析案例是否補上可重現步驟，硬體方向目前只有零星案例，還不能視為趨勢。"
+        "headline": "功能複製越來越快，驗證與防護成為新的稀缺價值",
+        "summary": "本週 REA 星數從約 48.8 萬升至 49.4 萬，天天都有成長。早期亮點是 V100 驅動、IDM 複製品、DX-Ball 音效重建，後者做到 3,205 筆案例全數吻合。中段重心轉到老遊戲移植，驗證深淺不一，從逐幀比對到只有作者自述都有；12-07 的 Untangle 案例則是 54 項主張對 52 項。收尾時 Antigravity 復刻與拆解出現，同時有實測顯示加密防護能把分析從約 10 秒拖到 8 天，焦點從「能不能做出來」轉向「如何證明」與「如何防護」。驗證訊號（B）本週有 6 天出現，生態擴張（G）有 5 天，硬體互通（D）與平台限制（E）則完全沒有出現。",
+        "watch": "留意附帶測試、位元組或逐幀比對的案例，這類證據完整的成果比單純展示更有價值，也是做驗證工具、評分標準的切入點。另外可追蹤兩件事：Antigravity 隱藏功能旗標的說法是否有人補上驗證，以及 REA 預設 MCP 載入 274 個工具、約 11.4 萬 Token 的成本問題，精簡方案 leanrea 是否有更多模型與機器的測試。"
       },
       "en": {
-        "headline": "REA spreads wider; proof still sets work apart",
-        "summary": "Early in the week the standouts were checkable rebuilds: DX-Ball audio logic matched all 3,205 cases, and an Untangle rebuild from the executable alone got 52 of 54 claims right, while old-game ports drew attention with very uneven verification. Meanwhile REA kept being wired into other tools, plugins and agent skills, though many integrations showed workflows without results on real targets. Limits on cost and model capability then surfaced: the default MCP setup loads about 114k tokens, and smaller models tended to lose their plan on very long tasks. The last two days reached into plugin recreation, home device control and anti-analysis testing, where the reported delay from protections rests on the developer's own account.",
-        "watch": "Check whether leaner tool surfaces such as leanrea hold up across more models and machines, since it has only been tested in one setup. A practical opening is tooling for differential tests and evidence reports in legacy ports, tried on targets you are authorized to analyze. Also watch for reproducible steps in the device control and anti-analysis cases; hardware examples are still too scattered to call a trend."
+        "headline": "Features clone faster; verification and protection become the scarce value",
+        "summary": "REA's GitHub stars climbed from roughly 488K to 494K this week, rising every day. Early highlights were the V100 driver work, an IDM clone, and a DX-Ball audio rebuild that matched all 3,205 test cases. The middle of the week centered on old-game ports, with verification ranging from frame-by-frame comparison to author-only claims; the Untangle case on 12-07 got 52 of 54 claims right. The week closed with the Antigravity clone and teardown, plus a test showing encryption protection stretching REA's analysis from about 10 seconds to 8 days. The focus is shifting from whether something can be built to how it is proven and defended. Verification (B) appeared on 6 days and ecosystem expansion (G) on 5, while hardware interop (D) and platform limits (E) did not appear at all.",
+        "watch": "Look for cases that ship with tests, byte-level or frame-level comparisons, since well-evidenced results are worth more than demos and point to openings for verification tooling and grading standards. Also track whether the Antigravity hidden-flag claims get independently verified, and whether the leanrea alternative gets tested on more models and machines, given REA's default MCP loads 274 tools and about 114K tokens."
       },
       "zh-CN": {
-        "headline": "REA 扩向集成与移植，验证仍是分水岭",
-        "summary": "本周前段的亮点是可核对的重建成果，例如 DX-Ball 音效逻辑与原版 3,205 个用例全部吻合、只分析可执行文件重建 Untangle 时 54 项主张有 52 项正确，老游戏移植也成为焦点，但各案例的验证深浅差别很大。同时 REA 持续被接入其他工具、插件与 Agent 技能，不少集成项目仍只展示流程，缺少针对真实目标的成果。后段开始显现成本与模型能力的限制：默认 MCP 约占 11.4 万 Token，小模型在超长任务中容易忘记计划。最后两天的焦点延伸到插件复刻、家中设备控制与防分析实测，其中防护拖慢分析的效果仍属开发者自述。",
-        "watch": "可留意精简工具面的做法（如 leanrea）能否在更多模型与机器上复现，目前它只有单一环境的测试。想找切入点，可从老软件移植的差分测试与证据报告工具着手，并用自己有权分析的目标实测。另可跟踪设备控制与防分析案例是否补上可复现步骤，硬件方向目前只有零星案例，还不能视为趋势。"
+        "headline": "功能复制越来越快，验证与防护成为新的稀缺价值",
+        "summary": "本周 REA 星数从约 48.8 万升至 49.4 万，每天都有增长。早期亮点是 V100 驱动、IDM 复制品、DX-Ball 音效重建，后者做到 3,205 个案例全部吻合。中段重心转到老游戏移植，验证深浅不一，从逐帧比对到只有作者自述都有；12-07 的 Untangle 案例则是 54 项主张对 52 项。收尾时出现 Antigravity 复刻与拆解，同时有实测显示加密防护能把分析从约 10 秒拖到 8 天，焦点从“能不能做出来”转向“如何证明”与“如何防护”。验证信号（B）本周有 6 天出现，生态扩张（G）有 5 天，硬件互通（D）与平台限制（E）则完全没有出现。",
+        "watch": "留意附带测试、字节或逐帧比对的案例，这类证据完整的成果比单纯展示更有价值，也是做验证工具、评分标准的切入点。另外可跟踪两件事：Antigravity 隐藏功能开关的说法是否有人补上验证，以及 REA 默认 MCP 加载 274 个工具、约 11.4 万 Token 的成本问题，精简方案 leanrea 是否有更多模型与机器的测试。"
       }
     },
     "rising": [
+      "B",
       "G",
-      "F"
+      "A"
     ],
     "fading": [
-      "B"
+      "D",
+      "E"
     ],
     "tally": {
       "A": 4,
-      "B": 5,
+      "B": 6,
       "C": 4,
       "D": 0,
       "E": 0,

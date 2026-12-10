@@ -26398,5 +26398,260 @@
       "target": "REA 的原生二进制分析能力与依赖引擎",
       "metric": "Ghidra 未安装,原生二进制层需额外引擎"
     }
+  },
+  "d-b43527ec5d": {
+    "hash": "2d5773763f17",
+    "en": {
+      "title": "Backdoor audit of CUDA and Metal solvers finds no malicious behavior",
+      "summary": "The author searched the CUDA and Metal solvers of a Bitcoin-related tool for backdoors. The result was negative: no hardcoded addresses or keys, no ssh, wallet or mnemonic access, no telemetry, and no sockets in the solvers. This is the author's own audit conclusion.",
+      "target": "CUDA / Metal solvers (Bitcoin vault tool)",
+      "metric": "Zero hardcoded addresses/keys, zero telemetry, zero sockets"
+    },
+    "zh-CN": {
+      "title": "对 CUDA 与 Metal 求解器做后门审查，未发现恶意行为",
+      "summary": "作者针对某个比特币相关工具的 CUDA 与 Metal 求解器进行后门搜索。结果为否定：没有硬编码地址或密钥，没有 ssh、钱包或助记词访问，没有遥测，求解器中没有 socket。属作者自述的审查结论。",
+      "target": "CUDA / Metal 求解器（比特币保险库工具）",
+      "metric": "零硬编码地址／密钥、零遥测、零 socket"
+    }
+  },
+  "d-77b5cb5a83": {
+    "hash": "229a65c2419b",
+    "en": {
+      "title": "LOCK.json vault file found to store private keys in plaintext",
+      "summary": "The author analyzed a Bitcoin vault tool and points out that LOCK.json is unencrypted: all scalars and private keys are stored as plaintext JSON (permissions 600), with no password, encryption or hardware wallet protection. Anyone who obtains the file or its cloud backup can spend the vault's funds.",
+      "target": "LOCK.json of a Bitcoin vault tool",
+      "metric": "Private keys stored as plaintext JSON, no encryption"
+    },
+    "zh-CN": {
+      "title": "发现保险库文件 LOCK.json 以明文保存私钥",
+      "summary": "作者分析某比特币保险库工具，指出 LOCK.json 未加密，所有标量与私钥以明文 JSON 存放（权限 600），没有密码、加密或硬件钱包保护。任何获得该文件或其云端备份的人都能花费保险库资金。",
+      "target": "比特币保险库工具的 LOCK.json",
+      "metric": "私钥以明文 JSON 存放，无任何加密"
+    }
+  },
+  "d-169ae261b5": {
+    "hash": "1ab4c17068c8",
+    "en": {
+      "title": "Quantifying security levels by mining cost: forgery cost at default strength",
+      "summary": "The author analyzes the vault's security level parameter and converts forgery cost into forgone mining rewards: Level 64 is about 0.0002 BTC, Level 72 about 0.05 BTC, Level 80 about 12.9 BTC, Level 88 about 3,313 BTC, and Level 95 about 398,000 BTC. The conclusion is that the security level determines overall protection.",
+      "target": "Security level design of a Bitcoin vault",
+      "metric": "Forgery cost about 12.9 BTC at Level 80, about 398,000 BTC at Level 95"
+    },
+    "zh-CN": {
+      "title": "以挖矿成本量化安全等级，指出默认强度的伪造成本",
+      "summary": "作者分析该保险库的安全等级参数，将伪造成本换算为放弃的挖矿奖励。Level 64 约 0.0002 BTC，Level 72 约 0.05 BTC，Level 80 约 12.9 BTC，Level 88 约 3,313 BTC，Level 95 约 398,000 BTC。结论是安全等级决定整体防护能力。",
+      "target": "比特币保险库的安全等级设计",
+      "metric": "Level 80 伪造成本约 12.9 BTC，Level 95 约 398,000 BTC"
+    }
+  },
+  "d-ba6103b8b1": {
+    "hash": "86882ca95246",
+    "en": {
+      "title": "Default 80 bits cannot economically protect vaults holding more than about 13 BTC",
+      "summary": "Using the tool's own formulas, the author concludes that at the default 80 bits, a vault holding more than about 13 BTC is not economically protected. Level 64 can be stolen by a mining pool in under a second of hashrate, because the search is essentially SHA-256d computation, exactly what ASICs excel at.",
+      "target": "Default security parameters of a Bitcoin vault",
+      "metric": "Default 80 bits only economically protects up to about 13 BTC"
+    },
+    "zh-CN": {
+      "title": "指出默认 80 bits 无法在经济上保护超过约 13 BTC 的保险库",
+      "summary": "作者依该工具自身的算式推论，默认 80 bits 下，持有超过约 13 BTC 的保险库在经济上不受保护。Level 64 可被矿池在不到一秒的算力内盗取，因为搜索本质是 SHA-256d 运算，正是 ASIC 擅长的工作。",
+      "target": "比特币保险库的默认安全参数",
+      "metric": "默认 80 bits 仅能在经济上防护约 13 BTC 以内"
+    }
+  },
+  "d-483c96bba2": {
+    "hash": "cdf8b0c0e9df",
+    "en": {
+      "title": "Obsius-AI: A Reverse Engineering and Pentesting Agent Toolkit Bundling the rea-agents Package",
+      "summary": "A Chinese-language AI agent collaboration tool for reverse engineering and penetration testing. The excerpt only shows a rea-agents 6.4.0 entry in tools/rea/package.json. It does not explain what REA was actually used for, and provides no results or evidence.",
+      "target": "General-purpose reverse engineering and pentesting agent toolkit",
+      "metric": "Bundles rea-agents 6.4.0 package config"
+    },
+    "zh-CN": {
+      "title": "Obsius-AI：内置 rea-agents 包的逆向与渗透测试智能体工具",
+      "summary": "这是一个中文的 AI 智能体协作工具，用于逆向与渗透测试。节选只显示 tools/rea/package.json 中有 rea-agents 6.4.0 的配置，没有说明实际用 REA 做了什么，也没有任何成果或证据。",
+      "target": "通用逆向与渗透测试智能体工具",
+      "metric": "内置 rea-agents 6.4.0 包配置"
+    }
+  },
+  "d-831976d4d6": {
+    "hash": "99a0d01a85b6",
+    "en": {
+      "title": "TetraForge: An MCP Tool Unifying OllyDbg, IDA, Ghidra, and REA for Unpacking and Entry-Point Analysis",
+      "summary": "The goal is to put OllyDbg 1.10, IDA Pro, Ghidra, and REA behind a single MCP interface, automatically locating the OEP of packed programs and the DllMain of packed DLLs, with VMProtect 3.x unpacking planned. It bridges each backend through a native OllyDbg plugin and named pipes, so the same function can be decompiled and compared across multiple engines. A PyPI package and version 0.4.1 have been released, but the excerpt contains no actual unpacking results or test data.",
+      "target": "Multi-engine reverse engineering workflow for OllyDbg / IDA / Ghidra / REA (PE unpacking)",
+      "metric": "Released version 0.4.1 and a PyPI package; integrates 4 reverse engineering engines"
+    },
+    "zh-CN": {
+      "title": "TetraForge：整合 OllyDbg、IDA、Ghidra、REA 的脱壳与入口点分析 MCP 工具",
+      "summary": "目标是把 OllyDbg 1.10、IDA Pro、Ghidra 与 REA 统一在单一 MCP 接口下，自动查找加壳程序的 OEP、封装 DLL 的 DllMain，并规划 VMProtect 3.x 脱壳。做法是通过原生 OllyDbg 插件、命名管道与各后端桥接，让同一函数可同时由多个引擎反编译对比。已发布 PyPI 包与 0.4.1 版本，但节选中没有实际脱壳成果或测试数据。",
+      "target": "OllyDbg / IDA / Ghidra / REA 多引擎逆向流程（PE 脱壳）",
+      "metric": "发布 0.4.1 版与 PyPI 包，整合 4 种逆向引擎"
+    }
+  },
+  "d-30d9991ef9": {
+    "hash": "97ceed5c43c7",
+    "en": {
+      "title": "Claimed Use of REA to Reverse pump and Solana and Build a Lean Launchpad",
+      "summary": "The author claims to have used REA to reverse pump and Solana, building their own Lean Launchpad and Lean ecosystem, with formal verification done using Falcon. This is the author's own account; no code, tests, or reproducible evidence are provided.",
+      "target": "pump and Solana programs",
+      "metric": "Claims formal verification of Lean programs on Solana (no evidence provided)"
+    },
+    "zh-CN": {
+      "title": "自称用 REA 逆向 pump 与 Solana 并做出 Lean 发射台",
+      "summary": "作者声称用 REA 逆向 pump 与 Solana，打造自己的 Lean Launchpad 与 Lean 生态系统，并以 Falcon 做形式化验证。内容为作者自述，没有提供代码、测试或可复现的证据。",
+      "target": "pump 与 Solana 程序",
+      "metric": "自称形式化验证了 Solana 上的 Lean 程序（未附证据）"
+    }
+  },
+  "d-d69636b64b": {
+    "hash": "5e13012005b4",
+    "en": {
+      "title": "Code Trust Review of the PQSB Source Repository with REA",
+      "summary": "The target is the PQSB source repository (commit bf36c86). REA routes readable source code into a code-trust-review flow instead of decompiling, reading security-relevant code and the code that actually executes line by line. This entry describes the review method and a repository overview: 300 files, 32K lines, 4 commits, 2 days of history, of which 2 commits are signed.",
+      "target": "PQSB source repository (commit bf36c86)",
+      "metric": "300 files, 32K lines of code, 4 commits, only 2 signed"
+    },
+    "zh-CN": {
+      "title": "用 REA 对 PQSB 源码仓库做代码信任审查",
+      "summary": "目标是 PQSB 源码仓库（commit bf36c86）。REA 把可读源码导向 code-trust-review 流程而不做反编译，逐行读取安全相关代码与实际执行的代码。此条说明审查方法与仓库概况：300 个文件、3.2 万行、4 次提交、2 天历史，其中 2 次提交有签名。",
+      "target": "PQSB 源码仓库（commit bf36c86）",
+      "metric": "300 个文件、3.2 万行代码、4 次提交、仅 2 次签名"
+    }
+  },
+  "d-2d32654ea7": {
+    "hash": "89a1af8c22d3",
+    "en": {
+      "title": "Investigating a Mac to-do app with REA and rebuilding it as a working local web app",
+      "summary": "The target is the Mac version of a paid productivity list app. REA inventoried 401 UI files and parsed 64 of them, then Ghidra was used to analyze the ARM64 main binary. Based on this, Codex rewrote a local web app with lists, a calendar, a four-quadrant view, search, and drag-and-drop, along with side-by-side screenshots of the original and the clone. Cloud sync, reminders, and habits are not yet implemented, and the clone has not been checked against the original feature by feature.",
+      "target": "A to-do list app (Mac productivity software)",
+      "metric": "Inventoried 401 UI files, parsed 64, and produced a clone with a working calendar and four-quadrant view"
+    },
+    "zh-CN": {
+      "title": "用 REA 调查 Mac 版待办软件并复刻可用的本地网页版",
+      "summary": "目标是某款付费效率清单软件的 Mac 版。REA 清点出 401 个界面文件并解析了其中 64 个，再接入 Ghidra 分析 ARM64 主程序，Codex 据此重写出包含清单、日历、四象限、搜索和拖拽的本地网页应用，并附有原版与复刻版的对照截图。云同步、提醒、习惯等功能尚未实现，也没有逐项与原版对照。",
+      "target": "某清单类应用（Mac 版效率管理软件）",
+      "metric": "清点 401 个界面文件、解析 64 个，并产出可操作的日历与四象限复刻版"
+    }
+  },
+  "d-57c1a6931c": {
+    "hash": "96a48d61976c",
+    "en": {
+      "title": "Replacing a paid database client with a self-built one using the REA skill and Opus 5.5",
+      "summary": "The author used to pay €168 a year for Beekeeper Studio to connect to a self-hosted ClickHouse. They built their own client with the REA skill and Opus 5.5 instead, using a Supabase-style interface and adding support for Postgres, MySQL, SQLite, and MongoDB. The content is the author's own account only, with no screenshots or code.",
+      "target": "Beekeeper Studio (database management client)",
+      "metric": "The self-built client supports five databases: ClickHouse, Postgres, MySQL, SQLite, and MongoDB"
+    },
+    "zh-CN": {
+      "title": "用 REA 技能与 Opus 5.5 自制替代付费数据库客户端",
+      "summary": "作者原本每年花 168 欧元使用 Beekeeper Studio 连接自建的 ClickHouse，后来改用 REA 技能加 Opus 5.5 自建客户端，采用 Supabase 风格界面，并加入 Postgres、MySQL、SQLite、MongoDB 支持。内容仅为作者自述，未附截图或代码。",
+      "target": "Beekeeper Studio（数据库管理客户端）",
+      "metric": "自制客户端支持 ClickHouse、Postgres、MySQL、SQLite、MongoDB 五种数据库"
+    }
+  },
+  "d-4227902b5b": {
+    "hash": "2df8813b03bd",
+    "en": {
+      "title": "PQSB review verdict: no backdoors, no hardcoded keys, no telemetry",
+      "summary": "A security review of PQSB found no backdoors, hardcoded keys, telemetry, or third-party spending paths, and the code quality is better than most paper-release code. It flags two real risks: LOCK.json is an unencrypted bearer credential, and the chosen security level determines overall security.",
+      "target": "PQSB (post-quantum tooling)",
+      "metric": "No backdoors, hardcoded keys, or telemetry; found the unencrypted LOCK.json risk"
+    },
+    "zh-CN": {
+      "title": "PQSB 审查结论：无后门、无硬编码密钥、无遥测",
+      "summary": "对 PQSB 做安全审查，结论是没有后门、硬编码密钥、遥测或第三方支出路径，代码质量优于多数论文发布版本。指出两个实际风险：LOCK.json 是未加密的持有者凭证，且所选安全等级决定整体安全性。",
+      "target": "PQSB（后量子相关工具）",
+      "metric": "无后门、无硬编码密钥、无遥测；发现 LOCK.json 未加密的风险"
+    }
+  },
+  "d-9ec925fd6a": {
+    "hash": "e4dd6a4aaf16",
+    "en": {
+      "title": "Probing a target's local service for token, Host, and CORS protections as an attacker",
+      "summary": "The author tested a target service's access controls from an attacker's perspective. Requests with no token, a wrong token, a forged Host (DNS rebinding), or an API call missing X-Token all returned 403, path traversal returned 404, and there were no CORS headers, so a malicious web page cannot read responses. The content does not explicitly mention using REA and is only the author's account of their test results.",
+      "target": "Local HTTP service (unnamed)",
+      "metric": "All attack probes were blocked (403/404), with no CORS headers"
+    },
+    "zh-CN": {
+      "title": "以攻击者视角探测目标本地服务的 token、Host 与 CORS 防护",
+      "summary": "作者以攻击者视角测试某个目标服务的访问控制。无 token、错误 token、伪造 Host（DNS rebinding）以及缺少 X-Token 的 API 请求都返回 403，路径穿越返回 404，且没有 CORS 头，恶意网页无法读取响应。内容未明确提到使用 REA，仅为作者自述的测试结果。",
+      "target": "本地 HTTP 服务（未具名）",
+      "metric": "多种攻击探测均被拦截（403/404），无 CORS 头"
+    }
+  },
+  "d-444df3d1df": {
+    "hash": "f20f20434d1d",
+    "en": {
+      "title": "Analyzing the on-chain fingerprint of vault transactions: privacy ends up worse",
+      "summary": "The author examines the transaction fingerprint this vault produces: a single input, a single output, about 1,182 vB, a 2,526-byte witness script, and a short shared r for each open. These traits make the transactions highly recognizable on-chain, so a spend blends in with only about seven transactions rather than the roughly 500,000 per day.",
+      "target": "On-chain transaction fingerprint of a Bitcoin vault",
+      "metric": "Anonymity set shrinks from ~500,000 to ~7 transactions"
+    },
+    "zh-CN": {
+      "title": "分析保险库交易的链上特征，指出隐私反而更差",
+      "summary": "作者分析了该保险库产生的交易特征：单一输入、单一输出、约 1,182 vB、2,526 字节的见证脚本，且每次开启共用一个短 r。这些特征让交易在链上极易辨识，花费时不是混在每日约 50 万笔交易中，而是只混在约七笔之中。",
+      "target": "比特币保险库的链上交易特征",
+      "metric": "匿名集从约 50 万笔缩小到约 7 笔"
+    }
+  },
+  "d-a37f6f23bd": {
+    "hash": "998eb91429d3",
+    "en": {
+      "title": "Reverse engineering Discord with REA and Codex to build Cyrus, a standalone community messenger",
+      "summary": "The goal was to replicate Discord-style community messaging. The result is Cyrus, a Rust server with a web interface, shipped with a Windows executable and an Android APK. Features include communities and rooms, direct messages, voice and screen sharing, and in-app updates. The excerpt only describes product features; it doesn't say what REA specifically analyzed, and offers no evidence comparing it to the original.",
+      "target": "Discord (feature replication)",
+      "metric": "Ships a Windows x64 executable and Android APK with chat, voice, screen sharing and in-app updates"
+    },
+    "zh-CN": {
+      "title": "用 REA 搭配 Codex 逆向 Discord，做出独立的 Cyrus 社区通讯软件",
+      "summary": "目标是仿制 Discord 类社区通讯功能，成果为 Rust 服务器加网页界面的 Cyrus，附 Windows 可执行文件与 Android APK。功能涵盖社区与房间、私信、语音与屏幕共享、应用内更新等。节选仅说明产品功能，未写明 REA 具体分析了什么，也没有与原版对照的证据。",
+      "target": "Discord（功能复刻）",
+      "metric": "提供 Windows x64 可执行文件与 Android APK，具备聊天、语音、屏幕共享与应用内更新"
+    }
+  },
+  "d-a7f3ef82d7": {
+    "hash": "72fea2b4f4f2",
+    "en": {
+      "title": "Reverse engineering the MAX messenger with the REA skill to build a custom Windows client",
+      "summary": "The author says they used the REA skill together with Ghidra, Codex and Claude Code to analyze the MAX messenger, spending 7 GPT and Claude subscriptions to produce an unofficial Windows client. It reportedly ran stably for 6 weeks without being blocked, with nearly full functionality except calls, and the post links an EXE and source code. This post is only a pointer; details and evidence live in the original article, and what's here is the author's own account.",
+      "target": "MAX messenger (unofficial Windows client)",
+      "metric": "Self-reported 6 weeks without a block; most features work except calls"
+    },
+    "zh-CN": {
+      "title": "用 REA 技能逆向 MAX 通讯软件，做出自己的 Windows 客户端",
+      "summary": "作者自述以 REA 技能搭配 Ghidra、Codex、Claude Code 分析 MAX 通讯软件，耗费 7 个 GPT 与 Claude 订阅，完成非官方的 Windows 客户端。据称已稳定运行 6 周未被封禁，功能几乎齐全，仅缺通话，并在文章中附 EXE 与源码链接。这则帖子只是转介，细节与证据在原文，这里只有作者自述。",
+      "target": "MAX 通讯软件（Windows 非官方客户端）",
+      "metric": "自述运行 6 周未被封禁，功能涵盖除通话以外的大部分功能"
+    }
+  },
+  "d-d14084c1e1": {
+    "hash": "a51baabff58f",
+    "en": {
+      "title": "Reverse engineering MAX for Windows with REA and Ghidra, then rewriting the client in Python",
+      "summary": "The target is the Windows build of MAX (max.exe, core.dll, network.dll). The author had Claude use REA with Ghidra to analyze network packets, login, chat loading and message send/receive, then wrote a client in Python + PySide6, raising the Ghidra timeout to 20 minutes to handle the 30MB+ core.dll. The excerpt shows no complete results or test evidence.",
+      "target": "MAX instant messenger, Windows build",
+      "metric": "core.dll exceeds 30MB; analysis completed after raising the Ghidra timeout from 6.5 to 20 minutes"
+    },
+    "zh-CN": {
+      "title": "用 REA 加 Ghidra 逆向 MAX Windows 版并以 Python 重写客户端",
+      "summary": "目标是 MAX 的 Windows 版（max.exe、core.dll、network.dll）。作者让 Claude 通过 REA 搭配 Ghidra 分析网络数据包、登录、聊天加载与消息收发，再用 Python + PySide6 写出客户端，并把 Ghidra 超时调高到 20 分钟以处理 30MB 以上的 core.dll。节选中未见完整成果或测试证据。",
+      "target": "MAX 即时通讯软件 Windows 版",
+      "metric": "core.dll 超过 30MB，Ghidra 超时从 6.5 分钟调到 20 分钟后完成分析"
+    }
+  },
+  "d-f2de1104ae": {
+    "hash": "d9b1e68aa0c3",
+    "en": {
+      "title": "CrackIt: A REA-Based Black-Box Reverse Engineering Command Center and Bridge Suite",
+      "summary": "The project's package.json describes itself as a REA Black Box reverse engineering command center and bridge suite (version 6.9.0), and uses REA's MCP name. The excerpt contains only package metadata, with no actual analysis target or results.",
+      "target": "General-purpose reverse engineering tool packaging (no specific target)",
+      "metric": "Package version 6.9.0, billed as a reverse engineering command center and bridge suite"
+    },
+    "zh-CN": {
+      "title": "CrackIt：基于 REA 的黑盒逆向指挥中心与桥接套件",
+      "summary": "该项目的 package.json 将自身描述为 REA Black Box 逆向指挥中心与桥接套件（版本 6.9.0），并使用 REA 的 MCP 名称。节选内容只有包的元数据，没有实际的分析目标或成果。",
+      "target": "通用逆向工具封装（无具体目标）",
+      "metric": "包版本 6.9.0，定位为逆向指挥中心与桥接套件"
+    }
   }
 }

@@ -27,6 +27,90 @@
       "scored_by": "sonnet"
     },
     {
+      "url": "https://bsky.app/profile/eagentacademy.bsky.social/post/3n4bo5v2peh24",
+      "title": "e-agent.nz/catalog",
+      "source": "Bluesky",
+      "found": "2026-12-10",
+      "relevant": false,
+      "scored": "2026-12-10",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/BrickLi08/status/2130869086049743046",
+      "title": "让 AI 去做逆向工程——REA实战  morluto/rea 是github上最近比较火的一个逆向神器，把逆向工程接给 Claude Code、Codex 等 Agent工具，能分析二进制、JS/Electron、.NET、APK 和固件，全本地跑，静态检查不执行目标文件。一条",
+      "author": "@BrickLi08",
+      "date": "2026-12-10",
+      "source": "X",
+      "kind": "貼文",
+      "score": 2,
+      "pop": {
+        "likes": 2,
+        "views": 50
+      },
+      "lang": "zh",
+      "found": "2026-12-10",
+      "relevant": true,
+      "title_zh": "用 REA 搭配 Agent 復刻人臉識別 SDK 並整合進門禁 pad 韌體",
+      "summary": "作者以 Pi Agent、Deepseek、REA 與 Openspec，參考開源專案 SmartJavaAI 復刻人臉識別 SDK，模型改用開源權重，取代虹軟人臉識別並整合進門禁 pad 韌體。作者自述性能相差無幾，但未提供程式碼、測試或截圖等佐證。",
+      "target": "門禁 pad 韌體中的虹軟人臉識別 SDK",
+      "metric": "以開源權重替換虹軟人臉識別，作者自述性能相差無幾",
+      "category": "韌體 / 硬體",
+      "status": "reported",
+      "wow": 3,
+      "scored": "2026-12-10",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/wenyao24/status/2130861913651507341",
+      "title": "本地软件的天，这回是真塌了 🤯  Mac 本地跑 REA + Qwen4-35B-A3B，就给了一句话指令，直接干穿两个离线客户端，成功率 100%。  同样环境之前试过 3.6 和 3.8 全都翻车。Qwen4 这次长任务链路和 1M 上下文直接拉满，复杂逆向分析一口气闭环。",
+      "author": "@wenyao24",
+      "date": "2026-12-10",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 19
+      },
+      "lang": "zh",
+      "found": "2026-12-10",
+      "relevant": true,
+      "title_zh": "Mac 本地跑 REA 搭配 Qwen4-35B-A3B，一句指令分析兩個離線客戶端",
+      "summary": "作者在 Mac 本地以 REA 搭配 Qwen4-35B-A3B，只下一句指令就對兩個離線客戶端做逆向分析。作者自述成功率 100%，先前使用 3.6 與 3.8 都失敗，但未說明具體目標與發現，也沒有佐證。",
+      "target": "兩個離線客戶端軟體（未具名）",
+      "metric": "作者自述兩個離線客戶端成功率 100%",
+      "category": "Native",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-10",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/adam_rosler/status/2130855814919586213",
+      "title": "AGI  I just used codex to with REA to create a cli api for my calorie tracking app I use, and then connected it up with muse. living in the ",
+      "author": "@adam_rosler",
+      "date": "2026-12-10",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 19
+      },
+      "lang": "en",
+      "found": "2026-12-10",
+      "relevant": true,
+      "title_zh": "用 Codex 搭配 REA 為熱量追蹤 App 建立 CLI API",
+      "summary": "作者以 Codex 搭配 REA 為自己使用的熱量追蹤 App 做出 CLI API，並接上 muse。內容僅為簡短自述，沒有技術細節或證據。",
+      "target": "熱量追蹤 App（未具名）",
+      "metric": "為熱量追蹤 App 建出可用的 CLI API",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-10",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://github.com/stephwolf0/tetraforge",
       "title": "stephwolf0/tetraforge: One bench for OllyDbg, IDA, Ghidra and REA: unpack, find the OEP or DllMain, compare every engine",
       "author": "stephwolf0",
@@ -67924,6 +68008,35 @@
   "runs": [
     {
       "date": "2026-12-10",
+      "added": 4,
+      "stats": {
+        "githubShowAndTell": 19,
+        "githubRepos": 251,
+        "githubCode": 47,
+        "hackerNews": 29,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 12
+      },
+      "scoring": {
+        "scored": 4,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 4
+        }
+      }
+    },
+    {
+      "date": "2026-12-10",
       "added": 18,
       "stats": {
         "githubShowAndTell": 19,
@@ -68796,36 +68909,7 @@
         "failed": 7,
         "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
       }
-    },
-    {
-      "date": "2026-11-27",
-      "added": 9,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 250,
-        "githubCode": 46,
-        "hackerNews": 30,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 160,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 18
-      },
-      "scoring": {
-        "scored": 6,
-        "jev": {
-          "low": 1,
-          "irrelevant": 2,
-          "errors": 0,
-          "toClaude": 6
-        }
-      }
     }
   ],
-  "updatedAt": "2026-12-10T00:24:49.293Z"
+  "updatedAt": "2026-12-10T04:36:20.733Z"
 }

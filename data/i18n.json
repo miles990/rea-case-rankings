@@ -26653,5 +26653,50 @@
       "target": "通用逆向工具封装（无具体目标）",
       "metric": "包版本 6.9.0，定位为逆向指挥中心与桥接套件"
     }
+  },
+  "d-b169f9e8d7": {
+    "hash": "c6e24a949010",
+    "en": {
+      "title": "Using REA with an Agent to Rebuild a Face Recognition SDK and Integrate It into Access Control Pad Firmware",
+      "summary": "Using Pi Agent, Deepseek, REA, and Openspec, the author rebuilt a face recognition SDK based on the open-source project SmartJavaAI, switching to open-source model weights. It replaces ArcSoft face recognition and was integrated into the access control pad firmware. The author claims performance is nearly identical, but provides no code, tests, or screenshots as evidence.",
+      "target": "ArcSoft face recognition SDK in access control pad firmware",
+      "metric": "ArcSoft face recognition replaced with open-source weights; author claims nearly identical performance"
+    },
+    "zh-CN": {
+      "title": "用 REA 搭配 Agent 复刻人脸识别 SDK 并集成进门禁 pad 固件",
+      "summary": "作者使用 Pi Agent、Deepseek、REA 与 Openspec,参考开源项目 SmartJavaAI 复刻人脸识别 SDK,模型改用开源权重,取代虹软人脸识别并集成进门禁 pad 固件。作者自述性能相差无几,但未提供代码、测试或截图等佐证。",
+      "target": "门禁 pad 固件中的虹软人脸识别 SDK",
+      "metric": "以开源权重替换虹软人脸识别,作者自述性能相差无几"
+    }
+  },
+  "d-26367e74fc": {
+    "hash": "ab066736e21a",
+    "en": {
+      "title": "Running REA with Qwen4-35B-A3B Locally on a Mac: Analyzing Two Offline Clients with a Single Prompt",
+      "summary": "The author ran REA with Qwen4-35B-A3B locally on a Mac and reverse-engineered two offline clients with just one prompt. They claim a 100% success rate, whereas earlier attempts with 3.6 and 3.8 both failed. The specific targets and findings are not described, and no evidence is provided.",
+      "target": "Two offline client applications (unnamed)",
+      "metric": "Author claims 100% success rate on two offline clients"
+    },
+    "zh-CN": {
+      "title": "Mac 本地运行 REA 搭配 Qwen4-35B-A3B,一句指令分析两个离线客户端",
+      "summary": "作者在 Mac 本地使用 REA 搭配 Qwen4-35B-A3B,仅用一句指令就完成了对两个离线客户端的逆向分析。作者自述成功率为 100%,此前使用 3.6 与 3.8 均告失败,但未说明具体目标与发现,也没有提供佐证。",
+      "target": "两个离线客户端软件(未具名)",
+      "metric": "作者自述两个离线客户端成功率 100%"
+    }
+  },
+  "d-7eecb7c428": {
+    "hash": "273d128d10f7",
+    "en": {
+      "title": "Building a CLI API for a Calorie-Tracking App with Codex and REA",
+      "summary": "The author used Codex with REA to build a CLI API for a calorie-tracking app they use, and connected it to muse. The post is only a brief note, with no technical details or evidence.",
+      "target": "Calorie-tracking app (unnamed)",
+      "metric": "Built a working CLI API for the calorie-tracking app"
+    },
+    "zh-CN": {
+      "title": "用 Codex 搭配 REA 为热量追踪 App 构建 CLI API",
+      "summary": "作者使用 Codex 搭配 REA,为自己在用的热量追踪 App 做出了 CLI API,并接入 muse。内容仅为简短自述,没有技术细节或证据。",
+      "target": "热量追踪 App(未具名)",
+      "metric": "为热量追踪 App 构建出可用的 CLI API"
+    }
   }
 }

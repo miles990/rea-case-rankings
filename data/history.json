@@ -129413,10 +129413,11 @@
     },
     {
       "date": "2026-12-10",
-      "stars": 494719,
-      "stars_delta": 853,
+      "stars": 494941,
+      "stars_delta": 1075,
       "new": [
         "d-2d32654ea7",
+        "d-b169f9e8d7",
         "d-57c1a6931c",
         "d-4227902b5b",
         "d-9ec925fd6a",
@@ -129431,48 +129432,50 @@
         "d-483c96bba2",
         "d-831976d4d6",
         "d-30d9991ef9",
+        "d-26367e74fc",
+        "d-7eecb7c428",
         "d-d69636b64b",
         "d-f2de1104ae"
       ],
       "stats": {
-        "count": 17,
+        "count": 20,
         "wow": {
-          "2": 5,
-          "3": 11,
+          "2": 7,
+          "3": 12,
           "4": 1
         },
         "type": {
-          "case": 14,
-          "app": 3
+          "case": 16,
+          "app": 4
         },
         "status": {
           "shipped": 5,
-          "reported": 12
+          "reported": 15
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "一個比特幣保險庫工具被多角度審查，REA 審查案例成為焦點",
-          "summary": "今天 17 個項目中，有 7 則（#493、#525–#529、#1135）圍繞同一個比特幣保險庫工具 PQSB：#493 與 #525 的審查結論是沒有後門、硬編碼金鑰或遙測，#526–#529 則指出 LOCK.json 以明文保存私鑰、預設 80 bits 無法在經濟上保護超過約 13 BTC 的資金，且交易特徵讓隱私更差。#1135 說明 REA 以程式碼信任審查流程逐行讀原始碼、不做反編譯。其餘多為復刻案例，如待辦軟體網頁版、Discord 類通訊軟體 Cyrus 與 MAX 用戶端，但多屬作者自述、缺少與原版對照的證據。REA GitHub 星數來到 494,719，比前一個紀錄增加 853。"
+          "headline": "REA 復刻潮延續：待辦、通訊軟體與資料庫客戶端接連被重做",
+          "summary": "今天 REA GitHub 星數來到 494,941，比前一個紀錄增加 1,075。榜首是用 REA 加 Ghidra 分析 Mac 版待辦軟體，再由 Codex 重寫出可用的本地網頁版；另有人逆向 MAX 與 Discord 類通訊軟體，做出獨立客戶端。同時有一組圍繞 PQSB 與比特幣保險庫的審查，涵蓋無後門結論、LOCK.json 明文私鑰、安全等級與鏈上隱私分析，顯示重點正從「能不能復刻」轉向「如何查證」。但多數貼文仍是作者自述，缺少程式碼、測試或與原版對照的證據。"
         },
         "en": {
-          "headline": "A Bitcoin vault tool gets reviewed from many angles, putting REA code-trust audits in focus",
-          "summary": "Seven of today's 17 items (#493, #525–#529, #1135) center on one Bitcoin vault tool, PQSB. #493 and #525 found no backdoor, hardcoded keys or telemetry, while #526–#529 flag plaintext private keys in LOCK.json, say the default 80 bits cannot economically protect more than about 13 BTC, and note that transaction fingerprints worsen privacy. #1135 explains that REA routed the readable source into a code-trust-review flow, reading line by line without decompiling. Most of the rest are cloning cases, such as a to-do app web version, the Discord-like Cyrus and a MAX client, but they are mostly self-reported with little side-by-side evidence. REA's GitHub stars reached 494,719, up 853 from the previous record."
+          "headline": "REA cloning wave continues: to-do, messenger and database clients get rebuilt",
+          "summary": "REA's GitHub stars reached 494,941, up 1,075 from the previous record. The top item is a Mac to-do app investigated with REA and Ghidra, then rewritten by Codex as a working local web version. Others reverse-engineered MAX and a Discord-style messenger to build standalone clients. A cluster of reviews around PQSB and a Bitcoin vault also appeared, covering a no-backdoor verdict, plaintext keys in LOCK.json, security levels and on-chain privacy, which suggests attention is shifting from whether something can be cloned to how it is verified. Most posts are still self-reported, with little code, testing or side-by-side evidence."
         },
         "zh-CN": {
-          "headline": "一个比特币保险库工具被多角度审查，REA 审查案例成为焦点",
-          "summary": "今天 17 个项目中，有 7 条（#493、#525–#529、#1135）围绕同一个比特币保险库工具 PQSB：#493 与 #525 的审查结论是没有后门、硬编码密钥或遥测，#526–#529 则指出 LOCK.json 以明文保存私钥、默认 80 bits 无法在经济上保护超过约 13 BTC 的资金，且交易特征让隐私更差。#1135 说明 REA 以代码信任审查流程逐行读源码、不做反编译。其余多为复刻案例，如待办软件网页版、类 Discord 通讯软件 Cyrus 与 MAX 客户端，但多属作者自述、缺少与原版对照的证据。REA GitHub 星数达到 494,719，比前一个纪录增加 853。"
+          "headline": "REA 复刻潮延续：待办、通讯软件与数据库客户端接连被重做",
+          "summary": "今天 REA GitHub 星数达到 494,941，比之前的纪录增加 1,075。榜首是用 REA 加 Ghidra 分析 Mac 版待办软件，再由 Codex 重写出可用的本地网页版；另有人逆向 MAX 与类 Discord 通讯软件，做出独立客户端。同时出现一组围绕 PQSB 与比特币保险库的审查，涵盖无后门结论、LOCK.json 明文私钥、安全等级与链上隐私分析，显示重点正从“能不能复刻”转向“如何查证”。但多数帖子仍是作者自述，缺少代码、测试或与原版对照的证据。"
         }
       },
       "signals": [
-        "B",
         "A",
+        "B",
         "G"
       ],
       "highlights": [
+        "d-2d32654ea7",
         "d-d69636b64b",
-        "d-ba6103b8b1",
-        "d-2d32654ea7"
+        "d-77b5cb5a83"
       ],
       "rank": [
         "d-b5739a2edf",
@@ -129898,6 +129901,7 @@
         "d-dd0fa2fab4",
         "d-27b0054d80",
         "d-fb483fa7b4",
+        "d-b169f9e8d7",
         "d-c47e834e7c",
         "d-72effd7e39",
         "d-15f3577a29",
@@ -130608,6 +130612,8 @@
         "d-fa40d24345",
         "d-5df65cb299",
         "d-20641caf85",
+        "d-26367e74fc",
+        "d-7eecb7c428",
         "d-1acb089d89",
         "d-d69636b64b",
         "d-00e4524924",
@@ -132596,19 +132602,19 @@
     "to": "2026-12-10",
     "text": {
       "zh-TW": {
-        "headline": "REA 從展示走向驗證：老軟體重建與審查有了可對照的證據",
-        "summary": "本週前期多是把 REA 接進各種工具鏈的整合案例，成果少、證據薄。12 月 5 日起出現 DX-Ball 音效 3,205 筆案例全數吻合，12 月 7 日 Untangle 網頁版重建 54 項主張對 52 項，驗證開始成為評價標準。老遊戲移植持續擴散，並延伸到燈具與冷氣 App 的裝置控制，但 12 月 8 日測試也顯示小模型在長任務中容易忘記計畫。12 月 9 日起焦點轉到功能複製變快、防護與驗證成為新議題（加密防護把分析從約 10 秒拖到 8 天），12 月 10 日則出現比特幣保險庫工具 PQSB 的多角度程式碼審查。",
-        "watch": "留意作者是否附上與原版對照的測試、逐幀比對或可重現步驟，這類案例比單純自述更值得跟進。成本面可追蹤 leanrea 這類精簡工具（REA 預設 MCP 載入 274 個工具、約 11.4 萬 Token）是否有更多跨模型、跨機器的測試。另外，防護強度的實測與程式碼信任審查，可能是接下來較有機會的服務方向。"
+        "headline": "REA 從展示轉向驗證：復刻變快，查證成為關鍵",
+        "summary": "本週前期多為把 REA 接進工具鏈的整合，成果少且多是作者自述；12 月 5 日起出現 DX-Ball 音效 3,205 筆案例全數吻合，12 月 7 日 Untangle 網頁版重建 54 項主張對 52 項正確，驗證開始有實際數字。題材從老遊戲移植（12 月 5–8 日）擴展到待辦軟體、通訊軟體與資料庫客戶端的復刻（12 月 9–10 日），也延伸到燈具與冷氣 App 的裝置控制。同時，功能複製變快，防護與查證成為新焦點：加密防護可把分析從約 10 秒拖到 8 天，PQSB 與比特幣保險庫的審查則聚焦在查證。成本面也受檢視，REA 預設 MCP 載入 274 個工具、約 11.4 萬 Token，而小模型在長任務中容易忘記計畫。",
+        "watch": "留意哪些復刻案例附上與原版的逐幀比對、回歸測試或主張核對，這類可驗證的做法比單純展示更有價值，也可能是工具與服務的機會。另外可觀察精簡工具集（如 leanrea）是否有多模型、多機器的測試，以及針對防護對抗與審查流程的工具是否出現。"
       },
       "en": {
-        "headline": "REA shifts from demos to verification: legacy rebuilds and audits now come with evidence",
-        "summary": "Early in the week, most items were integrations plugging REA into other toolchains, with few results and thin evidence. From Dec 5, cases like the DX-Ball audio rebuild (3,205 test cases all matching) and the Untangle web rebuild from the executable (52 of 54 claims correct on Dec 7) made verification the yardstick. Legacy game ports kept spreading and extended to device control through lamp and air-conditioner apps, though Dec 8 tests showed small models tend to lose the plan on long tasks. From Dec 9 the focus moved to faster feature cloning and to protection and verification as new issues (encryption stretched analysis from about 10 seconds to 8 days), and on Dec 10 the Bitcoin vault tool PQSB received multi-angle code-trust reviews.",
-        "watch": "Look for authors who attach comparison tests against the original, frame-by-frame checks or reproducible steps; these cases are worth following more than self-reported ones. On cost, track whether lean alternatives like leanrea (REA's default MCP loads 274 tools, about 114k tokens) get tested across more models and machines. Protection-strength testing and code-trust review may be the more promising service directions ahead."
+        "headline": "REA shifts from demos to verification: cloning gets fast, proving it becomes key",
+        "summary": "Early in the week, most items were integrations plugging REA into toolchains, with few results and mostly self-reported claims. From Dec 5, verifiable numbers appeared: a DX-Ball sound rebuild matched all 3,205 cases, and an Untangle web rebuild from the executable alone got 52 of 54 claims right (Dec 7). Topics widened from old-game ports (Dec 5–8) to clones of a to-do app, messengers and database clients (Dec 9–10), plus device control via lamp and air-conditioner apps. As cloning gets faster, protection and verification become the focus: encryption was reported to stretch REA's analysis from about 10 seconds to 8 days, and the PQSB/Bitcoin vault review centered on checking claims. Cost is also under scrutiny, with REA's default MCP loading 274 tools (about 114k tokens) and small models losing the plan on long tasks.",
+        "watch": "Look for clones that ship frame-by-frame comparisons, regression tests or claim-by-claim checks against the original; verifiable work is worth more than demos and may point to tool or service opportunities. Also watch whether lean toolsets like leanrea get tested across more models and machines, and whether tooling for protection-versus-analysis and audit workflows appears."
       },
       "zh-CN": {
-        "headline": "REA 从展示走向验证：老软件重建与审查有了可对照的证据",
-        "summary": "本周前期多是把 REA 接入各种工具链的集成案例，成果少、证据薄。12 月 5 日起出现 DX-Ball 音效 3,205 条用例全部吻合，12 月 7 日 Untangle 网页版重建 54 项主张对 52 项，验证开始成为评价标准。老游戏移植持续扩散，并延伸到灯具与空调 App 的设备控制，但 12 月 8 日的测试也显示小模型在长任务中容易忘记计划。12 月 9 日起焦点转到功能复制变快、防护与验证成为新议题（加密防护把分析从约 10 秒拖到 8 天），12 月 10 日则出现比特币保险库工具 PQSB 的多角度代码审查。",
-        "watch": "留意作者是否附上与原版对照的测试、逐帧比对或可复现步骤，这类案例比单纯自述更值得跟进。成本方面可追踪 leanrea 这类精简工具（REA 默认 MCP 加载 274 个工具、约 11.4 万 Token）是否有更多跨模型、跨机器的测试。另外，防护强度的实测与代码信任审查，可能是接下来较有机会的服务方向。"
+        "headline": "REA 从展示转向验证:复刻变快,查证成关键",
+        "summary": "本周前期多为把 REA 接入工具链的集成,成果少且多是作者自述;12 月 5 日起出现 DX-Ball 音效 3,205 条用例全部吻合,12 月 7 日 Untangle 网页版重建 54 项主张中 52 项正确,验证开始有了实际数字。题材从老游戏移植(12 月 5–8 日)扩展到待办软件、通讯软件和数据库客户端的复刻(12 月 9–10 日),也延伸到灯具与空调 App 的设备控制。同时,功能复制变快,防护与查证成为新焦点:加密防护可把分析从约 10 秒拖到 8 天,PQSB 与比特币保险库的审查则聚焦于查证。成本方面也受到检视,REA 默认 MCP 加载 274 个工具、约 11.4 万 Token,而小模型在长任务中容易忘记计划。",
+        "watch": "留意哪些复刻案例附上与原版的逐帧对比、回归测试或主张核对,这类可验证的做法比单纯展示更有价值,也可能是工具与服务的机会。另外可观察精简工具集(如 leanrea)是否有多模型、多机器的测试,以及针对防护对抗与审查流程的工具是否出现。"
       }
     },
     "rising": [

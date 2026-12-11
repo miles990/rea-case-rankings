@@ -132588,55 +132588,60 @@
     },
     {
       "date": "2026-12-11",
-      "stars": 495737,
-      "stars_delta": 796,
+      "stars": 495901,
+      "stars_delta": 960,
       "new": [
+        "d-e84f6e7826",
+        "d-2fd2837d45",
         "d-3c7c9b810c",
         "d-b2ff9cbfe5",
         "d-83279524e2",
+        "d-02075f819b",
         "d-dd3464ddf6",
         "d-7e3faf08fb",
         "d-5b68c02a92"
       ],
       "stats": {
-        "count": 6,
+        "count": 9,
         "wow": {
-          "2": 4,
-          "3": 2
+          "2": 5,
+          "3": 3,
+          "4": 1
         },
         "type": {
-          "case": 3,
+          "case": 6,
           "news": 1,
           "app": 2
         },
         "status": {
-          "tested": 1,
-          "reported": 3,
+          "tested": 2,
+          "reported": 5,
           "shipped": 2
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "REA 星數破 49.5 萬，自製遊戲實測答對 3 題但輸出暴增",
-          "summary": "REA GitHub 星數來到 495,737，較前一個紀錄增加 796。當天最值得看的是 #569：作者拿去除名稱的自製瀏覽器遊戲，在禁止讀取原始設計檔下，5 分 44 秒答對 3 道機制題，並檢查作業紀錄確認沒有偷看；但也指出 REA 只提供全域地圖、日文字串與數字多半抓不到，真正答案靠 AI 直接搜尋，輸出達 32–41MB（約原檔 300 倍）。另有作者聲稱用 REA 逆向 Claude Slides 編輯器並以 Claude Code 重寫，但僅為自述、無公開 repo 或測試；其餘多為 Docker 打包、技能整合等周邊工具，顯示生態在擴張，而「如何驗證結果」仍是關鍵。"
+          "headline": "REA 淨室重建 Doodle Jump，50 筆輸入全數一致",
+          "summary": "12 月 11 日 REA 的 GitHub 星數來到 495901，比前一個紀錄 494941 增加 960。當天最受矚目的是一則案例：作者用 REA 搭配 Opus 5.5，一晚淨室重建 Doodle Jump，並以 50 筆相同輸入比對原版與重建版，結果零差異。另有案例拆解網易雲音樂 macOS 版、以 REA 解析自製遊戲並檢查是否偷看設計檔，以及逆向 Claude Slides 編輯器前端；其中多數內容為作者自述，缺少公開 repo 或測試。這顯示討論重心正從「能不能還原」轉向「如何驗證還原結果」，同時客戶端程式碼被快速複製的趨勢也持續浮現。"
         },
         "en": {
-          "headline": "REA passes 495K stars; self-made game test answers 3 questions but bloats output",
-          "summary": "REA's GitHub stars reached 495,737, up 796 from the previous record. The most notable item is #569: an author gave a name-stripped, self-made browser game to REA and another AI, forbade reading the original design files, and got 3 mechanics questions right in 5m44s, with work logs checked to confirm no peeking. They also noted REA only provides a global map, mostly misses Japanese strings and numbers, the real answers came from the AI searching directly, and output reached 32–41MB (about 300x the original file). Another author claims to have reverse-engineered the Claude Slides editor with REA and rewritten it with Claude Code, but this is self-reported with no public repo or tests. The rest are mostly peripheral tools (Docker packaging, skill consolidation), showing the ecosystem growing while verification remains the key question."
+          "headline": "REA clean-room rebuild of Doodle Jump matches on all 50 inputs",
+          "summary": "On December 11, REA's GitHub stars reached 495,901, up 960 from the previous record of 494,941. The standout item was a case in which an author used REA with Opus 5.5 to clean-room rebuild Doodle Jump in one night, feeding the same 50 inputs to the original and the rebuild and finding zero differences. Other cases included a teardown of NetEase Cloud Music for macOS, an REA-assisted analysis of a homemade game with a check that the AI never read the design files, and a reverse-engineering of the Claude Slides editor front end; most of these are self-reported, with no public repo or tests. The emphasis is shifting from whether something can be reconstructed to how the reconstruction is verified, while the rapid cloning of client-side code keeps showing up."
         },
         "zh-CN": {
-          "headline": "REA 星数破 49.5 万，自制游戏实测答对 3 题但输出暴增",
-          "summary": "REA GitHub 星数达到 495,737，较前一个记录增加 796。当天最值得看的是 #569：作者拿去除名称的自制浏览器游戏，在禁止读取原始设计文件的前提下，5 分 44 秒答对 3 道机制题，并检查作业日志确认没有偷看；但也指出 REA 只提供全局地图、日文字符串与数字多半抓不到，真正答案靠 AI 直接搜索，输出达 32–41MB（约原文件 300 倍）。另有作者声称用 REA 逆向 Claude Slides 编辑器并以 Claude Code 重写，但仅为自述、无公开 repo 或测试；其余多为 Docker 打包、技能整合等周边工具，显示生态在扩张，而“如何验证结果”仍是关键。"
+          "headline": "REA 净室重建 Doodle Jump，50 组输入全部一致",
+          "summary": "12 月 11 日 REA 的 GitHub 星数达到 495901，比之前的记录 494941 增加 960。当天最受关注的是一则案例：作者用 REA 搭配 Opus 5.5，一晚净室重建 Doodle Jump，并以 50 组相同输入对比原版与重建版，结果零差异。另有案例拆解网易云音乐 macOS 版、用 REA 解析自制游戏并检查是否偷看设计文件，以及逆向 Claude Slides 编辑器前端；其中多数内容为作者自述，缺少公开 repo 或测试。这说明讨论重心正从“能不能还原”转向“如何验证还原结果”，同时客户端代码被快速复制的趋势也持续显现。"
         }
       },
       "signals": [
+        "A",
         "B",
-        "G"
+        "C"
       ],
       "highlights": [
+        "d-e84f6e7826",
         "d-3c7c9b810c",
-        "d-b2ff9cbfe5",
-        "d-7e3faf08fb"
+        "d-2fd2837d45"
       ],
       "rank": [
         "d-b5739a2edf",
@@ -132718,6 +132723,7 @@
         "d-9d74002386",
         "d-cee0e01049",
         "d-285bd9104d",
+        "d-e84f6e7826",
         "d-c4d6e29d0f",
         "d-dba1d07ace",
         "d-76338eba8f",
@@ -133160,6 +133166,7 @@
         "d-0ec7d0be4e",
         "d-805067807d",
         "d-e47190a16c",
+        "d-2fd2837d45",
         "d-a6e9e726f2",
         "d-14facab276",
         "d-8c960b352d",
@@ -133523,6 +133530,7 @@
         "d-95e26eefc9",
         "d-64a9dbf845",
         "d-bfb81f15af",
+        "d-02075f819b",
         "d-7417188c8c",
         "d-36e96fda55",
         "d-c2a4ba5e74",
@@ -135771,37 +135779,39 @@
     "to": "2026-12-11",
     "text": {
       "zh-TW": {
-        "headline": "復刻從老遊戲擴及現代 App，查證成為真正瓶頸",
-        "summary": "本週前半以老遊戲重建為主，例如 DX-Ball 音效 3,205 筆案例全數吻合，Untangle 的 54 項主張有 52 項正確。中段出現成本討論：預設 MCP 載入 274 個工具、約 11.4 萬 Token，小模型在長任務中也容易忘記計畫。後半的標的轉向現代軟體與平台，包括待辦軟體、通訊客戶端、資料庫客戶端、OpenAI 擷取外掛與 Antigravity，訊號 A（客戶端程式碼不再是護城河）在 12/9、12/10 重新出現。同時，加密防護能把分析從約 10 秒拖到 8 天，多數新貼文又缺少程式碼或測試，所以訊號 B（驗證是瓶頸）一週出現 6 天。星數從 489,714 升到 495,737，但每日增幅從 1,598 降到 796。",
-        "watch": "觀察 #569 這類去名稱、禁讀原始檔的盲測是否變成常見做法，以及自述型復刻（如 Claude Slides 編輯器）是否補上公開 repo 或測試。想找機會的人可以留意兩個缺口：幫復刻成果做差異測試與證據留存的驗證工具，以及能壓低輸出量與 Token 成本的精簡工具（如 leanrea），因為 #569 的輸出達原檔約 300 倍。另外，硬體互通（D）與平台限制（E）本週都是 0 天，除非後續重新出現，不宜當成已確認的趨勢。"
+        "headline": "復刻變快變多，真正稀缺的是驗證還原結果",
+        "summary": "本週從老遊戲移植的展示開始（12/5 的 DX-Ball 音效重建 3,205 筆案例全數吻合），逐步擴大到待辦軟體、通訊軟體、資料庫客戶端與 Antigravity 等現代應用的復刻（A 訊號在 12/9 至 12/11 連三天出現）。同時，驗證相關訊號 B 在七天中出現六天：Untangle 重建 54 項主張對 52 項、Doodle Jump 淨室重建 50 筆輸入零差異，都是有對照證據的案例，但多數貼文仍是作者自述，缺少 repo 或測試。成本與效率（F）在 12/7 至 12/8 出現後就消失，包括 MCP 載入 274 個工具約 11.4 萬 Token，以及小模型在長任務中忘記計畫。生態擴張（G）持續出現，例如 Rust 的 Launcher SDK、手機工具組與 Agent 技能整合。硬體互通（D）與平台限制（E）本週沒有被標為訊號，不過 12/8 有逆向燈具與冷氣 App 的個案。",
+        "watch": "接下來可留意是否出現可重現的驗證工具或標準流程，例如差異測試、逐幀比對、檢查是否偷看原始設計檔，這類工具目前供給明顯少於復刻案例。另外，12/9 有作者實測加密防護能把分析從約 10 秒拖到 8 天，防護與反防護可能是下一個機會。也可以看看精簡工具面（如 leanrea）的結果能否在更多模型與機器上重現。"
       },
       "en": {
-        "headline": "Cloning moved from old games to modern apps; verification is the bottleneck",
-        "summary": "The week opened with old-game rebuilds, such as DX-Ball audio matching all 3,205 cases and Untangle getting 52 of 54 claims right. Mid-week brought cost scrutiny: the default MCP loads 274 tools (about 114K tokens), and small models lose track of plans on long tasks. Later days shifted to modern software and platforms, including a to-do app, messengers, a database client, an OpenAI capture extension and Antigravity, and signal A (client-side code is no longer a moat) reappeared on 12/9 and 12/10. Meanwhile, encryption protection stretched analysis from about 10 seconds to 8 days and most new posts lacked code or tests, so signal B (verification is the bottleneck) showed up on 6 of 7 days. Stars rose from 489,714 to 495,737, but the daily gain fell from 1,598 to 796.",
-        "watch": "Watch whether blind tests like #569 (names stripped, source files off-limits) become a common practice, and whether self-reported clones such as the Claude Slides editor add a public repo or tests. For opportunities, look at two gaps: tooling that runs differential tests and keeps evidence for clone results, and lean tools that cut output and token cost (like leanrea), since #569's output was about 300x the input file. Hardware interop (D) and platform limits (E) had zero days this week, so don't treat them as confirmed trends unless they return."
+        "headline": "Cloning is getting fast and cheap; verifying the result is the scarce part",
+        "summary": "The week opened with old-game showcases (the 12/5 DX-Ball audio rebuild matched all 3,205 cases) and widened to clones of a to-do app, messengers, a database client and Antigravity itself, with signal A appearing three days running from 12/9 to 12/11. Verification (B) showed up on six of seven days: Untangle was rebuilt with 52 of 54 claims correct, and a Doodle Jump clean-room rebuild showed zero differences over 50 inputs. Most posts, however, were still self-reported with no repo or tests. Cost and efficiency (F) appeared only on 12/7 and 12/8, covering the default MCP loading 274 tools (about 114k tokens) and small models losing the plan on long tasks. Ecosystem expansion (G) kept appearing, e.g. a Rust launcher SDK, mobile toolkits and agent skills. Hardware interop (D) and platform limits (E) were not flagged this week, though 12/8 had a one-off reverse-engineering of lamp and air-conditioner apps.",
+        "watch": "Watch for reproducible verification tooling or standard workflows, such as differential tests, frame-by-frame comparison, and checks that an agent did not peek at original design files; supply is clearly thinner than the supply of clones. Also note the 12/9 test where encryption stretched analysis from about 10 seconds to 8 days, so protection and counter-protection may be the next opportunity. It is also worth seeing whether the slimmed-down tool surface (e.g. leanrea) holds up across more models and machines."
       },
       "zh-CN": {
-        "headline": "复刻从老游戏扩及现代 App，查证成为真正瓶颈",
-        "summary": "本周前半以老游戏重建为主，例如 DX-Ball 音效 3,205 条案例全部吻合，Untangle 的 54 项主张有 52 项正确。中段出现成本讨论：默认 MCP 加载 274 个工具、约 11.4 万 Token，小模型在长任务中也容易忘记计划。后半的目标转向现代软件与平台，包括待办软件、通讯客户端、数据库客户端、OpenAI 抓取插件与 Antigravity，信号 A（客户端代码不再是护城河）在 12/9、12/10 重新出现。同时，加密防护能把分析从约 10 秒拖到 8 天，多数新帖又缺少代码或测试，所以信号 B（验证是瓶颈）一周出现 6 天。星数从 489,714 升到 495,737，但每日增幅从 1,598 降到 796。",
-        "watch": "观察 #569 这类去名称、禁读源文件的盲测是否成为常见做法，以及自述型复刻（如 Claude Slides 编辑器）是否补上公开 repo 或测试。想找机会的人可以留意两个缺口：为复刻成果做差异测试并留存证据的验证工具，以及能压低输出量与 Token 成本的精简工具（如 leanrea），因为 #569 的输出达原文件约 300 倍。另外，硬件互通（D）与平台限制（E）本周都是 0 天，除非后续重新出现，不宜当作已确认的趋势。"
+        "headline": "复刻变快变多，真正稀缺的是验证还原结果",
+        "summary": "本周从老游戏移植的展示开始（12/5 的 DX-Ball 音效重建 3,205 个案例全部吻合），逐步扩大到待办软件、通讯软件、数据库客户端与 Antigravity 等现代应用的复刻（A 信号在 12/9 至 12/11 连续三天出现）。同时，验证相关信号 B 在七天中出现六天：Untangle 重建 54 项主张对 52 项、Doodle Jump 净室重建 50 组输入零差异，都是有对照证据的案例，但多数帖子仍是作者自述，缺少 repo 或测试。成本与效率（F）在 12/7 至 12/8 出现后就消失，包括 MCP 加载 274 个工具约 11.4 万 Token，以及小模型在长任务中忘记计划。生态扩张（G）持续出现，例如 Rust 的 Launcher SDK、手机工具包与 Agent 技能集成。硬件互通（D）与平台限制（E）本周没有被标为信号，不过 12/8 有逆向灯具与空调 App 的个案。",
+        "watch": "接下来可留意是否出现可复现的验证工具或标准流程，例如差异测试、逐帧比对、检查是否偷看原始设计文件，这类工具目前的供给明显少于复刻案例。另外，12/9 有作者实测加密防护能把分析从约 10 秒拖到 8 天，防护与反防护可能是下一个机会。也可以看看精简工具面（如 leanrea）的结果能否在更多模型与机器上复现。"
       }
     },
     "rising": [
       "A",
-      "B"
+      "B",
+      "G"
     ],
     "fading": [
-      "C",
-      "F"
+      "F",
+      "D",
+      "E"
     ],
     "tally": {
-      "A": 3,
+      "A": 4,
       "B": 6,
-      "C": 3,
+      "C": 4,
       "D": 0,
       "E": 0,
       "F": 2,
-      "G": 6
+      "G": 5
     }
   }
 }

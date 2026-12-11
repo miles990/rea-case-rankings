@@ -26788,5 +26788,50 @@
       "target": "APK / IPA 逆向与修改技能",
       "metric": "整合 5 个来源技能，涵盖 12 个来源模块与 A-Z 流程"
     }
+  },
+  "d-e84f6e7826": {
+    "hash": "63b03e8c9a61",
+    "en": {
+      "title": "Clean-room rebuild of Doodle Jump in one night with REA and Opus 5.5, matching on all 50 inputs",
+      "summary": "Using the REA reverse-engineering toolkit with Opus 5.5, the author rebuilt Doodle Jump clean-room in a single evening. The same 50 inputs were fed to both the original and the rebuild, and the results matched 50/50 with zero differences.",
+      "target": "Doodle Jump",
+      "metric": "50/50 identical inputs matched, 0 differences"
+    },
+    "zh-CN": {
+      "title": "用 REA 让 Opus 5.5 一晚净室重建 Doodle Jump，50 组输入全部一致",
+      "summary": "作者使用 REA 逆向工具集配合 Opus 5.5，在一个晚上净室重建了 Doodle Jump。将相同的 50 组输入分别送入原版与重建版，结果 50/50 一致，零差异。",
+      "target": "Doodle Jump",
+      "metric": "50 组相同输入 50/50 吻合，0 差异"
+    }
+  },
+  "d-2fd2837d45": {
+    "hash": "68b9741e8a83",
+    "en": {
+      "title": "Teardown and hardening check of NetEase Cloud Music for macOS using rea's engine-free mode",
+      "summary": "Without Hopper or Ghidra installed, the author used rea to unpack NetEase Cloud Music for macOS 3.1.8 (3330) and inspect its binary hardening. It turns out not to be Electron: a native shell embeds a 611MB CEF, and its entitlements enable disable-library-validation and JIT.",
+      "target": "NetEase Cloud Music for macOS 3.1.8 (3330)",
+      "metric": "Native shell embeds 611MB CEF; disable-library-validation and JIT entitlements enabled"
+    },
+    "zh-CN": {
+      "title": "用 rea 无引擎模式拆解网易云音乐 macOS 版并检查加固",
+      "summary": "作者在未安装 Hopper 或 Ghidra 的情况下，用 rea 对网易云音乐 macOS 3.1.8 (3330) 做包体拆解与二进制加固检查。发现它并非 Electron，而是原生外壳嵌入 611MB 的 CEF，且权限开启了 disable-library-validation 与 JIT。",
+      "target": "网易云音乐 macOS 3.1.8 (3330)",
+      "metric": "原生壳嵌入 611MB CEF，开启 disable-library-validation 与 JIT 权限"
+    }
+  },
+  "d-02075f819b": {
+    "hash": "630d54bf262c",
+    "en": {
+      "title": "Reverse engineering the firmware of all my smart appliances and running them locally",
+      "summary": "The author reverse engineered the firmware of the smart appliances they own, and simply replaced the few devices they couldn't handle. In the end every device runs locally, is confined to a dedicated VLAN with explicit traffic controls, and Home Assistant serves as the control panel. No specific firmware findings or evidence are provided.",
+      "target": "Firmware of the author's own smart home appliances",
+      "metric": "All appliances run locally, isolated on a dedicated VLAN"
+    },
+    "zh-CN": {
+      "title": "逆向自家所有智能家电固件并改为本地运行",
+      "summary": "作者对自己拥有的智能家电固件进行逆向，少数无法处理的设备则直接更换。最终所有设备在本地运行，被限制在特定 VLAN 内并有明确的流量控制，Home Assistant 作为控制面板；内容未提供具体的固件发现或证据。",
+      "target": "自有智能家居家电固件",
+      "metric": "所有家电本地运行并隔离于专用 VLAN"
+    }
   }
 }

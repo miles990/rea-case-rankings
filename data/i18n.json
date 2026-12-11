@@ -26698,5 +26698,95 @@
       "target": "热量追踪 App(未具名)",
       "metric": "为热量追踪 App 构建出可用的 CLI API"
     }
+  },
+  "d-7e3faf08fb": {
+    "hash": "bdab87241527",
+    "en": {
+      "title": "Packaging REA as a Docker image with automatic npm release tracking",
+      "summary": "The goal is to make the official rea-agents package deployable as a container. The author provides two compose setups, LAN and localhost-only, and uses GitHub Actions to build amd64/arm64 images, check the npm version daily, and update automatically. This is deployment tooling with no reverse-engineering findings.",
+      "target": "Containerized deployment of rea-agents (REA MCP server)",
+      "metric": "Multi-arch images (amd64/arm64) with daily automatic version updates"
+    },
+    "zh-CN": {
+      "title": "将 REA 打包为 Docker 镜像并自动跟踪 npm 新版本",
+      "summary": "目标是让官方 rea-agents 包能以容器方式部署。作者提供了 LAN 和仅本机两种 compose 配置,并通过 GitHub Actions 构建 amd64/arm64 镜像、每日检查 npm 版本并自动更新。内容为部署工具,没有逆向分析成果。",
+      "target": "rea-agents(REA MCP 服务器)容器化部署",
+      "metric": "多架构镜像(amd64/arm64),每日自动更新版本"
+    }
+  },
+  "d-5b68c02a92": {
+    "hash": "c58a510047b4",
+    "en": {
+      "title": "Reverse-engineering report on DMMCSetup_2.7.0.exe produced with REA",
+      "summary": "The target is the DMMCSetup_2.7.0.exe installer. The repository contains only one Chinese-language reverse-engineering report in Markdown. The excerpt shows no report content, findings, or verification evidence, so no specific conclusions can be determined.",
+      "target": "DMMCSetup_2.7.0.exe installer",
+      "metric": "1 reverse-engineering report (content not shown)"
+    },
+    "zh-CN": {
+      "title": "使用 REA 对 DMMCSetup_2.7.0.exe 生成逆向分析报告",
+      "summary": "目标是 DMMCSetup_2.7.0.exe 安装程序,仓库中只有一份中文逆向分析报告的 Markdown 文件。节选内容未显示报告正文、发现或验证证据,无法判断具体结论。",
+      "target": "DMMCSetup_2.7.0.exe 安装程序",
+      "metric": "1 份逆向分析报告(内容未呈现)"
+    }
+  },
+  "d-3c7c9b810c": {
+    "hash": "82bc9a6fdcc1",
+    "en": {
+      "title": "Using REA to Analyze a Homemade Game: 3 Mechanics Questions Answered in 5m44s",
+      "summary": "The author converted their own browser game into a stripped, release-style build and gave it only to another AI (which didn't know the answers) along with REA, forbidding access to the original design files. The AI answered all 3 questions correctly in 5m44s, even guessing the name of the algorithm behind the daily shop, and the work logs were checked to confirm it never peeked at the design documents. The author also found that REA only provides a global map, mostly fails to capture Japanese strings and numbers, and that the real answers came from the AI searching directly; output reached 32–41MB (about 300× the original file).",
+      "target": "The author's own browser mini-game (117KB)",
+      "metric": "3 questions answered correctly in 5m44s (video runs 7.5 min)"
+    },
+    "zh-CN": {
+      "title": "用 REA 解析自制游戏，5 分 44 秒答对 3 道机制题",
+      "summary": "作者将自制浏览器游戏转成去除名称的发行状态，只交给另一个不知道答案的 AI 和 REA，并禁止读取原始设计文件。结果 5 分 44 秒答对 3 题，日替商店甚至猜出了所用算法的名称，并通过检查操作日志确认其未偷看设计图。同时发现 REA 只提供全局地图，日文字符串和数字大多抓不到，真正的答案靠 AI 直接搜索得出，且输出达 32–41MB（约为原文件的 300 倍）。",
+      "target": "作者自制的浏览器小游戏（117KB）",
+      "metric": "5 分 44 秒答对 3 题（视频为 7 分半）"
+    }
+  },
+  "d-b2ff9cbfe5": {
+    "hash": "2b7e487e920e",
+    "en": {
+      "title": "Reverse-Engineering the Claude Slides Editor with REA and Rewriting It with Claude Code",
+      "summary": "The target is the Claude Slides editor front end. The author downloaded the obfuscated core script and stylesheet, had Codex install REA and reverse it using the REA Skill, then handed the result to Claude Code to rewrite as well-structured, fully typed code, claiming nearly complete functionality was recovered. This is the author's own account; it includes images but no public repo or tests.",
+      "target": "Claude Slides editor",
+      "metric": "Claims nearly complete functionality recovered"
+    },
+    "zh-CN": {
+      "title": "用 REA 逆向 Claude Slides 编辑器并以 Claude Code 重写",
+      "summary": "目标是 Claude Slides 的编辑器前端。作者下载了混淆后的核心脚本和样式表，让 Codex 安装 REA 并用 REA Skill 进行逆向，再交给 Claude Code 重写为结构良好、类型完整的代码，声称还原了几乎完整的功能。内容为作者自述，附有图片，但没有公开仓库或测试。",
+      "target": "Claude Slides 编辑器",
+      "metric": "声称还原几乎完整的功能"
+    }
+  },
+  "d-83279524e2": {
+    "hash": "f41638ba39e2",
+    "en": {
+      "title": "REA Author Releases a Small Game Remixed from Things They Love Using REA",
+      "summary": "REA author morluto says reverse engineering isn't copying but remixing and reimagining, and that they used REA to analyze things they love and built a small game for people to play, with a link to the site. The post is a brief announcement and doesn't describe the specific reverse-engineering target or method.",
+      "target": "Not specified (remachines.ai mini-game)",
+      "metric": "Released a playable mini-game site at remachines.ai"
+    },
+    "zh-CN": {
+      "title": "REA 作者推出用 REA 重混喜爱事物做成的小游戏",
+      "summary": "REA 作者 morluto 表示逆向不是复制，而是重混与再想象，并称他们用 REA 分析自己喜爱的东西，做出了一个小游戏供大家游玩，附网站链接。内容只有简短声明，没有说明具体的逆向目标或做法。",
+      "target": "未具体说明（remachines.ai 小游戏）",
+      "metric": "发布可玩的小游戏网站 remachines.ai"
+    }
+  },
+  "d-dd3464ddf6": {
+    "hash": "b331c9a81757",
+    "en": {
+      "title": "Merging Five Reverse-Engineering Skills into One for APK/IPA Modification and Repackaging",
+      "summary": "The author compares the strengths and weaknesses of five existing reverse-engineering skills (including the REA MCP), aiming to fill the gap of directly modifying and rebuilding APKs/IPAs. The excerpt is mostly analysis, comparison and design; no target that was successfully modified, and no test results, are shown.",
+      "target": "APK / IPA reverse-engineering and modification skill",
+      "metric": "Merges 5 source skills, covering 12 source modules and an A–Z workflow"
+    },
+    "zh-CN": {
+      "title": "整合五个逆向技能，做 APK/IPA 修改与重打包的统一技能",
+      "summary": "作者比较了五个现有逆向技能（含 REA MCP）的优缺点，目标是补上直接修改并重新构建 APK/IPA 的流程。节选内容以分析比较和设计为主，未见实际修改成功的目标或测试结果。",
+      "target": "APK / IPA 逆向与修改技能",
+      "metric": "整合 5 个来源技能，涵盖 12 个来源模块与 A-Z 流程"
+    }
   }
 }

@@ -1,6 +1,185 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "items": [
+    {
+      "url": "https://github.com/jsjsjwieje658-spec/reaskillipaandapk",
+      "title": "jsjsjwieje658-spec/reaskillipaandapk: REA — unified reverse-engineering & modification skill for APK/IPA (12-source module system, A-Z flow)",
+      "author": "jsjsjwieje658-spec",
+      "date": "2026-12-10",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "整合五個逆向技能，做 APK/IPA 修改與重打包的統一技能",
+      "summary": "作者比較五個既有逆向技能（含 REA MCP）的優缺點，目標是補上直接修改並重建 APK/IPA 的流程。節錄內容以分析比較與設計為主，未見實際修改成功的目標或測試結果。",
+      "target": "APK / IPA 逆向與修改技能",
+      "metric": "整合 5 個來源技能，涵蓋 12 來源模組與 A-Z 流程",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/SteveKazer/DMMC-RE",
+      "title": "SteveKazer/DMMC-RE: DMMCSetup_2.7.0.exe REA reverse engineering report",
+      "author": "SteveKazer",
+      "date": "2026-12-10",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "以 REA 對 DMMCSetup_2.7.0.exe 產出逆向分析報告",
+      "summary": "目標是 DMMCSetup_2.7.0.exe 安裝程式，倉庫只有一份中文逆向分析報告 Markdown。節錄沒有顯示報告內容、發現或驗證證據，無法判斷具體結論。",
+      "target": "DMMCSetup_2.7.0.exe 安裝程式",
+      "metric": "1 份逆向分析報告（內容未呈現）",
+      "category": "Native",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://bsky.app/profile/oludai.bsky.social/post/3n4cwo7bbwq2i",
+      "title": "⬆️ Another riser to watch:",
+      "author": "oludai.bsky.social",
+      "date": "2026-12-10",
+      "source": "Bluesky",
+      "kind": "貼文",
+      "score": 1,
+      "lang": "en",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "貼文提到 morluto/rea 星數成長至 49.51 萬",
+      "summary": "這是 GitHub 趨勢轉貼，指出 morluto/rea 單期新增 3,746 顆星、總數 495.1k。內容只是統計與專案簡介，沒有實際使用 REA 的成果。",
+      "target": "morluto/rea 專案熱度",
+      "metric": "+3,746 星，總計 495.1k",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://bsky.app/profile/eagentacademy.bsky.social/post/3n4djpxgxvc2r",
+      "title": "e-agent.nz/catalog",
+      "source": "Bluesky",
+      "found": "2026-12-11",
+      "relevant": false,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://hear-me.social/@XavianFox/117763504226080827",
+      "title": "I hate AI, but I am curious on how \"successful\" it would be if it tried reverse engineering Intel FSP with the REA toolkit. All the tools th",
+      "author": "XavianFox@hear-me.social",
+      "date": "2026-12-10",
+      "source": "Mastodon",
+      "kind": "貼文",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "想用 REA 嘗試逆向 Intel FSP，驗證自由韌體可行性",
+      "summary": "作者表示好奇 AI 搭配 REA 與純自由軟體工具逆向 Intel FSP 的成效，打算做概念驗證。目前只是計畫，且研究筆記與產出的程式碼都不公開，沒有已完成的成果。",
+      "target": "Intel FSP（韌體支援套件）",
+      "metric": "僅為計畫，無公開成果",
+      "category": "韌體 / 硬體",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/morluto/status/2131092866369769572",
+      "title": "im often asked about what i'm working on and what's next for REA  reverse engineer anything isn't about copying  it's about re:mixing and re",
+      "author": "@morluto",
+      "date": "2026-12-10",
+      "source": "X",
+      "kind": "貼文",
+      "score": 102,
+      "pop": {
+        "likes": 102,
+        "views": 5465
+      },
+      "lang": "en",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "REA 作者推出用 REA 重混喜愛事物做成的小遊戲",
+      "summary": "REA 作者 morluto 表示逆向不是複製而是重混與再想像，並說他們用 REA 分析自己喜愛的東西，做出一個小遊戲供人遊玩，附網站連結。內容只有簡短宣告，沒有說明具體逆向目標或做法。",
+      "target": "未具體說明（remachines.ai 小遊戲）",
+      "metric": "發布可玩的小遊戲網站 remachines.ai",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/jbkunama1/hAI.rea-docker",
+      "title": "jbkunama1/hAI.rea-docker: REA containerized",
+      "author": "jbkunama1",
+      "date": "2026-10-29",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "將 REA 打包成 Docker 映像並自動追蹤 npm 新版本",
+      "summary": "目標是讓官方 rea-agents 套件能以容器方式部署。作者提供 LAN 與僅本機兩種 compose 設定，並用 GitHub Actions 建置 amd64/arm64 映像、每日檢查 npm 版本並自動更新。內容為部署工具，沒有逆向分析成果。",
+      "target": "rea-agents（REA MCP 伺服器）容器化部署",
+      "metric": "多架構映像（amd64/arm64）並每日自動更新版本",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://note.com/kachi_bako/n/n483e0da04132",
+      "title": "話題のAI分解ツール「REA」を自作ゲームで試したら、5分44秒で全部当てられた。でも他人のアプリには使わない理由｜かち箱",
+      "author": "note.com",
+      "date": "2026-10-19",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "ja",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "用 REA 解析自製遊戲，5 分 44 秒答對 3 道機制題",
+      "summary": "作者將自製瀏覽器遊戲轉成去除名稱的發行狀態，只給另一個不知答案的 AI 與 REA，並禁止讀取原始設計檔。結果 5 分 44 秒答對 3 題，日替商店甚至猜出所用的演算法名稱，並檢查作業紀錄確認未偷看設計圖。同時發現 REA 只提供全域地圖，日文字串與數字多半抓不到，真正答案靠 AI 直接搜尋，且輸出達 32–41MB（約原檔 300 倍）。",
+      "target": "作者自製的瀏覽器小遊戲（117KB）",
+      "metric": "5 分 44 秒答對 3 題（影片為 7 分半）",
+      "category": "Native / 遊戲",
+      "status": "tested",
+      "wow": 3,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://todayforai.com/en/items/art-461ecffd-f8d",
+      "title": "Developer Uses REA to Reverse-Engineer Claude Slides Editor via Codex and Claude Code Refactoring | Today for AI",
+      "author": "todayforai.com",
+      "date": "2026-10-11",
+      "source": "Web",
+      "kind": "文章",
+      "lang": "zh",
+      "found": "2026-12-11",
+      "relevant": true,
+      "title_zh": "用 REA 逆向 Claude Slides 編輯器並以 Claude Code 重寫",
+      "summary": "目標是 Claude Slides 的編輯器前端。作者下載混淆後的核心腳本與樣式表，讓 Codex 安裝 REA 並用 REA Skill 逆向，再交給 Claude Code 重寫成結構良好、型別完整的程式碼，宣稱還原幾乎完整功能。內容為作者自述，附圖但無公開 repo 或測試。",
+      "target": "Claude Slides 編輯器",
+      "metric": "宣稱還原幾乎完整功能",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 3,
+      "scored": "2026-12-11",
+      "scored_by": "sonnet"
+    },
     {
       "url": "https://x.com/0rdlibrary/status/2130818788765340012",
       "title": "I reverse engineered pump and @solana using @morluto ask them, they will confirm my PR. Today I created my own Lean Launchpad. But more impo",
@@ -23,15 +202,6 @@
       "category": "Native / 資安",
       "status": "reported",
       "wow": 2,
-      "scored": "2026-12-10",
-      "scored_by": "sonnet"
-    },
-    {
-      "url": "https://bsky.app/profile/eagentacademy.bsky.social/post/3n4bo5v2peh24",
-      "title": "e-agent.nz/catalog",
-      "source": "Bluesky",
-      "found": "2026-12-10",
-      "relevant": false,
       "scored": "2026-12-10",
       "scored_by": "sonnet"
     },
@@ -487,6 +657,15 @@
       "category": "工具鏈",
       "status": "shipped",
       "wow": 2,
+      "scored": "2026-12-10",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://bsky.app/profile/eagentacademy.bsky.social/post/3n4bo5v2peh24",
+      "title": "e-agent.nz/catalog",
+      "source": "Bluesky",
+      "found": "2026-12-10",
+      "relevant": false,
       "scored": "2026-12-10",
       "scored_by": "sonnet"
     },
@@ -68007,6 +68186,35 @@
   ],
   "runs": [
     {
+      "date": "2026-12-11",
+      "added": 9,
+      "stats": {
+        "githubShowAndTell": 18,
+        "githubRepos": 250,
+        "githubCode": 47,
+        "hackerNews": 23,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 163,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 5
+      },
+      "scoring": {
+        "scored": 9,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 9
+        }
+      }
+    },
+    {
       "date": "2026-12-10",
       "added": 4,
       "stats": {
@@ -68878,38 +69086,7 @@
         "failed": 6,
         "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
       }
-    },
-    {
-      "date": "2026-11-28",
-      "added": 12,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 250,
-        "githubCode": 46,
-        "hackerNews": 29,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 161,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 5,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 7
-        },
-        "failed": 7,
-        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
-      }
     }
   ],
-  "updatedAt": "2026-12-10T04:36:20.733Z"
+  "updatedAt": "2026-12-11T00:25:05.138Z"
 }

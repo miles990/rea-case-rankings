@@ -26938,5 +26938,35 @@
       "target": "morluto/rea 的 JADX 集成",
       "metric": "已合并 PR #16901，错误信息附带 JAR 安装指引和可重试标记"
     }
+  },
+  "d-36e8af3994": {
+    "hash": "815748eb77df",
+    "en": {
+      "title": "Mapping the UX with REA to Rebuild a Chat App",
+      "summary": "The author says they had Grok Bot do a clean-room UX breakdown with REA, then used GSD Core subagents to implement it in batches. The result uses local-first SQLite and WebSocket, but the post doesn't name the original product or offer proof of the outcome.",
+      "target": "Unnamed chat app",
+      "metric": "Self-reported: a version with live typing indicators, read receipts, and multi-account sync built in 20 minutes"
+    },
+    "zh-CN": {
+      "title": "用 REA 梳理操作体验，重做聊天应用",
+      "summary": "作者自述让 Grok Bot 用 REA 做净室 UX 梳理，再用 GSD Core 子代理分批实现。成品采用本地优先的 SQLite 与 WebSocket，但帖文未指明原产品，也未附成果佐证。",
+      "target": "未具名的聊天应用",
+      "metric": "自述 20 分钟做出含实时输入状态、已读回执与多账号同步的版本"
+    }
+  },
+  "d-6762a21df5": {
+    "hash": "2dd3305464b1",
+    "en": {
+      "title": "Splitting REA MCP into Two Triage Tiers to Cut Upfront Overhead",
+      "summary": "The author found that connecting to a reverse-engineering MCP server with 213 tools sends a huge tool list before a single byte is analyzed. Their approach in OmniREA is to triage quickly with a CLI that doesn't mount MCP, and enable an isolated VM and REA MCP only when deeper analysis is needed.",
+      "target": "REA MCP tool loading and analysis workflow",
+      "metric": "tools/list transfers 3.39 MB of JSON; first-tier CLI triage takes 70ms"
+    },
+    "zh-CN": {
+      "title": "将 REA MCP 拆成两层分流以减少前置负担",
+      "summary": "作者发现连接提供 213 个工具的逆向 MCP 服务器时，在分析任何字节前就会发送大量工具清单。做法是在 OmniREA 中先用不挂载 MCP 的 CLI 快速分流，需要深入分析时才启用隔离 VM 与 REA MCP。",
+      "target": "REA MCP 的工具加载与分析流程",
+      "metric": "tools/list 传输 3.39 MB JSON；第一层 CLI 分流为 70ms"
+    }
   }
 }

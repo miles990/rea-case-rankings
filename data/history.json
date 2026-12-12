@@ -135765,56 +135765,57 @@
     },
     {
       "date": "2026-12-12",
-      "stars": 496673,
-      "stars_delta": 772,
+      "stars": 496792,
+      "stars_delta": 891,
       "new": [
         "d-1f7c9ea106",
         "d-ace44dde41",
         "d-0b5239312d",
         "d-7a37b31ad9",
+        "d-36e8af3994",
+        "d-6762a21df5",
         "d-fce458f2d8",
         "d-f7599b58e5",
         "d-173b2c6192"
       ],
       "stats": {
-        "count": 7,
+        "count": 9,
         "wow": {
-          "2": 5,
+          "2": 7,
           "3": 1,
           "4": 1
         },
         "type": {
-          "case": 3,
-          "app": 4
+          "case": 4,
+          "app": 5
         },
         "status": {
           "shipped": 6,
-          "reported": 1
+          "reported": 3
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "REA 生態延伸：從 APK 實戰到整合工作台與可攜實驗室",
-          "summary": "REA GitHub 星數來到 496,673，較前一個紀錄增加 772。當天最受關注的是用 REA 分析「掌瓦」APK，以純 Go 做出免開 App 的商店提醒；另有 Obsidian 解剖案例，以及 Camoufox 整合、omnirea、Live USB 逆向發行版等建構在 REA 之上的專案。與單純的分析案例相比，今天更多項目是把 REA 當成元件整合進更大的工具鏈，顯示生態正在擴張，也有 JADX 版本錯誤復原指引這類實際的修補貢獻。"
+          "headline": "REA 實戰拆解 App，周邊整合工具接連亮相",
+          "summary": "當天兩個具體案例最值得看：一位作者用本地模型搭配 REA 分析「掌瓦」APK，做出免開 App 的每日商店提醒；另一例分析 Obsidian，首次整包分析失敗，縮小到 11 個檔案後，約 2 分鐘整理出 177 件發現。周邊也有隔離工作台、整合專案、可攜式 Linux 發行版等嘗試，以及為減少大量工具清單負擔而做的兩層分流，顯示使用者開始處理整合與效率問題，但部分專案仍在早期或缺少成果佐證。REA 的 GitHub 星數為 496792，比前一筆紀錄增加 891。"
         },
         "en": {
-          "headline": "REA ecosystem widens: APK case work, integrated workbenches, portable lab",
-          "summary": "REA's GitHub stars reached 496,673, up 772 from the previous record. The most-watched item was an analysis of the Zhangwa APK with REA that yielded a pure-Go daily store reminder that works without opening the app. Also notable were an Obsidian teardown, plus projects built on top of REA: a Camoufox Docker workbench, omnirea, and a live-USB reverse-engineering Linux distro. Compared with pure analysis cases, more of today's items treat REA as a component in a larger toolchain, alongside a practical fix adding recovery guidance for JADX version errors."
+          "headline": "REA tackles real apps as add-on projects appear",
+          "summary": "Two concrete cases stand out: one author paired a local model with REA to analyze the 掌瓦 APK and built daily store alerts that work without opening the app; another examined Obsidian, where a full-package run failed but narrowing to 11 files produced 177 findings in about 2 minutes. Others shared an isolated workbench, an integration project, a portable Linux distro, and a two-tier setup to avoid loading a large tool list up front, showing attention to integration and efficiency, though some work is early-stage or lacks evidence of results. REA's GitHub stars reached 496,792, up 891 from the previous record."
         },
         "zh-CN": {
-          "headline": "REA 生态延伸：从 APK 实战到集成工作台与便携实验室",
-          "summary": "REA GitHub 星数达到 496,673，较上一个记录增加 772。当天最受关注的是用 REA 分析「掌瓦」APK，以纯 Go 做出无需打开 App 的商店提醒；另有 Obsidian 解剖案例，以及 Camoufox 集成、omnirea、Live USB 逆向发行版等构建在 REA 之上的项目。与单纯的分析案例相比，今天更多项目是把 REA 当作组件集成进更大的工具链，同时还有 JADX 版本错误恢复指引这类实际的修补贡献。"
+          "headline": "REA 实战拆解 App，周边整合工具接连亮相",
+          "summary": "当天两个具体案例最值得看：一位作者用本地模型搭配 REA 分析“掌瓦”APK，做出免开 App 的每日商店提醒；另一例分析 Obsidian，首次整包分析失败，缩小到 11 个文件后，约 2 分钟整理出 177 项发现。周边还有隔离工作台、整合项目、便携式 Linux 发行版等尝试，以及为减少大量工具清单负担而做的两层分流，显示用户开始处理整合与效率问题，但部分项目仍处于早期或缺少成果佐证。REA 的 GitHub 星数为 496792，比前一条记录增加 891。"
         }
       },
       "signals": [
-        "G",
-        "A",
-        "F"
+        "F",
+        "G"
       ],
       "highlights": [
         "d-1f7c9ea106",
-        "d-0b5239312d",
-        "d-7a37b31ad9"
+        "d-ace44dde41",
+        "d-6762a21df5"
       ],
       "rank": [
         "d-b5739a2edf",
@@ -136961,6 +136962,8 @@
         "d-fa40d24345",
         "d-5df65cb299",
         "d-20641caf85",
+        "d-36e8af3994",
+        "d-6762a21df5",
         "d-26367e74fc",
         "d-7eecb7c428",
         "d-1acb089d89",
@@ -138962,31 +138965,30 @@
     "to": "2026-12-12",
     "text": {
       "zh-TW": {
-        "headline": "復刻變快，驗證成為本週真正的稀缺資源",
-        "summary": "週初焦點是老遊戲移植與重建，多數為作者自述，驗證深淺不一。12/07 出現較扎實的案例：agent 只分析 Untangle 執行檔重建出網頁版，54 項主張對了 52 項。接著復刻對象擴大到待辦軟體、通訊軟體、資料庫客戶端與音樂 App，12/09 還有實測指出加密防護能把分析時間從約 10 秒拉長到 8 天，顯示功能複製變快，防護與查證成為新焦點。12/11 的 Doodle Jump 淨室重建以 50 筆相同輸入比對、零差異，把討論推向「如何證明還原正確」。到 12/12 則轉為把 REA 當元件的整合專案，如 omnirea、Camoufox 整合與 Live USB 發行版，同時 REA 星數從 491,312 升到 496,673。",
-        "watch": "留意是否有更多案例附上公開 repo、差異測試或逐幀比對，這類可重現的證據比單純展示更有價值。成本面可關注 REA 預設 MCP 載入 274 個工具、約 11.4 萬 Token 的問題，以及 leanrea 這類精簡方案能否在更多模型與機器上重現結果。小模型在長任務中易忘記計畫，可考慮做驗證工具或把關流程；也可留意防護與反分析的相關工作。"
+        "headline": "復刻越來越快，能否查證成為新分水嶺",
+        "summary": "本週前段以老遊戲移植與重建為焦點，也出現較扎實的查證，例如只分析執行檔重建 Untangle，事後對照原始碼，54 項主張中有 52 項正確。後段復刻對象擴及擷取外掛、待辦、通訊軟體與資料庫客戶端，12/11 另有 Doodle Jump 重建以 50 筆相同輸入比對出零差異。不過許多成果仍是作者自述，缺少程式碼、測試或原版對照，因此「做得出來」不等於「做得正確」。同時，工具整合持續擴張，工具清單的 Token 負擔、小模型在長任務中容易忘記計畫等效率限制也逐漸浮現。",
+        "watch": "可優先嘗試把查證做成可重複使用的工具，例如同輸入差分測試、逐幀比對，以及讓每項主張附上證據與信心等級的報告格式。接下來幾天留意復刻案例是否公開 repo 與測試，並在自己的任務上實測精簡工具面或分層分流，同時比較耗時、成本與正確率，因為現有的 leanrea 數據只涵蓋單一模型與機器。"
       },
       "en": {
-        "headline": "Cloning got faster; verification is now the scarce resource",
-        "summary": "The week opened with old-game ports and rebuilds, mostly self-reported with uneven verification. On 12/07 a more solid case appeared: an agent rebuilt the open-source puzzle game Untangle as a web version from its Windows executable alone, and 52 of 54 claims checked out against the source. Targets then widened to a to-do app, messengers, a database client and a music app, and on 12/09 a test showed encryption protection stretching REA's analysis from about 10 seconds to 8 days, so copying is getting cheaper while protection and verification take center stage. The 12/11 clean-room Doodle Jump rebuild, with zero differences across 50 identical inputs, pushed the conversation toward proving a rebuild is correct. By 12/12 the activity shifted to projects that use REA as a component (omnirea, Camoufox integration, a Live USB distro), while REA's stars rose from 491,312 to 496,673.",
-        "watch": "Look for more cases that ship a public repo, differential tests or frame-by-frame comparisons, since reproducible evidence is worth more than demos. On cost, watch whether the finding that REA's default MCP loads 274 tools (about 114k tokens) and the leanrea alternative hold up across more models and machines. Small models forgetting plans on long tasks suggests room for verification tooling or review workflows, and anti-analysis protection is another area to follow."
+        "headline": "Cloning is faster; proof now sets work apart",
+        "summary": "Early in the week the focus was porting and rebuilding old games, with some solid checking: an Untangle rebuild from the executable alone got 52 of 54 claims right when later compared with the source. Later, cloning spread to a capture plugin, to-do, messaging and database client apps, and on 12/11 a Doodle Jump rebuild matched the original on all 50 identical inputs. Many results are still self-reported, without code, tests or side-by-side comparison, so a working demo does not show a correct one. Meanwhile integrations kept expanding, and efficiency limits surfaced, including the token load of large tool lists and small models losing track of plans on long tasks.",
+        "watch": "A promising opening is reusable verification tooling: same-input differential tests, frame-by-frame comparison, and reports that attach evidence and a confidence level to every claim. Over the next few days, check whether clone projects publish repos and tests, and try a trimmed or two-tier tool setup on your own tasks, measuring time, cost and accuracy, since the leanrea figures cover only one model and one machine."
       },
       "zh-CN": {
-        "headline": "复刻变快，验证成为本周真正的稀缺资源",
-        "summary": "周初焦点是老游戏移植与重建，多数为作者自述，验证深浅不一。12/07 出现较扎实的案例：agent 只分析 Untangle 可执行文件就重建出网页版，54 项主张对了 52 项。随后复刻对象扩大到待办软件、通讯软件、数据库客户端与音乐 App，12/09 还有实测指出加密防护能把分析时间从约 10 秒拉长到 8 天，说明功能复制变快，防护与查证成为新焦点。12/11 的 Doodle Jump 净室重建以 50 组相同输入比对、零差异，把讨论推向“如何证明还原正确”。到 12/12 则转为把 REA 当组件的集成项目，如 omnirea、Camoufox 集成与 Live USB 发行版，同时 REA 星数从 491,312 升到 496,673。",
-        "watch": "留意是否有更多案例附上公开 repo、差异测试或逐帧比对，这类可复现的证据比单纯展示更有价值。成本方面可关注 REA 默认 MCP 加载 274 个工具、约 11.4 万 Token 的问题，以及 leanrea 这类精简方案能否在更多模型与机器上复现结果。小模型在长任务中容易忘记计划，可考虑做验证工具或把关流程；也可留意防护与反分析的相关工作。"
+        "headline": "复刻越来越快，能否查证成为新分水岭",
+        "summary": "本周前段以老游戏移植与重建为焦点，也出现了较扎实的查证，例如只分析可执行文件重建 Untangle，事后对照源代码，54 项主张中有 52 项正确。后段复刻对象扩展到截取插件、待办、通讯软件与数据库客户端，12/11 另有 Doodle Jump 重建以 50 组相同输入比对出零差异。不过许多成果仍是作者自述，缺少代码、测试或与原版的对照，因此“做得出来”不等于“做得正确”。同时，工具集成持续扩张，工具列表的 Token 负担、小模型在长任务中容易忘记计划等效率限制也逐渐显现。",
+        "watch": "可优先尝试把查证做成可复用的工具，例如同输入差分测试、逐帧比对，以及让每项主张附上证据与置信等级的报告格式。接下来几天留意复刻案例是否公开 repo 与测试，并在自己的任务上实测精简工具面或两层分流，同时比较耗时、成本与正确率，因为现有的 leanrea 数据只覆盖单一模型与机器。"
       }
     },
     "rising": [
       "A",
-      "B",
-      "G"
+      "B"
     ],
     "fading": [
       "C"
     ],
     "tally": {
-      "A": 5,
+      "A": 4,
       "B": 5,
       "C": 3,
       "D": 0,

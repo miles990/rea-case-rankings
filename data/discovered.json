@@ -2,6 +2,40 @@
   "updated": "2026-12-12",
   "items": [
     {
+      "url": "https://github.com/Freeman237grd/rea",
+      "title": "Freeman237grd/rea: REA: Reverse Engineer Anything. Explain how any codebase, repo, archive, app package or website works",
+      "source": "GitHub",
+      "found": "2026-12-12",
+      "relevant": false,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/linkmaxxi/status/2131593877605818401",
+      "title": "my Grok Bot built a better version of this in 20 mins — and yes, it wrote this tweet too.  why ours clears it: • clean-room UX mapped with R",
+      "author": "@linkmaxxi",
+      "date": "2026-12-12",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 22
+      },
+      "lang": "en",
+      "found": "2026-12-12",
+      "relevant": true,
+      "title_zh": "用 REA 梳理操作體驗，重做聊天應用",
+      "summary": "作者自述讓 Grok Bot 以 REA 做淨室 UX 梳理，再用 GSD Core 子代理分批實作。成品採本機優先的 SQLite 與 WebSocket，但貼文未指明原產品，也未附成果佐證。",
+      "target": "未具名的聊天應用",
+      "metric": "自述 20 分鐘做出含即時輸入狀態、已讀回條與多帳號同步的版本",
+      "category": "Web / JS",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://github.com/sullivanchinua-cmyk/app-debug-reverse-engineering",
       "title": "sullivanchinua-cmyk/app-debug-reverse-engineering: Reverse engineering of app-debug.apk using JADX and REA",
       "author": "sullivanchinua-cmyk",
@@ -19,24 +53,6 @@
       "category": "Android",
       "status": "shipped",
       "wow": 2,
-      "scored": "2026-12-12",
-      "scored_by": "sonnet"
-    },
-    {
-      "url": "https://bsky.app/profile/nzherald.nzcow.com/post/3n4fsn7v27r2o",
-      "title": "📢 The REA says it cannot bar agents from working while charges are active.",
-      "source": "Bluesky",
-      "found": "2026-12-12",
-      "relevant": false,
-      "scored": "2026-12-12",
-      "scored_by": "sonnet"
-    },
-    {
-      "url": "https://bsky.app/profile/eagentacademy.bsky.social/post/3n4fb2b4je724",
-      "title": "e-agent.nz/catalog",
-      "source": "Bluesky",
-      "found": "2026-12-12",
-      "relevant": false,
       "scored": "2026-12-12",
       "scored_by": "sonnet"
     },
@@ -182,6 +198,31 @@
       "scored_by": "sonnet"
     },
     {
+      "url": "https://x.com/yashh2313/status/2130989358421623177",
+      "title": "connecting a 213-tool reverse-engineering MCP server sent 3.39 MB of JSON on tools/list before inspecting a single byte.  so I split OmniREA",
+      "author": "@yashh2313",
+      "date": "2026-12-10",
+      "source": "X",
+      "kind": "貼文",
+      "score": 0,
+      "pop": {
+        "likes": 0,
+        "views": 15
+      },
+      "lang": "en",
+      "found": "2026-12-12",
+      "relevant": true,
+      "title_zh": "將 REA MCP 拆成兩層分流以減少前置負擔",
+      "summary": "作者發現連接 213 個工具的逆向 MCP 伺服器，在分析任何位元組前就送出大量工具清單。作法是在 OmniREA 中先以不掛 MCP 的 CLI 快速分流，需要深入時才啟用隔離 VM 與 REA MCP。",
+      "target": "REA MCP 的工具載入與分析流程",
+      "metric": "tools/list 傳送 3.39 MB JSON；第一層 CLI 分流為 70ms",
+      "category": "工具鏈",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://note.com/mk47mutant/n/nb3a376c85183",
       "title": "スター49万のREAで有料アプリを解剖した。中身はどこまで見えたのか｜MK47｜AIを実際に試して書く",
       "author": "MK47｜AIを実際に試して書く",
@@ -202,26 +243,8 @@
       "scored_by": "sonnet"
     },
     {
-      "url": "https://x.com/OdiousDebt/status/2129583946300277092",
-      "title": "Exactly one 33-byte public key in script & it equals the key generated on your machine. 79 commitments, all from this lo",
-      "source": "X",
-      "found": "2026-12-12",
-      "relevant": false,
-      "scored": "2026-12-12",
-      "scored_by": "sonnet"
-    },
-    {
-      "url": "https://x.com/OdiousDebt/status/2129582809987559924",
-      "title": "Trust path: secrets in plaintext on disk, offline signer, Bitcoin Core's own consensus library, then signed tx you broad",
-      "source": "X",
-      "found": "2026-12-12",
-      "relevant": false,
-      "scored": "2026-12-12",
-      "scored_by": "sonnet"
-    },
-    {
-      "url": "https://x.com/OdiousDebt/status/2129581822770343991",
-      "title": "Here below is an AI-assisted audit of the Espresso 'Post Quantum Safe Bitcoin' transactions found at https://github.com/",
+      "url": "https://x.com/ryan_w/status/2130097471812485388",
+      "title": "I’m pleased to report that despite safety-ism from major model providers, the vacuum has been rooted and agents are port",
       "source": "X",
       "found": "2026-12-12",
       "relevant": false,
@@ -267,6 +290,51 @@
       "category": "工具鏈",
       "status": "shipped",
       "wow": 2,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://bsky.app/profile/nzherald.nzcow.com/post/3n4fsn7v27r2o",
+      "title": "📢 The REA says it cannot bar agents from working while charges are active.",
+      "source": "Bluesky",
+      "found": "2026-12-12",
+      "relevant": false,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://bsky.app/profile/eagentacademy.bsky.social/post/3n4fb2b4je724",
+      "title": "e-agent.nz/catalog",
+      "source": "Bluesky",
+      "found": "2026-12-12",
+      "relevant": false,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/OdiousDebt/status/2129583946300277092",
+      "title": "Exactly one 33-byte public key in script & it equals the key generated on your machine. 79 commitments, all from this lo",
+      "source": "X",
+      "found": "2026-12-12",
+      "relevant": false,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/OdiousDebt/status/2129582809987559924",
+      "title": "Trust path: secrets in plaintext on disk, offline signer, Bitcoin Core's own consensus library, then signed tx you broad",
+      "source": "X",
+      "found": "2026-12-12",
+      "relevant": false,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/OdiousDebt/status/2129581822770343991",
+      "title": "Here below is an AI-assisted audit of the Espresso 'Post Quantum Safe Bitcoin' transactions found at https://github.com/",
+      "source": "X",
+      "found": "2026-12-12",
+      "relevant": false,
       "scored": "2026-12-12",
       "scored_by": "sonnet"
     },
@@ -68540,6 +68608,35 @@
   "runs": [
     {
       "date": "2026-12-12",
+      "added": 4,
+      "stats": {
+        "githubShowAndTell": 18,
+        "githubRepos": 253,
+        "githubCode": 48,
+        "hackerNews": 31,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 164,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 30
+      },
+      "scoring": {
+        "scored": 4,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 4
+        }
+      }
+    },
+    {
+      "date": "2026-12-12",
       "added": 15,
       "stats": {
         "githubShowAndTell": 18,
@@ -69404,38 +69501,7 @@
         "failed": 28,
         "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
       }
-    },
-    {
-      "date": "2026-11-29",
-      "added": 1,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 250,
-        "githubCode": 46,
-        "hackerNews": 30,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 0,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 161,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": "error: Command failed: grok -p Search X for posts from the last 7 days where people sho"
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 0,
-          "irrelevant": 0,
-          "errors": 0,
-          "toClaude": 14
-        },
-        "failed": 14,
-        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
-      }
     }
   ],
-  "updatedAt": "2026-12-12T00:25:15.050Z"
+  "updatedAt": "2026-12-12T04:38:55.734Z"
 }

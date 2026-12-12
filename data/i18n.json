@@ -26833,5 +26833,110 @@
       "target": "自有智能家居家电固件",
       "metric": "所有家电本地运行并隔离于专用 VLAN"
     }
+  },
+  "d-fce458f2d8": {
+    "hash": "f7bb65c54a39",
+    "en": {
+      "title": "Analyzing Enugu Smart Bus's app-debug.apk with JADX and REA",
+      "summary": "The target is a Capacitor hybrid bus-ticketing app from Enugu, Nigeria. The write-up covers its features, tech stack (Capacitor plugins, SQLCipher, Firebase, Cloudflare R2) and overall architecture, but the REA portion is only usage advice, with no concrete reverse-engineering results or function findings.",
+      "target": "Enugu Smart Bus (enugubustransit.com) app-debug.apk",
+      "metric": "Mapped the Capacitor plugins, SQLCipher, and Firebase/R2 backend architecture; no in-depth function analysis"
+    },
+    "zh-CN": {
+      "title": "用 JADX 与 REA 分析 Enugu Smart Bus 的 app-debug.apk",
+      "summary": "目标是尼日利亚 Enugu 的公交票务 Capacitor 混合式 App。文章梳理了功能、技术栈（Capacitor 插件、SQLCipher、Firebase、Cloudflare R2）和整体架构，但 REA 部分仅为使用建议，没有具体的逆向成果或函数发现。",
+      "target": "Enugu Smart Bus（enugubustransit.com）app-debug.apk",
+      "metric": "梳理出 Capacitor 插件、SQLCipher 与 Firebase／R2 后端架构，未深入分析函数"
+    }
+  },
+  "d-f7599b58e5": {
+    "hash": "09cfd63250bb",
+    "en": {
+      "title": "Releasing omnirea, an integration project built on REA, with all CI passing",
+      "summary": "omnirea builds on morluto/rea, reagent, leanrea, and REA-Prompts, is MIT-licensed, and is public on GitHub. The author says all 10 CI tests pass on Windows, Linux, and Mac. It is not yet published on npm, so it must be installed via git.",
+      "target": "omnirea (integration tooling around REA)",
+      "metric": "CI tests pass 10/10 on all three platforms"
+    },
+    "zh-CN": {
+      "title": "发布基于 REA 的 omnirea 整合项目，CI 全部通过",
+      "summary": "omnirea 以 morluto/rea、reagent、leanrea 和 REA-Prompts 为基础，采用 MIT 许可并公开于 GitHub。作者表示 Windows、Linux、Mac 上的 10 项 CI 测试全部通过，尚未发布到 npm，需通过 git 安装。",
+      "target": "omnirea（REA 周边整合工具）",
+      "metric": "三平台 CI 测试 10/10 通过"
+    }
+  },
+  "d-173b2c6192": {
+    "hash": "f17eb22cbabc",
+    "en": {
+      "title": "A portable reverse-engineering Linux distro in Go, integrating REA MCP and Ghidra",
+      "summary": "The goal is a Live USB Linux lab for automated reverse engineering. It already includes the REA Core CLI (hashing, signature identification, entropy, strings, reports), Ghidra headless integration, an MCP server, local LLM chat, and a Claude Code plugin. The README itself says the project is still at an early stage and the ISO has not been built yet.",
+      "target": "Portable reverse-engineering Linux distro (REA Laboratorio OS)",
+      "metric": "REA Core CLI, MCP server, and Claude Code plugin in place; ISO not yet built"
+    },
+    "zh-CN": {
+      "title": "用 Go 开发集成 REA MCP 与 Ghidra 的便携式逆向 Linux 发行版",
+      "summary": "目标是打造用于自动化逆向工程的 Live USB Linux 实验环境。已实现 REA Core CLI（哈希、签名识别、熵、字符串、报告）、Ghidra headless 集成、MCP 服务器、本地 LLM 聊天和 Claude Code 插件，但 README 自述仍处于早期阶段，ISO 尚未编译。",
+      "target": "便携式逆向工程 Linux 发行版（REA Laboratorio OS）",
+      "metric": "已有 REA Core CLI、MCP 服务器和 Claude Code 插件，ISO 尚未编译"
+    }
+  },
+  "d-1f7c9ea106": {
+    "hash": "305b7858d2c0",
+    "en": {
+      "title": "Analyzing the Zhangwa APK with REA to Build a Daily Store Reminder Without Opening the App (Pure Go)",
+      "summary": "The author used a locally deployed model together with REA to analyze the Zhangwa APK, then obtained authorization via WeChat QR-code login. A pure Go implementation handles the daily store refresh lookup and real-time wishlist alerts. The code is open source; QQ login is not currently supported.",
+      "target": "Zhangwa (Valorant companion app) Android APK",
+      "metric": "Open-source pure Go implementation that checks the daily store and provides wishlist alerts"
+    },
+    "zh-CN": {
+      "title": "用 REA 分析掌瓦 APK，实现无需打开 App 的每日商店提醒（纯 Go）",
+      "summary": "作者使用本地部署的模型配合 REA 分析「掌瓦」APK，再通过微信扫码登录获取授权，用纯 Go 实现了每日商店刷新查询和愿望清单实时提醒。代码已开源，目前暂不支持 QQ 登录。",
+      "target": "掌瓦（Valorant 辅助 App）Android APK",
+      "metric": "开源纯 Go 实现，可查询每日商店并提供愿望清单提醒"
+    }
+  },
+  "d-ace44dde41": {
+    "hash": "d6d1c1a52a3e",
+    "en": {
+      "title": "Dissecting the Paid Note-Taking App Obsidian with REA to Find Its Licensing Checks and Network Targets",
+      "summary": "The target is the official Obsidian AppImage (obsidian.asar, 24.7MB). The first attempt at analyzing the whole package failed; after narrowing the scope to 11 files, it produced 177 findings and a map of 53 contact paths in about 2 minutes. The code revealed policies for paid tiers such as the commercial license, Catalyst, and Insider, along with a list of outbound communications. The note naming rules were also rewritten as a 12-line homemade script.",
+      "target": "Obsidian (Electron note-taking app, Linux AppImage)",
+      "metric": "177 findings and 53 contact paths from a 2-minute analysis, rewritten as a 12-line script"
+    },
+    "zh-CN": {
+      "title": "用 REA 解剖付费笔记 App Obsidian，找出付费判定与通信目标",
+      "summary": "目标是 Obsidian 官方 AppImage（obsidian.asar，24.7MB）。首次整包分析失败，缩小到 11 个文件后，约 2 分钟产出 177 项发现和 53 条联络路径图；在代码中读到商业授权、Catalyst、Insider 等付费方案策略，并列出了对外通信清单，还把笔记命名规则重写成 12 行自制脚本。",
+      "target": "Obsidian（Electron 笔记 App，Linux AppImage）",
+      "metric": "2 分钟分析产出 177 项发现、53 条联络路径，并重写成 12 行脚本"
+    }
+  },
+  "d-0b5239312d": {
+    "hash": "27dff88fe68a",
+    "en": {
+      "title": "A Docker-Isolated AI Stealth Automation and Reverse Engineering Workbench Integrating Camoufox and REA",
+      "summary": "jinghong uses a three-container Docker architecture (control plane, gateway, and an internally isolated sandbox) to provide a stealth browser automation and reverse engineering research environment, with the REA MCP running inside the sandbox. It features a multi-protocol proxy pool, a built-in mailbox, multi-protocol streaming LLM support, and a live demo page. It has releases and a complete repo, but REA is only one of its runtime components.",
+      "target": "jinghong isolated AI workbench (Camoufox + REA)",
+      "metric": "Three-container isolated architecture with REA MCP (:9500), a proxy pool, a public release, and a live demo page"
+    },
+    "zh-CN": {
+      "title": "整合 Camoufox 与 REA 的 Docker 隔离 AI 隐身自动化与逆向工作台",
+      "summary": "jinghong 采用三容器 Docker 架构（控制面、网关、内网隔离沙盒），提供隐身浏览器自动化与逆向研究环境，沙盒内运行 REA MCP。具备多协议代理池、内置邮箱、多协议流式 LLM 和在线演示页，有 release 和完整 repo，但 REA 只是其中一个运行组件。",
+      "target": "jinghong 隔离式 AI 工作台（Camoufox + REA）",
+      "metric": "三容器隔离架构，含 REA MCP（:9500）、代理池、公开 release 及在线演示页"
+    }
+  },
+  "d-7a37b31ad9": {
+    "hash": "22c736a9ea7a",
+    "en": {
+      "title": "Fixing REA's Missing Recovery Guidance on JADX Version Mismatch",
+      "summary": "The author contributed a patch to REA (PR #16901): when the JADX version didn't match, it previously returned only an error with no next steps. The merged fix tells the caller which JAR to install and marks the request as retryable after the change.",
+      "target": "JADX integration in morluto/rea",
+      "metric": "Merged PR #16901; error message now includes JAR install guidance and a retryable flag"
+    },
+    "zh-CN": {
+      "title": "修复 REA 在 JADX 版本错误时缺少恢复指引的问题",
+      "summary": "作者为 REA 贡献了补丁（PR #16901）：JADX 版本不匹配时原本只返回错误，没有后续步骤。合并后的修复会告知调用方应安装哪个 JAR，并在变更后将请求标记为可重试。",
+      "target": "morluto/rea 的 JADX 集成",
+      "metric": "已合并 PR #16901，错误信息附带 JAR 安装指引和可重试标记"
+    }
   }
 }

@@ -2,6 +2,31 @@
   "updated": "2026-12-13",
   "items": [
     {
+      "url": "https://x.com/Jo3Alt/status/2131929196104667224",
+      "title": "REAと組み合わせると、動作解析までやってくれるので、コンパイラにバグがあっても問題なくなってきました。  さすがに、マスクさんのように機械語を直に生成ってのにまだ抵抗はありますが、可能ではあるでしょう。  自分の作ったインストラクションでも、普通に生成されます。",
+      "author": "@Jo3Alt",
+      "date": "2026-12-13",
+      "source": "X",
+      "kind": "貼文",
+      "score": 1,
+      "pop": {
+        "likes": 1,
+        "views": 32
+      },
+      "lang": "ja",
+      "found": "2026-12-13",
+      "relevant": true,
+      "title_zh": "分享搭配 REA 分析程式行為的心得",
+      "summary": "作者表示搭配 REA 後連動作分析都能完成，因此即使編譯器有錯誤也不成問題。作者也提到自訂指令能正常產生，但沒有附上具體案例或證據。",
+      "target": "編譯器產出與自訂指令",
+      "metric": "作者自述自訂指令也能正常產生",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-13",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://github.com/rawatriya7514-lab/rea-analyzer-skill",
       "title": "rawatriya7514-lab/rea-analyzer-skill: High-level REA (Reverse Engineering Analysis) workflows for binaries, mobile apps, network captures, and web artifacts. Includes BandLab-specific analysis tools.",
       "author": "rawatriya7514-lab",
@@ -48,6 +73,36 @@
       "scored_by": "sonnet"
     },
     {
+      "url": "https://github.com/hanhk112023-jpg/rea-aov",
+      "title": "hanhk112023-jpg/rea-aov: REA/Ghidra static analysis of AWSS3.framework",
+      "author": "hanhk112023-jpg",
+      "date": "2026-12-12",
+      "source": "GitHub",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-13",
+      "relevant": true,
+      "title_zh": "用 Rust 重寫 REA MCP 伺服器並串接 Ghidra",
+      "summary": "作者以 Rust 取代原本的 Node.js rea-agents 與 Python/Bash 腳本，用來靜態分析 AWSS3 等二進位檔，並以常駐的 Ghidra 橋接程序逐一反編譯函式。專案提供 MCP 伺服器與 CLI，目的是解決記憶體爆滿、磁碟塞滿和單一函式卡住約 26 分鐘的問題。",
+      "target": "AWSS3.framework（72.6 MB ARM64 Mach-O）",
+      "metric": "提供 16 個 MCP 工具；作者稱橋接暖機後每個函式反編譯約 0.3 秒",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-13",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/linkmaxxi/status/2131594716370116742",
+      "title": "receipts for the skeptics: - two commands to run locally: `npm install && npm start` - 8 API + scheduler tests, 4 client",
+      "source": "X",
+      "found": "2026-12-13",
+      "relevant": false,
+      "scored": "2026-12-13",
+      "scored_by": "sonnet"
+    },
+    {
       "url": "https://x.com/yeonseGames/status/2130982597610401896",
       "title": "I'm letting AI reverse-engineer (take a finished program apart to see how it's built) and clone my own unreleased game, Frog Heroes, with RE",
       "author": "@yeonseGames",
@@ -69,6 +124,27 @@
       "category": "Native / 遊戲",
       "status": "reported",
       "wow": 2,
+      "scored": "2026-12-13",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://youtu.be/4UtKZsaxjAs",
+      "title": "\"逆向一切\"的 R E A，我把它拆开了看看里面装了什么？",
+      "author": "老傅1024",
+      "date": null,
+      "source": "YouTube",
+      "kind": "影片",
+      "score": 287,
+      "lang": "zh",
+      "found": "2026-12-13",
+      "relevant": true,
+      "title_zh": "影片拆解爆紅的 REA 逆向工程工具",
+      "summary": "YouTube 作者介紹 REA 為何突然爆紅，並表示要拆開來看內部組成。節錄內容只有爆紅經過，沒有提到實際逆向的成果。",
+      "target": "REA 工具本身",
+      "metric": "影片簡介稱 REA 兩週獲得 24 萬個 GitHub 星星",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
       "scored": "2026-12-13",
       "scored_by": "sonnet"
     },
@@ -68679,6 +68755,35 @@
   "runs": [
     {
       "date": "2026-12-13",
+      "added": 4,
+      "stats": {
+        "githubShowAndTell": 17,
+        "githubRepos": 245,
+        "githubCode": 47,
+        "hackerNews": 32,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 0,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 164,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 9
+      },
+      "scoring": {
+        "scored": 4,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 4
+        }
+      }
+    },
+    {
+      "date": "2026-12-13",
       "added": 3,
       "stats": {
         "githubShowAndTell": 18,
@@ -69539,38 +69644,7 @@
         "failed": 46,
         "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
       }
-    },
-    {
-      "date": "2026-11-30",
-      "added": 11,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 240,
-        "githubCode": 46,
-        "hackerNews": 31,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 2,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 161,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 12
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 2,
-          "irrelevant": 3,
-          "errors": 0,
-          "toClaude": 34
-        },
-        "failed": 34,
-        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
-      }
     }
   ],
-  "updatedAt": "2026-12-13T00:26:14.897Z"
+  "updatedAt": "2026-12-13T04:38:37.031Z"
 }

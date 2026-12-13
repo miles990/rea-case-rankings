@@ -138951,45 +138951,48 @@
     },
     {
       "date": "2026-12-13",
-      "stars": 497470,
-      "stars_delta": 678,
+      "stars": 497607,
+      "stars_delta": 815,
       "new": [
         "d-f8764952fa",
-        "d-1c535b073f"
+        "d-1c535b073f",
+        "d-c58ebd4d4b"
       ],
       "stats": {
-        "count": 2,
+        "count": 3,
         "wow": {
-          "2": 2
+          "2": 3
         },
         "type": {
           "case": 1,
-          "app": 1
+          "app": 2
         },
         "status": {
           "reported": 1,
-          "shipped": 1
+          "shipped": 2
         }
       },
       "text": {
         "zh-TW": {
-          "headline": "REA 新案例聚焦遊戲複製與流程打包，成果待公布",
-          "summary": "一位作者讓 AI 用 REA 逆向分析自己尚未發行的遊戲 Frog Heroes 並嘗試複製，且表示已在開始前寫下規則，避免看到結果後修改。另一個專案把多種檔案與封包的分析流程包裝成技能，可透過命令列、OpenCode 或 MCP 呼叫。兩者都還沒有列出實際成果，目前值得關注的是事先訂規則的驗證做法，以及工具整合方式；REA 星數為 497470，較前一個紀錄增加 678。"
+          "headline": "社群改造 REA 流程：Rust 重寫與技能打包",
+          "summary": "這天有兩個專案改造分析工具鏈：一個用 Rust 重寫 REA MCP 伺服器並串接 Ghidra，想解決記憶體爆滿、磁碟塞滿與函式卡住的問題；另一個把多種格式的分析流程打包成命令列工具與 OpenCode 技能。另有作者讓 AI 逆向並嘗試複製自己未發行的遊戲，事先寫下評判規則，但尚未公布成果。REA 星數為 497607，比前一個紀錄多 815；這些項目顯示使用者正著手改善工具的穩定性、串接方式與驗證做法，實際效果仍有待觀察。"
         },
         "en": {
-          "headline": "REA cloning test and workflow toolkit await results",
-          "summary": "One author is having AI use REA to reverse engineer and try to clone their own unreleased game, Frog Heroes, and says the rules were written down beforehand so they can't be changed after seeing the outcome. Another project packages analysis workflows for apps, binaries and network captures into a skill callable from the command line, OpenCode or MCP. Neither lists actual results yet, so what stands out for now is the set-rules-first approach to verification and the new integration routes. REA stands at 497470 GitHub stars, up 678 from the previous record."
+          "headline": "Builders rework REA workflows with Rust and packaged skills",
+          "summary": "Two projects reshape the analysis toolchain: one rewrites the REA MCP server in Rust with a Ghidra bridge to tackle memory exhaustion, full disks and stuck functions, while the other packages analysis workflows for several formats into a CLI and OpenCode skill. Separately, an author is having AI reverse-engineer and try to clone their own unreleased game, with rules written down in advance, though no results are out yet. REA stands at 497607 stars, up 815 from the previous record; the items show users working on stability, integration and verification, with real-world results still to be seen."
         },
         "zh-CN": {
-          "headline": "REA 新案例聚焦游戏复制与流程打包，成果待公布",
-          "summary": "一位作者让 AI 用 REA 逆向分析自己尚未发行的游戏 Frog Heroes 并尝试复制，并表示已在开始前写下规则，避免看到结果后修改。另一个项目把多种文件与网络抓包的分析流程封装成技能，可通过命令行、OpenCode 或 MCP 调用。两者都还没有列出实际成果，目前值得关注的是事先定规则的验证做法，以及工具集成方式；REA 星数为 497470，较前一条记录增加 678。"
+          "headline": "社区改造 REA 流程：Rust 重写与技能打包",
+          "summary": "这天有两个项目改造分析工具链：一个用 Rust 重写 REA MCP 服务器并对接 Ghidra，想解决内存爆满、磁盘塞满和函数卡住的问题；另一个把多种格式的分析流程打包成命令行工具和 OpenCode 技能。另有作者让 AI 逆向并尝试复制自己未发行的游戏，事先写下评判规则，但尚未公布成果。REA 星数为 497607，比前一个记录多 815；这些项目显示用户正着手改善工具的稳定性、集成方式与验证做法，实际效果仍有待观察。"
         }
       },
       "signals": [
         "B",
+        "F",
         "G"
       ],
       "highlights": [
+        "d-c58ebd4d4b",
         "d-f8764952fa",
         "d-1c535b073f"
       ],
@@ -140239,6 +140242,7 @@
         "d-49c3fe3859",
         "heartland-side-effects",
         "d-1c535b073f",
+        "d-c58ebd4d4b",
         "d-fce458f2d8",
         "d-f7599b58e5",
         "d-dd3464ddf6",
@@ -141072,6 +141076,7 @@
         "d-35092f264a",
         "d-9a68a35670",
         "d-e41898b49d",
+        "d-b25c194abb",
         "d-1d4936fa6a",
         "d-09c567f99a",
         "d-39f774d10a",
@@ -141196,6 +141201,7 @@
         "d-3727d73291",
         "d-d6c25c367d",
         "d-f741b5fa57",
+        "d-128075513f",
         "d-6e78b2b1a8",
         "d-11b0bfc772",
         "d-d5a340a78c",
@@ -142144,26 +142150,28 @@
     "to": "2026-12-13",
     "text": {
       "zh-TW": {
-        "headline": "重心正從「能否復刻」轉向「如何驗證」",
-        "summary": "本週前段已有只靠執行檔重建遊戲、再對照原始碼的案例（54 項主張對 52 項），之後復刻範圍擴及待辦、通訊與資料庫客戶端。隨著功能複製變快，討論焦點逐漸移向查證：Doodle Jump 淨室重建以 50 筆相同輸入比對零差異，Frog Heroes 實驗則表示在動手前先寫好規則。周末的內容另可見整合、封裝與分析效率的嘗試，例如縮小分析範圍、分流龐大的工具清單。不過多數成果仍是作者自述，常缺少程式碼或測試；REA 星數單日增幅也從 12/09 的 1,150 逐日降至 12/13 的 678。",
-        "watch": "留意 Frog Heroes 是否公布結果，以及事先訂下的規則是否原樣保留。想找機會，可先做可重複使用的驗證工具（差異測試、證據清單、評分規則），或協助精簡工具清單、降低 Token 成本，並在自己的模型與專案上實測比較。"
+        "headline": "重心從「能否復刻」轉向「能否查證、用得穩」",
+        "summary": "本週前段已有只分析執行檔重建遊戲、事後對照原始碼的案例（54 項主張 52 項正確），週中復刻擴及待辦軟體、通訊軟體與 Doodle Jump，驗證也更受重視，其中 Doodle Jump 案例以 50 筆相同輸入比對，結果零差異。不過多數貼文仍是作者自述，缺少程式碼、測試或原版對照，因此機會不只在復刻得快，更在拿得出可重現的證據。週末的焦點轉向工具本身，包括大量工具清單的負擔、記憶體與磁碟問題、函式卡住，社群以兩層分流、Rust 重寫和技能打包應對，但成效仍有待觀察。",
+        "watch": "留意 12 月 13 日那項 AI 複製未發行遊戲的實驗是否公布結果，以及 Rust 重寫與各種精簡方案能否提出跨模型、跨機器的比較。想切入的人可以先做一套小型差異測試流程：固定輸入、事先寫好評判規則、與原版逐項比對，並同時記錄 Token 與耗時。"
       },
       "en": {
-        "headline": "Focus shifts from cloning to proving it works",
-        "summary": "Early in the week, a game was rebuilt from its executable alone and checked against the source (52 of 54 claims correct), and cloning then spread to to-do, messaging and database clients. As features became quicker to copy, attention moved toward verification: a clean-room Doodle Jump rebuild reported zero differences across 50 identical inputs, and the Frog Heroes experiment says its rules were written before work began. Weekend items also show work on integration, packaging and efficiency, such as narrowing analysis scope and triaging large tool lists. Most results are still self-reported, often without code or tests, and REA's daily star gain slid from 1,150 on Dec 9 to 678 on Dec 13.",
-        "watch": "Watch whether Frog Heroes publishes results and keeps its pre-set rules unchanged. For opportunities, consider building reusable verification tools (differential tests, evidence checklists, grading rules) or trimming tool lists to cut token costs, and benchmark them on your own models and projects."
+        "headline": "From cloning it to proving it and running it reliably",
+        "summary": "Early in the week, a game was rebuilt from its executable alone and later checked against the source (52 of 54 claims correct). Midweek, cloning spread to a to-do app, messaging clients and Doodle Jump, and verification drew more attention, with the Doodle Jump author reporting zero differences across 50 identical inputs. Most posts are still self-reported and lack code, tests or comparison with the original, so the opening is not just fast cloning but reproducible evidence. By the weekend, attention had turned to the tooling itself (heavy tool lists, memory and disk problems, hanging functions), with two-tier routing, a Rust rewrite and skill packaging as responses whose effect remains to be seen.",
+        "watch": "Watch whether the December 13 experiment, in which an AI tries to clone its author's unreleased game, publishes results, and whether the Rust rewrite and leaner alternatives offer comparisons across models and machines. A practical entry point is a small differential-testing workflow: fixed inputs, grading rules written in advance, item-by-item comparison with the original, and token and time costs logged alongside."
       },
       "zh-CN": {
-        "headline": "重心正从“能否复刻”转向“如何验证”",
-        "summary": "本周前段已有只靠可执行文件重建游戏、再对照源代码的案例（54 项主张对 52 项），之后复刻范围扩展到待办、通信和数据库客户端。随着功能复制变快，讨论焦点逐渐移向查证：Doodle Jump 净室重建用 50 组相同输入比对，结果零差异，Frog Heroes 实验则表示在动手前先写好规则。周末的内容还可见集成、封装与分析效率方面的尝试，例如缩小分析范围、对庞大的工具列表做分流。不过多数成果仍是作者自述，常缺少代码或测试；REA 星数单日增幅也从 12/09 的 1,150 逐日降至 12/13 的 678。",
-        "watch": "留意 Frog Heroes 是否公布结果，以及事先定下的规则是否原样保留。想找机会，可以先做可复用的验证工具（差异测试、证据清单、评分规则），或帮助精简工具列表、降低 Token 成本，并在自己的模型和项目上实测对比。"
+        "headline": "重心从“能否复刻”转向“能否查证、用得稳”",
+        "summary": "本周前段已有只分析可执行文件重建游戏、事后对照源代码的案例（54 项主张 52 项正确），周中复刻扩及待办软件、通讯软件与 Doodle Jump，验证也更受重视，其中 Doodle Jump 案例以 50 笔相同输入比对，结果零差异。不过多数帖子仍是作者自述，缺少代码、测试或原版对照，因此机会不只在复刻得快，更在拿得出可复现的证据。周末的焦点转向工具本身，包括大量工具清单的负担、内存与磁盘问题、函数卡住，社区以两层分流、Rust 重写和技能打包应对，但成效仍有待观察。",
+        "watch": "留意 12 月 13 日那项 AI 复制未发行游戏的实验是否公布结果，以及 Rust 重写与各种精简方案能否给出跨模型、跨机器的比较。想切入的人可以先做一套小型差异测试流程：固定输入、事先写好评判规则、与原版逐项比对，并同时记录 Token 与耗时。"
       }
     },
     "rising": [
-      "B"
+      "B",
+      "F"
     ],
     "fading": [
-      "A"
+      "A",
+      "C"
     ],
     "tally": {
       "A": 3,
@@ -142171,7 +142179,7 @@
       "C": 2,
       "D": 0,
       "E": 0,
-      "F": 3,
+      "F": 4,
       "G": 6
     }
   }

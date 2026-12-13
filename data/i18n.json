@@ -26998,5 +26998,20 @@
       "target": "多种二进制文件、移动 App、网络数据包与 BandLab",
       "metric": "支持 APK、IPA、可执行文件、PCAP、ASAR、WASM 共 6 类分析命令"
     }
+  },
+  "d-c58ebd4d4b": {
+    "hash": "d29593ee08e9",
+    "en": {
+      "title": "Rewriting the REA MCP Server in Rust and Connecting It to Ghidra",
+      "summary": "The author replaced the original Node.js rea-agents and Python/Bash scripts with Rust to statically analyze binaries such as AWSS3, decompiling functions one by one through a persistent Ghidra bridge process. The project provides an MCP server and a CLI, and aims to solve memory blowups, full disks, and a single function stalling for about 26 minutes.",
+      "target": "AWSS3.framework (72.6 MB ARM64 Mach-O)",
+      "metric": "Provides 16 MCP tools; the author says decompilation takes about 0.3 seconds per function once the bridge is warmed up"
+    },
+    "zh-CN": {
+      "title": "用 Rust 重写 REA MCP 服务器并对接 Ghidra",
+      "summary": "作者用 Rust 取代原有的 Node.js rea-agents 和 Python/Bash 脚本，用于静态分析 AWSS3 等二进制文件，并通过常驻的 Ghidra 桥接进程逐个反编译函数。项目提供 MCP 服务器和 CLI，旨在解决内存爆满、磁盘塞满以及单个函数卡住约 26 分钟的问题。",
+      "target": "AWSS3.framework（72.6 MB ARM64 Mach-O）",
+      "metric": "提供 16 个 MCP 工具；作者称桥接预热后每个函数反编译约 0.3 秒"
+    }
   }
 }

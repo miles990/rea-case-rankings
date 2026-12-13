@@ -26968,5 +26968,35 @@
       "target": "REA MCP 的工具加载与分析流程",
       "metric": "tools/list 传输 3.39 MB JSON；第一层 CLI 分流为 70ms"
     }
+  },
+  "d-f8764952fa": {
+    "hash": "33868b358fd0",
+    "en": {
+      "title": "Having AI use REA to reverse engineer and clone the author's own unreleased game",
+      "summary": "The author had AI use REA to reverse engineer their own unreleased game, Frog Heroes, and attempt to clone it. They say they wrote down the rules before starting to avoid changing them after seeing the results, but no outcomes have been published yet.",
+      "target": "Self-made unreleased game Frog Heroes",
+      "metric": "Rules fixed before the experiment began; no result data yet"
+    },
+    "zh-CN": {
+      "title": "让 AI 用 REA 逆向并复制自己未发布的游戏",
+      "summary": "作者让 AI 用 REA 逆向分析自己尚未发布的游戏 Frog Heroes，并尝试复制。作者表示开始前已先写下规则，避免看到结果后修改，但目前尚未公布任何成果。",
+      "target": "自制未发布游戏 Frog Heroes",
+      "metric": "实验开始前先定好规则，尚无结果数据"
+    }
+  },
+  "d-1c535b073f": {
+    "hash": "6701d8b202ed",
+    "en": {
+      "title": "Packaging REA analysis workflows as OpenCode skills and a command-line tool",
+      "summary": "The author organized analysis workflows for APK, IPA, executables, packet captures, ASAR and WASM into a set of skills that can be invoked from the command line, as OpenCode skills or via MCP. It includes a BandLab-specific workflow covering APK download, inspection of permissions and native libraries, and network packet analysis, but no actual analysis results are listed.",
+      "target": "Various binaries, mobile apps, network packets and BandLab",
+      "metric": "Analysis commands for 6 categories: APK, IPA, executables, PCAP, ASAR and WASM"
+    },
+    "zh-CN": {
+      "title": "将 REA 分析流程封装成 OpenCode 技能与命令行工具",
+      "summary": "作者把 APK、IPA、可执行文件、数据包、ASAR 与 WASM 的分析流程整理成一套技能，可通过命令行、OpenCode 技能或 MCP 调用。其中附有 BandLab 专用流程，涵盖下载 APK、检查权限与原生库以及分析网络数据包，但未列出实际分析结果。",
+      "target": "多种二进制文件、移动 App、网络数据包与 BandLab",
+      "metric": "支持 APK、IPA、可执行文件、PCAP、ASAR、WASM 共 6 类分析命令"
+    }
   }
 }

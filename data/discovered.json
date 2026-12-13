@@ -1,13 +1,75 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "items": [
     {
-      "url": "https://github.com/Freeman237grd/rea",
-      "title": "Freeman237grd/rea: REA: Reverse Engineer Anything. Explain how any codebase, repo, archive, app package or website works",
+      "url": "https://github.com/rawatriya7514-lab/rea-analyzer-skill",
+      "title": "rawatriya7514-lab/rea-analyzer-skill: High-level REA (Reverse Engineering Analysis) workflows for binaries, mobile apps, network captures, and web artifacts. Includes BandLab-specific analysis tools.",
+      "author": "rawatriya7514-lab",
+      "date": "2026-12-12",
       "source": "GitHub",
-      "found": "2026-12-12",
-      "relevant": false,
-      "scored": "2026-12-12",
+      "kind": "專案",
+      "score": 0,
+      "lang": "en",
+      "found": "2026-12-13",
+      "relevant": true,
+      "title_zh": "將 REA 分析流程包裝成 OpenCode 技能與命令列工具",
+      "summary": "作者把 APK、IPA、執行檔、封包、ASAR 與 WASM 的分析流程整理成一套技能，可透過命令列、OpenCode 技能或 MCP 呼叫。其中附有 BandLab 專用流程，涵蓋下載 APK、檢查權限與原生函式庫及分析網路封包，但內容未列出實際分析結果。",
+      "target": "多種二進位檔、行動 App、網路封包與 BandLab",
+      "metric": "支援 APK、IPA、執行檔、PCAP、ASAR、WASM 共 6 類分析指令",
+      "category": "工具鏈",
+      "status": "shipped",
+      "wow": 2,
+      "scored": "2026-12-13",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/DexTee_17/status/2131728119820333247",
+      "title": "This is an older method they used in higgsfield   There was a time when only higgsfield used to do such crazy perfect swaps and later we fou",
+      "author": "@DexTee_17",
+      "date": "2026-12-12",
+      "source": "X",
+      "kind": "貼文",
+      "score": 5,
+      "pop": {
+        "likes": 5,
+        "views": 309
+      },
+      "lang": "en",
+      "found": "2026-12-13",
+      "relevant": true,
+      "title_zh": "自述用 REA 技能得知 Higgsfield 換臉換景做法",
+      "summary": "作者表示過去只有 Higgsfield 能做出效果很好的置換，後來透過 REA 技能得知其做法。貼文未說明具體方法、分析過程或任何佐證。",
+      "target": "Higgsfield 的置換（swap）功能",
+      "metric": "僅自述已得知做法，未提供技術細節",
+      "category": "報導 / 評論",
+      "status": "reported",
+      "wow": 1,
+      "scored": "2026-12-13",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/yeonseGames/status/2130982597610401896",
+      "title": "I'm letting AI reverse-engineer (take a finished program apart to see how it's built) and clone my own unreleased game, Frog Heroes, with RE",
+      "author": "@yeonseGames",
+      "date": "2026-12-10",
+      "source": "X",
+      "kind": "貼文",
+      "score": 4,
+      "pop": {
+        "likes": 4,
+        "views": 211
+      },
+      "lang": "en",
+      "found": "2026-12-13",
+      "relevant": true,
+      "title_zh": "讓 AI 用 REA 逆向並複製自己未發行的遊戲",
+      "summary": "作者讓 AI 以 REA 逆向分析自己尚未發行的遊戲 Frog Heroes，並嘗試複製。作者表示開始前已先寫下規則，避免看到結果後修改，但內容尚未公布任何成果。",
+      "target": "自製未發行遊戲 Frog Heroes",
+      "metric": "實驗開始前先寫定規則，尚無結果數據",
+      "category": "Native / 遊戲",
+      "status": "reported",
+      "wow": 2,
+      "scored": "2026-12-13",
       "scored_by": "sonnet"
     },
     {
@@ -243,15 +305,6 @@
       "scored_by": "sonnet"
     },
     {
-      "url": "https://x.com/ryan_w/status/2130097471812485388",
-      "title": "I’m pleased to report that despite safety-ism from major model providers, the vacuum has been rooted and agents are port",
-      "source": "X",
-      "found": "2026-12-12",
-      "relevant": false,
-      "scored": "2026-12-12",
-      "scored_by": "sonnet"
-    },
-    {
       "url": "https://bsky.app/profile/stockorca.bsky.social/post/3n2v7byagds2h",
       "title": "REA and its stack of nearly 20 open-source repos now let AI agents decompile, analyze, rebuild, and verify any binary, from Android apps to ",
       "author": "stockorca.bsky.social",
@@ -290,6 +343,24 @@
       "category": "工具鏈",
       "status": "shipped",
       "wow": 2,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://github.com/Freeman237grd/rea",
+      "title": "Freeman237grd/rea: REA: Reverse Engineer Anything. Explain how any codebase, repo, archive, app package or website works",
+      "source": "GitHub",
+      "found": "2026-12-12",
+      "relevant": false,
+      "scored": "2026-12-12",
+      "scored_by": "sonnet"
+    },
+    {
+      "url": "https://x.com/ryan_w/status/2130097471812485388",
+      "title": "I’m pleased to report that despite safety-ism from major model providers, the vacuum has been rooted and agents are port",
+      "source": "X",
+      "found": "2026-12-12",
+      "relevant": false,
       "scored": "2026-12-12",
       "scored_by": "sonnet"
     },
@@ -68607,6 +68678,35 @@
   ],
   "runs": [
     {
+      "date": "2026-12-13",
+      "added": 3,
+      "stats": {
+        "githubShowAndTell": 18,
+        "githubRepos": 252,
+        "githubCode": 47,
+        "hackerNews": 27,
+        "qiita": 52,
+        "devto": 150,
+        "juejin": 1,
+        "reddit": 20,
+        "v2ex": 16,
+        "youtube": 90,
+        "bluesky": 164,
+        "mastodon": 160,
+        "exaWeb": 60,
+        "x": 6
+      },
+      "scoring": {
+        "scored": 3,
+        "jev": {
+          "low": 0,
+          "irrelevant": 0,
+          "errors": 0,
+          "toClaude": 3
+        }
+      }
+    },
+    {
       "date": "2026-12-12",
       "added": 4,
       "stats": {
@@ -69470,38 +69570,7 @@
         "failed": 34,
         "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
       }
-    },
-    {
-      "date": "2026-11-30",
-      "added": 35,
-      "stats": {
-        "githubShowAndTell": 19,
-        "githubRepos": 240,
-        "githubCode": 46,
-        "hackerNews": 26,
-        "qiita": 51,
-        "devto": 150,
-        "juejin": 2,
-        "reddit": 20,
-        "v2ex": 16,
-        "youtube": 90,
-        "bluesky": 161,
-        "mastodon": 160,
-        "exaWeb": 60,
-        "x": 30
-      },
-      "scoring": {
-        "scored": 0,
-        "jev": {
-          "low": 19,
-          "irrelevant": 2,
-          "errors": 0,
-          "toClaude": 28
-        },
-        "failed": 28,
-        "error": "Command failed: claude -p --output-format json --max-turns 1 --tools  --no-session-persistence --model sonnet\n"
-      }
     }
   ],
-  "updatedAt": "2026-12-12T04:38:55.734Z"
+  "updatedAt": "2026-12-13T00:26:14.897Z"
 }
